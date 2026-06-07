@@ -1,0 +1,101 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - button "Меню" [ref=e3]:
+      - img [ref=e4]
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: 🛰
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+        - button "Закрыть" [ref=e11]:
+          - img [ref=e12]
+      - navigation [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Рабочее место
+          - link "Главная" [ref=e18] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e19]
+            - generic [ref=e22]: Главная
+          - link "Чат с Орбитой AI" [ref=e23] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e25]
+            - generic [ref=e27]: Чат с Орбитой
+            - generic [ref=e28]: AI
+        - generic [ref=e29]:
+          - generic [ref=e30]: Развитие
+          - link "Карьера" [ref=e31] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e32]
+            - generic [ref=e36]: Карьера
+          - link "Менторы" [ref=e37] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e38]
+            - generic [ref=e42]: Менторы
+          - link "Магазин бонусов" [ref=e43] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e44]
+            - generic [ref=e48]: Магазин бонусов
+        - generic [ref=e49]:
+          - generic [ref=e50]: Управление
+          - link "Команда" [ref=e51] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e52]
+            - generic [ref=e57]: Команда
+      - generic [ref=e58]:
+        - generic [ref=e59]: ИП
+        - generic [ref=e60]:
+          - generic [ref=e61]: Иван Петров
+          - generic [ref=e62]: Senior · грейд 14
+        - link "Выйти" [ref=e63] [cursor=pointer]:
+          - /url: /
+          - img [ref=e64]
+    - main [ref=e67]:
+      - generic [ref=e68]:
+        - heading "Чат с Орбитой" [level=1] [ref=e69]
+        - generic [ref=e70]:
+          - button [ref=e71]:
+            - img [ref=e72]
+          - generic [ref=e76]: ИП
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Чат с Орбитой" [level=2] [ref=e79]
+          - paragraph [ref=e80]: Один помощник для обучения, карьеры и базы знаний · on-prem T-pro 2.0
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: 🛰
+            - generic [ref=e86]:
+              - generic [ref=e87]: Орбита · AI-агент
+              - generic [ref=e88]: On-prem · T-pro 2.0
+            - generic [ref=e90]:
+              - button "Очистить" [ref=e91]:
+                - img [ref=e92]
+              - button "Настройки" [ref=e95]:
+                - img [ref=e96]
+          - generic [ref=e100]:
+            - generic [ref=e101]: 🛰
+            - generic [ref=e103]:
+              - text: Привет, Иван! Я
+              - strong [ref=e104]: Орбита
+              - text: "— корпоративный AI-агент. Могу: • Ответить по корп. базе знаний и регламентам. • Подобрать курсы под цель карьеры. • Спланировать день с окнами под обучение. • Эскалировать сложный вопрос к ментору с авто-резюме. Что вас интересует? Можно нажать одну из быстрых кнопок ниже или написать свой вопрос."
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - button "Какие правила оформления pull request?" [ref=e107]:
+                - img [ref=e108]
+                - text: Какие правила оформления pull request?
+              - button "Я Senior Backend, хочу стать тех-лидом" [ref=e110]:
+                - img [ref=e111]
+                - text: Я Senior Backend, хочу стать тех-лидом
+              - button "Помоги спланировать день" [ref=e113]:
+                - img [ref=e114]
+                - text: Помоги спланировать день
+              - button "Конфликт с коллегой по архитектуре" [ref=e116]:
+                - img [ref=e117]
+                - text: Конфликт с коллегой по архитектуре
+            - generic [ref=e119]:
+              - textbox "Спросите что-нибудь… (Enter — отправить, Shift+Enter — новая строка)" [ref=e120]
+              - button [ref=e121]:
+                - img [ref=e122]
+  - button "Open Next.js Dev Tools" [ref=e130] [cursor=pointer]:
+    - img [ref=e131]
+  - alert [ref=e134]

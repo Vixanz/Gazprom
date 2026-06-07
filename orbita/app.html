@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#003D7A" />
+  <title>Орбита · ИТ-кластер Газпром Нефти</title>
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/chat.css">
+  <link rel="stylesheet" href="assets/css/graph.css">
+  <link rel="stylesheet" href="assets/css/planner.css">
+  <link rel="stylesheet" href="assets/css/orbit.css">
+  <link rel="stylesheet" href="assets/css/manager.css">
+  <link rel="stylesheet" href="assets/css/screens.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <div class="sidebar__brand">
+      <div class="sidebar__brand-icon">🛰</div>
+      <div class="sidebar__brand-text">
+        <div class="sidebar__brand-name">Орбита</div>
+        <div class="sidebar__brand-sub">ИТ-кластер</div>
+      </div>
+    </div>
+
+    <nav class="sidebar__nav">
+      <div class="sidebar__section">Рабочее место</div>
+      <a class="sidebar__item" data-route="dashboard"><i class="ti ti-home"></i><span>Главная</span></a>
+      <a class="sidebar__item" data-route="chat"><i class="ti ti-message-chatbot"></i><span>Чат с Орбитой</span><span class="sidebar__badge">AI</span></a>
+      <a class="sidebar__item" data-route="planner"><i class="ti ti-calendar-time"></i><span>Планер дня</span></a>
+
+      <div class="sidebar__section">Развитие</div>
+      <a class="sidebar__item" data-route="learning"><i class="ti ti-book-2"></i><span>Обучение</span></a>
+      <a class="sidebar__item" data-route="career"><i class="ti ti-route"></i><span>Карьера</span></a>
+      <a class="sidebar__item" data-route="mentors"><i class="ti ti-users-group"></i><span>Менторы</span></a>
+      <a class="sidebar__item" data-route="knowledge"><i class="ti ti-library"></i><span>База знаний</span></a>
+      <a class="sidebar__item" data-route="achievements"><i class="ti ti-trophy"></i><span>Достижения</span></a>
+
+      <div class="sidebar__section">Управление</div>
+      <a class="sidebar__item" data-route="manager"><i class="ti ti-layout-dashboard"></i><span>Команда</span></a>
+      <a class="sidebar__item" data-route="onboarding"><i class="ti ti-rocket"></i><span>Онбординг</span></a>
+      <a class="sidebar__item" data-route="mobile"><i class="ti ti-device-mobile"></i><span>Мобильное</span></a>
+    </nav>
+
+    <div class="sidebar__user">
+      <div class="avatar">ИП</div>
+      <div class="sidebar__user-info">
+        <div class="sidebar__user-name">Иван Петров</div>
+        <div class="sidebar__user-role">Senior Backend · грейд 14</div>
+      </div>
+      <button class="btn--icon" style="color: var(--gz-white-60);" title="Выйти" onclick="location.href='index.html'">
+        <i class="ti ti-logout"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN AREA ===== -->
+  <div class="main">
+
+    <!-- ===== TOPBAR ===== -->
+    <header class="topbar">
+      <h1 class="topbar__title" id="topbarTitle">Главная</h1>
+
+      <div class="topbar__search">
+        <div class="search">
+          <i class="ti ti-search"></i>
+          <input class="input" id="topSearch" placeholder="Поиск по платформе…" readonly>
+          <span class="search__kbd">⌘K</span>
+        </div>
+      </div>
+
+      <div class="topbar__actions">
+        <div class="topbar__role-switch">
+          <button class="topbar__role-btn topbar__role-btn--active" data-role="employee">Сотрудник</button>
+          <button class="topbar__role-btn" data-role="manager">Руководитель</button>
+        </div>
+        <button class="btn--icon topbar__bell" id="bellBtn" title="Уведомления">
+          <i class="ti ti-bell"></i>
+          <span class="topbar__bell-dot"></span>
+        </button>
+        <div class="avatar avatar--sm">ИП</div>
+      </div>
+    </header>
+
+    <!-- ===== CONTENT ===== -->
+    <main class="content">
+
+      <!-- DASHBOARD (будет заменено итерацией 4) -->
+      <section class="route route--active" data-route="dashboard">
+        <div class="page-head">
+          <div class="page-head__title">Дашборд</div>
+          <div class="page-head__sub">Загрузка экрана...</div>
+        </div>
+      </section>
+
+      <!-- CHAT (итерация 5) -->
+      <section class="route" data-route="chat">
+        <div class="page-head">
+          <div class="page-head__title">Чат с Орбитой</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- LEARNING (итерация 12) -->
+      <section class="route" data-route="learning">
+        <div class="page-head">
+          <div class="page-head__title">Обучение</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- CAREER (итерация 6) -->
+      <section class="route" data-route="career">
+        <div class="page-head">
+          <div class="page-head__title">Карьерный симулятор</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- PLANNER (итерация 7) -->
+      <section class="route" data-route="planner">
+        <div class="page-head">
+          <div class="page-head__title">Планер дня</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- KNOWLEDGE (итерация 8) -->
+      <section class="route" data-route="knowledge">
+        <div class="page-head">
+          <div class="page-head__title">База знаний</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- MENTORS (итерация 9) -->
+      <section class="route" data-route="mentors">
+        <div class="page-head">
+          <div class="page-head__title">Менторы</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS (итерация 10) -->
+      <section class="route" data-route="achievements">
+        <div class="page-head">
+          <div class="page-head__title">Достижения</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- MANAGER (итерация 11) -->
+      <section class="route" data-route="manager">
+        <div class="page-head">
+          <div class="page-head__title">Дашборд руководителя</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- ONBOARDING (итерация 13) -->
+      <section class="route" data-route="onboarding">
+        <div class="page-head">
+          <div class="page-head__title">Онбординг «Дип:код»</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+      <!-- MOBILE (итерация 13) -->
+      <section class="route" data-route="mobile">
+        <div class="page-head">
+          <div class="page-head__title">Мобильное приложение</div>
+          <div class="page-head__sub">Загрузка...</div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ===== FAB ===== -->
+  <button class="fab" id="chatFab" title="Открыть чат с Орбитой">
+    <span class="fab__pulse"></span>
+    <i class="ti ti-message-chatbot"></i>
+  </button>
+
+</div>
+
+<!-- ===== Пустые placeholder-стили для будущих разделов ===== -->
+<style>
+  /* Стили для будущих экранов будут переопределены позднее */
+</style>
+
+<!-- ===== Scripts ===== -->
+<script src="assets/js/data.js"></script>
+<script src="assets/js/notifications.js"></script>
+<script src="assets/js/reveal.js"></script>
+<script src="assets/js/counters.js"></script>
+<script src="assets/js/router.js"></script>
+
+<!-- Domain modules -->
+<script src="assets/js/chat-responses.js"></script>
+<script src="assets/js/knowledge.js"></script>
+<script src="assets/js/chat.js"></script>
+<script src="assets/js/graph.js"></script>
+<script src="assets/js/search.js"></script>
+
+<!-- Screen modules -->
+<script src="assets/js/screens/dashboard.js"></script>
+<script src="assets/js/screens/chat.js"></script>
+<script src="assets/js/screens/career.js"></script>
+<script src="assets/js/screens/planner.js"></script>
+<script src="assets/js/screens/knowledge.js"></script>
+<script src="assets/js/screens/mentors.js"></script>
+<script src="assets/js/screens/achievements.js"></script>
+<script src="assets/js/screens/manager.js"></script>
+<script src="assets/js/screens/learning.js"></script>
+<script src="assets/js/screens/onboarding.js"></script>
+<script src="assets/js/screens/mobile.js"></script>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

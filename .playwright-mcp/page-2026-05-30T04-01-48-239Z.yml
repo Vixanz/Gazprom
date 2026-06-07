@@ -1,0 +1,224 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+      - navigation [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: Рабочее место
+          - link "Главная" [ref=e14] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e15]
+            - generic [ref=e18]: Главная
+          - link "Чат с Орбитой AI" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e20]
+            - generic [ref=e22]: Чат с Орбитой
+            - generic [ref=e23]: AI
+        - generic [ref=e24]:
+          - generic [ref=e25]: Развитие
+          - link "Карьера" [ref=e26] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e27]
+            - generic [ref=e31]: Карьера
+          - link "Менторы" [ref=e32] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e33]
+            - generic [ref=e37]: Менторы
+          - link "Магазин бонусов" [ref=e38] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e39]
+            - generic [ref=e43]: Магазин бонусов
+        - generic [ref=e44]:
+          - generic [ref=e45]: Управление
+          - link "Команда" [ref=e46] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e47]
+            - generic [ref=e52]: Команда
+      - generic [ref=e53]:
+        - generic [ref=e54]: ИП
+        - generic [ref=e55]:
+          - generic [ref=e56]: Иван Петров
+          - generic [ref=e57]: Senior · грейд 14
+        - link "Выйти" [ref=e58] [cursor=pointer]:
+          - /url: /
+          - img [ref=e59]
+    - main [ref=e62]:
+      - generic [ref=e63]:
+        - heading "Планер дня" [level=1] [ref=e64]
+        - generic [ref=e65]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e66]
+          - generic [ref=e67]: ⌘K
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - button "Сотрудник" [ref=e70]
+            - button "Руководитель" [ref=e71]
+          - button [ref=e72]:
+            - img [ref=e73]
+          - generic [ref=e77]: ИП
+      - generic [ref=e78]:
+        - generic [ref=e80]:
+          - heading "Планер дня" [level=2] [ref=e81]
+          - paragraph [ref=e82]:
+            - img [ref=e83]
+            - text: суббота, 30 мая
+        - generic [ref=e85]:
+          - complementary [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]: Заправка дня
+              - img [ref=e89]
+              - generic [ref=e92]: 0%
+              - generic [ref=e93]: 0 из 7 задач выполнено
+            - button "Перепланировать с Орбитой" [ref=e94]:
+              - img [ref=e95]
+              - text: Перепланировать с Орбитой
+            - button "Сбросить к шаблону" [ref=e97]:
+              - img [ref=e98]
+              - text: Сбросить к шаблону
+            - generic [ref=e101]:
+              - generic [ref=e102]: Статистика
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - generic [ref=e105]: Задач
+                  - generic [ref=e106]: "3"
+                - listitem [ref=e107]:
+                  - generic [ref=e108]: Встреч
+                  - generic [ref=e109]: "2"
+                - listitem [ref=e110]:
+                  - generic [ref=e111]: Окон обучения
+                  - generic [ref=e112]: "2"
+                - listitem [ref=e113]:
+                  - generic [ref=e114]: Всего часов
+                  - generic [ref=e115]: "6.5"
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: Расписание · 8:00 — 20:00
+              - button "Новая задача" [ref=e119]:
+                - img [ref=e120]
+                - text: Новая задача
+            - generic [ref=e121]:
+              - generic [ref=e123]: 08:00
+              - generic [ref=e126]: 09:00
+              - generic [ref=e129]: 10:00
+              - generic [ref=e132]: 11:00
+              - generic [ref=e135]: 12:00
+              - generic [ref=e138]: 13:00
+              - generic [ref=e141]: 14:00
+              - generic [ref=e144]: 15:00
+              - generic [ref=e147]: 16:00
+              - generic [ref=e150]: 17:00
+              - generic [ref=e153]: 18:00
+              - generic [ref=e156]: 19:00
+              - generic [ref=e159]: 20:00
+              - generic [ref=e161]:
+                - generic [ref=e173] [cursor=pointer]:
+                  - img [ref=e174]
+                  - generic [ref=e179]:
+                    - generic [ref=e180]:
+                      - generic [ref=e181]: 09:00
+                      - generic [ref=e182]: 30 мин
+                    - generic [ref=e183]: Daily standup
+                  - generic [ref=e184]:
+                    - button "Отметить выполнено" [ref=e185]:
+                      - img [ref=e186]
+                    - button "Редактировать" [ref=e188]:
+                      - img [ref=e189]
+                    - button "Удалить" [ref=e192]:
+                      - img [ref=e193]
+                - generic [ref=e197] [cursor=pointer]:
+                  - img [ref=e198]
+                  - generic [ref=e201]:
+                    - generic [ref=e202]:
+                      - generic [ref=e203]: 09:30
+                      - generic [ref=e204]: 90 мин
+                    - generic [ref=e205]: "GZP-2042: рефакторинг billing"
+                    - generic [ref=e206]: Текущая задача
+                  - generic [ref=e207]:
+                    - button "Отметить выполнено" [ref=e208]:
+                      - img [ref=e209]
+                    - button "Редактировать" [ref=e211]:
+                      - img [ref=e212]
+                    - button "Удалить" [ref=e215]:
+                      - img [ref=e216]
+                - generic [ref=e220] [cursor=pointer]:
+                  - img [ref=e221]
+                  - generic [ref=e223]:
+                    - generic [ref=e224]:
+                      - generic [ref=e225]: 11:00
+                      - generic [ref=e226]: 30 мин
+                    - generic [ref=e227]: "Курс: Кибербезопасность"
+                  - generic [ref=e228]:
+                    - button "Отметить выполнено" [ref=e229]:
+                      - img [ref=e230]
+                    - button "Редактировать" [ref=e232]:
+                      - img [ref=e233]
+                    - button "Удалить" [ref=e236]:
+                      - img [ref=e237]
+                - generic [ref=e241] [cursor=pointer]:
+                  - img [ref=e242]
+                  - generic [ref=e247]:
+                    - generic [ref=e248]:
+                      - generic [ref=e249]: 11:30
+                      - generic [ref=e250]: 60 мин
+                    - generic [ref=e251]: 1-on-1 с тимлидом
+                    - generic [ref=e252]: Обсуждение трека
+                  - generic [ref=e253]:
+                    - button "Отметить выполнено" [ref=e254]:
+                      - img [ref=e255]
+                    - button "Редактировать" [ref=e257]:
+                      - img [ref=e258]
+                    - button "Удалить" [ref=e261]:
+                      - img [ref=e262]
+                - generic [ref=e266] [cursor=pointer]:
+                  - img [ref=e267]
+                  - generic [ref=e270]:
+                    - generic [ref=e271]:
+                      - generic [ref=e272]: 13:30
+                      - generic [ref=e273]: 120 мин
+                    - generic [ref=e274]: "GZP-2041: код-ревью"
+                    - generic [ref=e275]: 3 PR в очереди
+                  - generic [ref=e276]:
+                    - button "Отметить выполнено" [ref=e277]:
+                      - img [ref=e278]
+                    - button "Редактировать" [ref=e280]:
+                      - img [ref=e281]
+                    - button "Удалить" [ref=e284]:
+                      - img [ref=e285]
+                - generic [ref=e289] [cursor=pointer]:
+                  - img [ref=e290]
+                  - generic [ref=e292]:
+                    - generic [ref=e293]:
+                      - generic [ref=e294]: 15:30
+                      - generic [ref=e295]: 30 мин
+                    - generic [ref=e296]: "Микрокурс: idempotency"
+                  - generic [ref=e297]:
+                    - button "Отметить выполнено" [ref=e298]:
+                      - img [ref=e299]
+                    - button "Редактировать" [ref=e301]:
+                      - img [ref=e302]
+                    - button "Удалить" [ref=e305]:
+                      - img [ref=e306]
+                - generic [ref=e344] [cursor=pointer]:
+                  - img [ref=e345]
+                  - generic [ref=e348]:
+                    - generic [ref=e349]:
+                      - generic [ref=e350]: 09:00
+                      - generic [ref=e351]: 30 мин
+                    - generic [ref=e352]: Тестовая задача из планера
+                  - generic [ref=e353]:
+                    - button "Отметить выполнено" [ref=e354]:
+                      - img [ref=e355]
+                    - button "Редактировать" [ref=e357]:
+                      - img [ref=e358]
+                    - button "Удалить" [ref=e361]:
+                      - img [ref=e362]
+  - button "Open Next.js Dev Tools" [ref=e168] [cursor=pointer]:
+    - img [ref=e169]
+  - alert [ref=e342]
+  - generic [ref=e365]:
+    - generic [ref=e366]: ✓
+    - generic [ref=e368]: Задача добавлена

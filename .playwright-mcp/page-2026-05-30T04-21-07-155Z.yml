@@ -1,0 +1,221 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+      - navigation [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: Рабочее место
+          - link "Главная" [ref=e14] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e15]
+            - generic [ref=e18]: Главная
+          - link "Чат с Орбитой AI" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e20]
+            - generic [ref=e22]: Чат с Орбитой
+            - generic [ref=e23]: AI
+          - link "План на день" [ref=e24] [cursor=pointer]:
+            - /url: /planner
+            - img [ref=e25]
+            - generic [ref=e29]: План на день
+        - generic [ref=e30]:
+          - generic [ref=e31]: Развитие
+          - link "Карьера" [ref=e32] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e33]
+            - generic [ref=e37]: Карьера
+          - link "Менторы" [ref=e38] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e39]
+            - generic [ref=e43]: Менторы
+          - link "Магазин бонусов" [ref=e44] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e46]
+            - generic [ref=e50]: Магазин бонусов
+        - generic [ref=e51]:
+          - generic [ref=e52]: Управление
+          - link "Команда" [ref=e53] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e54]
+            - generic [ref=e59]: Команда
+      - generic [ref=e60]:
+        - generic [ref=e61]: ИП
+        - generic [ref=e62]:
+          - generic [ref=e63]: Иван Петров
+          - generic [ref=e64]: Senior · грейд 14
+        - link "Выйти" [ref=e65] [cursor=pointer]:
+          - /url: /
+          - img [ref=e66]
+    - main [ref=e69]:
+      - generic [ref=e70]:
+        - heading "Магазин бонусов" [level=1] [ref=e71]
+        - generic [ref=e72]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e73]
+          - generic [ref=e74]: ⌘K
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - button "Сотрудник" [ref=e77]
+            - button "Руководитель" [ref=e78]
+          - button [ref=e79]:
+            - img [ref=e80]
+          - generic [ref=e84]: ИП
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - heading "Магазин бонусов" [level=2] [ref=e87]
+          - paragraph [ref=e88]: Зарабатывайте XP за обучение и развитие, обменивайте на реальные плюшки
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: Ваш баланс
+            - generic [ref=e93]:
+              - img [ref=e94]
+              - text: "0"
+              - generic [ref=e96]: XP
+            - generic [ref=e97]: "+0 за сегодня · #2 в команде по росту XP"
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - img [ref=e101]
+              - generic [ref=e103]:
+                - generic [ref=e104]: 8/12
+                - generic [ref=e105]: бейджей
+            - generic [ref=e106]:
+              - img [ref=e108]
+              - generic [ref=e110]:
+                - generic [ref=e111]: "12"
+                - generic [ref=e112]: дней подряд
+            - generic [ref=e113]:
+              - img [ref=e115]
+              - generic [ref=e117]:
+                - generic [ref=e118]: "3"
+                - generic [ref=e119]: награды этом квартале
+        - generic [ref=e120]:
+          - button "Магазин" [ref=e121]:
+            - img [ref=e122]
+            - text: Магазин
+          - button "Мои награды" [ref=e127]:
+            - img [ref=e128]
+            - text: Мои награды
+          - button "Бейджи" [ref=e130]:
+            - img [ref=e131]
+            - text: Бейджи
+          - button "Лидерборд" [ref=e134]:
+            - img [ref=e135]
+            - text: Лидерборд
+        - generic [ref=e137]:
+          - button "Все · 6" [ref=e138]:
+            - text: Все
+            - generic [ref=e139]: · 6
+          - button "Доступно сейчас · 5" [ref=e140]:
+            - text: Доступно сейчас
+            - generic [ref=e141]: · 5
+          - button "Популярные · 2" [ref=e142]:
+            - text: Популярные
+            - generic [ref=e143]: · 2
+          - button "Премиум · 2" [ref=e144]:
+            - text: Премиум
+            - generic [ref=e145]: · 2
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - img [ref=e150]
+              - generic [ref=e152]: 🔥 Популярно
+            - generic [ref=e153]:
+              - generic [ref=e154]: Чашка кофе в корп. кафе
+              - generic [ref=e155]: "В наличии: много"
+              - generic [ref=e156]:
+                - generic [ref=e157]:
+                  - img [ref=e158]
+                  - text: 200 XP
+                - button "Обменять" [ref=e160]
+          - generic [ref=e161]:
+            - img [ref=e164]
+            - generic [ref=e166]:
+              - generic [ref=e167]: Мерч ИТ-кластера
+              - generic [ref=e168]: "В наличии: 12 шт."
+              - generic [ref=e169]:
+                - generic [ref=e170]:
+                  - img [ref=e171]
+                  - text: 1 500 XP
+                - button "Обменять" [ref=e173]
+          - generic [ref=e174]:
+            - generic [ref=e175]:
+              - img [ref=e177]
+              - generic [ref=e179]: ✨ Премиум
+            - generic [ref=e180]:
+              - generic [ref=e181]: Доп. выходной
+              - generic [ref=e182]: "В наличии: 3 в год"
+              - generic [ref=e184]:
+                - generic [ref=e185]: Прогресс
+                - generic [ref=e186]: 86%
+              - generic [ref=e189]:
+                - generic [ref=e190]:
+                  - img [ref=e191]
+                  - text: 5 000 XP
+                - button "Заблокировано" [disabled] [ref=e193]:
+                  - img [ref=e194]
+                  - text: Заблокировано
+          - generic [ref=e197]:
+            - img [ref=e200]
+            - generic [ref=e202]:
+              - generic [ref=e203]: Сессия с экспертом
+              - generic [ref=e204]: "В наличии: много"
+              - generic [ref=e205]:
+                - generic [ref=e206]:
+                  - img [ref=e207]
+                  - text: 3 000 XP
+                - button "Обменять" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - img [ref=e213]
+              - generic [ref=e216]: ✨ Премиум
+            - generic [ref=e217]:
+              - generic [ref=e218]: Выбор обучения вне списка
+              - generic [ref=e219]: "В наличии: много"
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - img [ref=e222]
+                  - text: 4 000 XP
+                - button "Обменять" [ref=e224]
+          - generic [ref=e225]:
+            - generic [ref=e226]:
+              - img [ref=e228]
+              - generic [ref=e232]: 🔥 Популярно
+            - generic [ref=e233]:
+              - generic [ref=e234]: Бренд-мерч Газпром Нефть
+              - generic [ref=e235]: "В наличии: 7 шт."
+              - generic [ref=e236]:
+                - generic [ref=e237]:
+                  - img [ref=e238]
+                  - text: 2 500 XP
+                - button "Обменять" [ref=e240]
+        - generic [ref=e241]:
+          - generic [ref=e242]:
+            - img [ref=e243]
+            - text: Как заработать XP
+          - generic [ref=e245]:
+            - generic [ref=e246]:
+              - img [ref=e248]
+              - generic [ref=e251]:
+                - generic [ref=e252]: Пройти курс
+                - generic [ref=e253]: +200 XP
+            - generic [ref=e254]:
+              - img [ref=e256]
+              - generic [ref=e261]:
+                - generic [ref=e262]: Стать ментором коллеги
+                - generic [ref=e263]: +500 XP
+            - generic [ref=e264]:
+              - img [ref=e266]
+              - generic [ref=e269]:
+                - generic [ref=e270]: Закрыть бейдж
+                - generic [ref=e271]: +150 XP
+            - generic [ref=e272]:
+              - img [ref=e274]
+              - generic [ref=e280]:
+                - generic [ref=e281]: Завершить недельные цели
+                - generic [ref=e282]: +100 XP
+  - button "Open Next.js Dev Tools" [ref=e288] [cursor=pointer]:
+    - img [ref=e289]

@@ -1,0 +1,1207 @@
+[    5668ms] [ERROR] Connecting to 'https://undefined/beacon/report' violates the following Content Security Policy directive: "connect-src 'self'". The action has been blocked. @ https://sso.passport.yandex.ru/push?retpath=https%3A%2F%2Fwww.kinopoisk.ru%2F%3Futm_referrer%3Dwww.google.com&uuid=0bb6e910-bc84-4d64-bbd0-c100579da510:0
+[    5668ms] [ERROR] Connecting to 'https://sso.kinopoisk.ru/beacon/report' violates the following Content Security Policy directive: "connect-src 'self'". The action has been blocked. @ https://sso.passport.yandex.ru/push?retpath=https%3A%2F%2Fwww.kinopoisk.ru%2F%3Futm_referrer%3Dwww.google.com&uuid=0bb6e910-bc84-4d64-bbd0-c100579da510:0
+[    6524ms] [WARNING]  [33m[1m⚠[22m[39m Runtime config is deprecated and will be removed in Next.js 16. Please remove the usage of "next/config" from your project. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/pages/_app-6591e7e3671cf04d.js:11
+[    6677ms] [WARNING] Deprecation warning: use moment.updateLocale(localeName, config) to change an existing locale. moment.defineLocale(localeName, config) should only be used for creating a new locale See http://momentjs.com/guides/#/warnings/define-locale/ for more info. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/05f4fc47-7fbce2998add0ab8.js:0
+[    7585ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://mc.yandex.ru/sync_cookie_image_start?cid=14418063&redirect_domain=mc-internal.metrika.yandex.net&scid=d9aebba5-521a-591b-3168-3aaaed3d4148&token=11047.z4O2bDXxd-z0V113zxVkWBN3RGm7R7rAObf_rJeXD-ZHYi8-qZoptwZFXC9TerUo.VFc0uBCfuO-Nkeqv4_OR3CeTH40%2C:0
+[    7836ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://mc.yandex.ru/sync_cookie_image_start?cid=14418063&redirect_domain=mc-internal.metrika.yandex.net&scid=0be06498-534f-4320-179f-d627e6db8cdc&token=11047.JbOTC1N4a-ZgBVtV-XALPzR8O-1EM3nTdeM2vhoWa7TyyI_RINU-SxnUcJtjSCx-.vzNS1eFppAg2ZnNSyr6WxGbaUeQ%2C:0
+[    8047ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://mc.yandex.ru/sync_cookie_image_start?cid=94649643&redirect_domain=mc-internal.metrika.yandex.net&scid=913f0e14-1bee-d0a6-6f08-5dfdd7325206&token=11047.-dlY5zSL5QCOaS_195AxLvI0ZGiNqGvkoDXyXdoNdRr5XOURDdMF60VOdlOl9NXq.jzmrVuDbeHnA4F4Ezcm-chyRmY0%2C:0
+[    8291ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://www.kinopoisk.ru/?utm_referrer=www.google.com:0
+[    8878ms] [WARNING]  [33m[1m⚠[22m[39m Runtime config is deprecated and will be removed in Next.js 16. Please remove the usage of "next/config" from your project. @ https://yastatic.net/s3/kinopoisk-frontend/hd-www/release/_next/static/chunks/pages/_app-2effc087018a8598.js:0
+[    9427ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://hd.kinopoisk.ru/:0
+[    9451ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://avatars.mds.yandex.net/get-bunker/56833/2958153a581311f184af0a904f0c2831/200x90:0
+[    9540ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://mc.yandex.ru/sync_cookie_image_start?cid=48924740&redirect_domain=mc-internal.metrika.yandex.net&scid=b397b94f-6be1-3e9f-913d-f900609855ee&token=11047.J3s2MKzD3vgsWlvzXi5MNOXWJxLP2ApjoZEDmCcT3C6SSyYG7fYmEH1o1WMuv8j7.ba6oFHDH37tENfSG3lISnk1jhZc%2C:0
+[   13815ms] [WARNING]  [33m[1m⚠[22m[39m Runtime config is deprecated and will be removed in Next.js 16. Please remove the usage of "next/config" from your project. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/pages/_app-6591e7e3671cf04d.js:11
+[   13863ms] [WARNING] Deprecation warning: use moment.updateLocale(localeName, config) to change an existing locale. moment.defineLocale(localeName, config) should only be used for creating a new locale See http://momentjs.com/guides/#/warnings/define-locale/ for more info. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/05f4fc47-7fbce2998add0ab8.js:0
+[   14742ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://www.kinopoisk.ru/?utm_referrer=www.google.com:0
+[   14923ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://storage.mds.yandex.net/get-bstor/17660834/45c205bf-24bd-4a22-b0a7-06f88b54a567.js:12
+[   18168ms] [WARNING]  [33m[1m⚠[22m[39m Runtime config is deprecated and will be removed in Next.js 16. Please remove the usage of "next/config" from your project. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/pages/_app-6591e7e3671cf04d.js:11
+[   18393ms] [WARNING] Deprecation warning: use moment.updateLocale(localeName, config) to change an existing locale. moment.defineLocale(localeName, config) should only be used for creating a new locale See http://momentjs.com/guides/#/warnings/define-locale/ for more info. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/05f4fc47-7fbce2998add0ab8.js:0
+[   18406ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://www.kinopoisk.ru/lists/categories/movies/1/:0
+[   20897ms] [ERROR] No subpage movieList.client. @ https://www.kinopoisk.ru/lists/categories/movies/1/:0
+[   20897ms] [ERROR] No subpage movieList.client. @ https://www.kinopoisk.ru/lists/categories/movies/1/:0
+[   26344ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://storage.mds.yandex.net/get-bstor/17660834/45c205bf-24bd-4a22-b0a7-06f88b54a567.js:12
+[   29958ms] [WARNING]  [33m[1m⚠[22m[39m Runtime config is deprecated and will be removed in Next.js 16. Please remove the usage of "next/config" from your project. @ https://yastatic.net/s3/kinopoisk-frontend/hd-www/release/_next/static/chunks/pages/_app-2effc087018a8598.js:0
+[   30166ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://avatars.mds.yandex.net/get-bunker/56833/2958153a581311f184af0a904f0c2831/200x90:0
+[   30167ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://hd.kinopoisk.ru/:0
+[  166948ms] [ERROR] TypeError: Cannot read properties of null (reading 'sendMessage')
+    at dt.sendMessage (https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:458:482)
+    at dt.Rd (https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:468:472)
+    at X.C (https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:529:314)
+    at XJd (https://www.google.com/xjs/_/js/k=xjs.s.ru.0pONHL8CVBg.2019.O/ck=xjs.s.2JBydqG-ok8.L.B1.O/am=AAAQAAAABAEAAAAAAAAAAAAQAIAIAAAAAAAAAAAAAAAAAAAAgAAgAAAAAQAAAAAAAAAAAAEAAAAAEAAAAAAAhIAAAMAAAIBAAAQAAIASACAAAAoAAAAAAgAAAAAAAAAK9QEEADAAAAAAAIAHAAOECAAAAAAAAAAAAECAAAIQQAIAAAAAEAAAIAAAAAAAAQAAAAgAAAAAGADAAAAQQBIAAACgQgEAAAQAAAQAAAAAAAAAAACCCAAAAEggAQAA_G2-AR4AAAAAMAAAAAAAAAgAAAAAAAAAEAAAAMBAIg0AAAAAAACAMGABAAAACAYAABAABARAAAAAAAAAAAISgAAACBgAEAAAAAEAAAAAAAAACAAgCIUAAAgACkBAAABAAOAAAAAAAAAAAAQEAAAAAAACAAACABAQgBBAAAAAAAAgAAAoAAEAAAA5AAAAAAAAABCIAEAAAgBGkAEASBQAQAQAIAAABgAARAAAAACAAiCABD8AIAABAAAAAABwAgAAAAAQEAAAACABYAkEAgAMAAAAAMgB8HgADhEUAAAAAAAAAAAAAAAAAAAAAAAAAAABUADjQPILAiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkCJsCgAAAAAAYGsAQA/d=0/dg=0/br=1/ujg=1/rs=ACT90oGhKtT51X6VQVD1Tv0DOXRiEkMicA/cb=loaded_h_0/m=sy9a,byfTOb,lsjVmc,LEikZe,sy98,kWgXee,ovKuLd,sgY6Zb,qafBPd,ebZ3mb,dowIGb,sy6ah,sy3hb,DpX64d,uKlGbf,sy6ai,EufiNb,sy1kg,gHhSjd,sy1kj,uUzMF,kN1Sic,sy1kn,sy1kk,Zby8rf,sy9qz,sy5mz,zmptHf,sy3hu,w4UyN,sy3uh,sy3ta,sy3uf,sy9my,sy9mx,sy85o,sy7yj,sy7x8,sy7vt,sy7vq,sy7un,sy7tv,sy7gx,sy78y,sy76j,sy71c,sy70y,sy70x,sy70w,sy6ze,sy6zb,sy6za,sy6z1,sy6xj,sy6tu,sy6si,sy6sg,sy6s4,sy6jp,sy5wr,sy5wl,sy4ym,sy4th,sy4g2,sy4fm,sy4cv,sy4cq,sy3ur,sy3u1,sy28z,sy28y,mGCtob,Snahre,sy3uw,sy9mw,QtOnSd,kNibNd,phtgnf,hvtMT,u09RR,HTSAKd,sy5q1,sy3un,yMpBcb,sy5h2,sy3sy,y9WHyc,NJJMEe,QMVPaf,L8KGxe,wV5Pjc,ZNKFGf,sy2se,sy1p9,sy1t5,g9xvRd,sy3up,sy3uo,sy3uv,sy3uq,sy5gh,sy565,sy50o,sy4bu,sy3uu,sy3um,sy3uk,PJdUfd,sy3u2,sy18l,sy182,sy3u3,sy3u4,sy3sz,sy17r,sy17o,sy17n,sy162,sy17p,sy17e,sy17f,sy17d,sy176,sy177,sy175,sy174,sy17s,sy17b,sy17c,sy173,sy178,sy39g,sy39h,sy13u,sy13v,syhm,sy3uj,sy3tw,sy2pz,syv2,sy3tx,sy3u6,sy3tv,sy3tb,sy3id,sy3ic,sy3i7,sy21r,Sp69O,OoK5v,PMS6Sd,rmWaj,KkR2Z,sy100,syy1,sywj,Mbif2,ipWLfe,sy34m,sy34l,Kqhykb,CIZTGb,sy1p8,sy1p5,sy1p6,sy1p4,sy1p1,HIg7cd,sy103,QVaUhf,sy1pe,sy1pd,sy1pb,sy1pc,SJpD2c,eAR4Hf,sy6b0,nN2e1e,kQvlef,sy38c,WlNQGd,sy1v7,sy1w5,Tia57b,KpRAue,X8jtef,sy6b1,OXpAmf,sy5qq,sy376,sy15p,syvd,sypb,sy1u2,sy1u0,sy1u3,sy5qp,nRwWne,sy4c9,sy4c5?cb=121509378&xjs=s3:608:79)
+    at https://www.google.com/xjs/_/js/k=xjs.s.ru.0pONHL8CVBg.2019.O/ck=xjs.s.2JBydqG-ok8.L.B1.O/am=AAAQAAAABAEAAAAAAAAAAAAQAIAIAAAAAAAAAAAAAAAAAAAAgAAgAAAAAQAAAAAAAAAAAAEAAAAAEAAAAAAAhIAAAMAAAIBAAAQAAIASACAAAAoAAAAAAgAAAAAAAAAK9QEEADAAAAAAAIAHAAOECAAAAAAAAAAAAECAAAIQQAIAAAAAEAAAIAAAAAAAAQAAAAgAAAAAGADAAAAQQBIAAACgQgEAAAQAAAQAAAAAAAAAAACCCAAAAEggAQAA_G2-AR4AAAAAMAAAAAAAAAgAAAAAAAAAEAAAAMBAIg0AAAAAAACAMGABAAAACAYAABAABARAAAAAAAAAAAISgAAACBgAEAAAAAEAAAAAAAAACAAgCIUAAAgACkBAAABAAOAAAAAAAAAAAAQEAAAAAAACAAACABAQgBBAAAAAAAAgAAAoAAEAAAA5AAAAAAAAABCIAEAAAgBGkAEASBQAQAQAIAAABgAARAAAAACAAiCABD8AIAABAAAAAABwAgAAAAAQEAAAACABYAkEAgAMAAAAAMgB8HgADhEUAAAAAAAAAAAAAAAAAAAAAAAAAAABUADjQPILAiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkCJsCgAAAAAAYGsAQA/d=0/dg=0/br=1/ujg=1/rs=ACT90oGhKtT51X6VQVD1Tv0DOXRiEkMicA/cb=loaded_h_0/m=sy9a,byfTOb,lsjVmc,LEikZe,sy98,kWgXee,ovKuLd,sgY6Zb,qafBPd,ebZ3mb,dowIGb,sy6ah,sy3hb,DpX64d,uKlGbf,sy6ai,EufiNb,sy1kg,gHhSjd,sy1kj,uUzMF,kN1Sic,sy1kn,sy1kk,Zby8rf,sy9qz,sy5mz,zmptHf,sy3hu,w4UyN,sy3uh,sy3ta,sy3uf,sy9my,sy9mx,sy85o,sy7yj,sy7x8,sy7vt,sy7vq,sy7un,sy7tv,sy7gx,sy78y,sy76j,sy71c,sy70y,sy70x,sy70w,sy6ze,sy6zb,sy6za,sy6z1,sy6xj,sy6tu,sy6si,sy6sg,sy6s4,sy6jp,sy5wr,sy5wl,sy4ym,sy4th,sy4g2,sy4fm,sy4cv,sy4cq,sy3ur,sy3u1,sy28z,sy28y,mGCtob,Snahre,sy3uw,sy9mw,QtOnSd,kNibNd,phtgnf,hvtMT,u09RR,HTSAKd,sy5q1,sy3un,yMpBcb,sy5h2,sy3sy,y9WHyc,NJJMEe,QMVPaf,L8KGxe,wV5Pjc,ZNKFGf,sy2se,sy1p9,sy1t5,g9xvRd,sy3up,sy3uo,sy3uv,sy3uq,sy5gh,sy565,sy50o,sy4bu,sy3uu,sy3um,sy3uk,PJdUfd,sy3u2,sy18l,sy182,sy3u3,sy3u4,sy3sz,sy17r,sy17o,sy17n,sy162,sy17p,sy17e,sy17f,sy17d,sy176,sy177,sy175,sy174,sy17s,sy17b,sy17c,sy173,sy178,sy39g,sy39h,sy13u,sy13v,syhm,sy3uj,sy3tw,sy2pz,syv2,sy3tx,sy3u6,sy3tv,sy3tb,sy3id,sy3ic,sy3i7,sy21r,Sp69O,OoK5v,PMS6Sd,rmWaj,KkR2Z,sy100,syy1,sywj,Mbif2,ipWLfe,sy34m,sy34l,Kqhykb,CIZTGb,sy1p8,sy1p5,sy1p6,sy1p4,sy1p1,HIg7cd,sy103,QVaUhf,sy1pe,sy1pd,sy1pb,sy1pc,SJpD2c,eAR4Hf,sy6b0,nN2e1e,kQvlef,sy38c,WlNQGd,sy1v7,sy1w5,Tia57b,KpRAue,X8jtef,sy6b1,OXpAmf,sy5qq,sy376,sy15p,syvd,sypb,sy1u2,sy1u0,sy1u3,sy5qp,nRwWne,sy4c9,sy4c5?cb=121509378&xjs=s3:608:456
+    at https://www.google.com/xjs/_/js/k=xjs.s.ru.0pONHL8CVBg.2019.O/ck=xjs.s.2JBydqG-ok8.L.B1.O/am=AAAQAAAABAEAAAAAAAAAAAAQAIAIAAAAAAAAAAAAAAAAAAAAgAAgAAAAAQAAAAAAAAAAAAEAAAAAEAAAAAAAhIAAAMAAAIBAAAQAAIASACAAAAoAAAAAAgAAAAAAAAAK9QEEADAAAAAAAIAHAAOECAAAAAAAAAAAAECAAAIQQAIAAAAAEAAAIAAAAAAAAQAAAAgAAAAAGADAAAAQQBIAAACgQgEAAAQAAAQAAAAAAAAAAACCCAAAAEggAQAA_G2-AR4AAAAAMAAAAAAAAAgAAAAAAAAAEAAAAMBAIg0AAAAAAACAMGABAAAACAYAABAABARAAAAAAAAAAAISgAAACBgAEAAAAAEAAAAAAAAACAAgCIUAAAgACkBAAABAAOAAAAAAAAAAAAQEAAAAAAACAAACABAQgBBAAAAAAAAgAAAoAAEAAAA5AAAAAAAAABCIAEAAAgBGkAEASBQAQAQAIAAABgAARAAAAACAAiCABD8AIAABAAAAAABwAgAAAAAQEAAAACABYAkEAgAMAAAAAMgB8HgADhEUAAAAAAAAAAAAAAAAAAAAAAAAAAABUADjQPILAiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkCJsCgAAAAAAYGsAQA/d=0/dg=0/br=1/ujg=1/rs=ACT90oGhKtT51X6VQVD1Tv0DOXRiEkMicA/cb=loaded_h_0/m=sy9a,byfTOb,lsjVmc,LEikZe,sy98,kWgXee,ovKuLd,sgY6Zb,qafBPd,ebZ3mb,dowIGb,sy6ah,sy3hb,DpX64d,uKlGbf,sy6ai,EufiNb,sy1kg,gHhSjd,sy1kj,uUzMF,kN1Sic,sy1kn,sy1kk,Zby8rf,sy9qz,sy5mz,zmptHf,sy3hu,w4UyN,sy3uh,sy3ta,sy3uf,sy9my,sy9mx,sy85o,sy7yj,sy7x8,sy7vt,sy7vq,sy7un,sy7tv,sy7gx,sy78y,sy76j,sy71c,sy70y,sy70x,sy70w,sy6ze,sy6zb,sy6za,sy6z1,sy6xj,sy6tu,sy6si,sy6sg,sy6s4,sy6jp,sy5wr,sy5wl,sy4ym,sy4th,sy4g2,sy4fm,sy4cv,sy4cq,sy3ur,sy3u1,sy28z,sy28y,mGCtob,Snahre,sy3uw,sy9mw,QtOnSd,kNibNd,phtgnf,hvtMT,u09RR,HTSAKd,sy5q1,sy3un,yMpBcb,sy5h2,sy3sy,y9WHyc,NJJMEe,QMVPaf,L8KGxe,wV5Pjc,ZNKFGf,sy2se,sy1p9,sy1t5,g9xvRd,sy3up,sy3uo,sy3uv,sy3uq,sy5gh,sy565,sy50o,sy4bu,sy3uu,sy3um,sy3uk,PJdUfd,sy3u2,sy18l,sy182,sy3u3,sy3u4,sy3sz,sy17r,sy17o,sy17n,sy162,sy17p,sy17e,sy17f,sy17d,sy176,sy177,sy175,sy174,sy17s,sy17b,sy17c,sy173,sy178,sy39g,sy39h,sy13u,sy13v,syhm,sy3uj,sy3tw,sy2pz,syv2,sy3tx,sy3u6,sy3tv,sy3tb,sy3id,sy3ic,sy3i7,sy21r,Sp69O,OoK5v,PMS6Sd,rmWaj,KkR2Z,sy100,syy1,sywj,Mbif2,ipWLfe,sy34m,sy34l,Kqhykb,CIZTGb,sy1p8,sy1p5,sy1p6,sy1p4,sy1p1,HIg7cd,sy103,QVaUhf,sy1pe,sy1pd,sy1pb,sy1pc,SJpD2c,eAR4Hf,sy6b0,nN2e1e,kQvlef,sy38c,WlNQGd,sy1v7,sy1w5,Tia57b,KpRAue,X8jtef,sy6b1,OXpAmf,sy5qq,sy376,sy15p,syvd,sypb,sy1u2,sy1u0,sy1u3,sy5qp,nRwWne,sy4c9,sy4c5?cb=121509378&xjs=s3:569:932
+    at _.Nh.v (https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:128:285)
+    at Array.forEach (<anonymous>)
+    at _.Vd (https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:69:881)
+    at Ph (https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:127:680) @ https://www.gstatic.com/og/_/js/k=og.asy.en_US.jBzymAlzJ6A.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads/exm=/d=1/ed=1/rs=AA2YrTtuUIIh-eJYlSSYynFJl89Tc3IfKA:126
+[  171081ms] [WARNING]  [33m[1m⚠[22m[39m Runtime config is deprecated and will be removed in Next.js 16. Please remove the usage of "next/config" from your project. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/pages/_app-6591e7e3671cf04d.js:11
+[  171104ms] [WARNING] Deprecation warning: use moment.updateLocale(localeName, config) to change an existing locale. moment.defineLocale(localeName, config) should only be used for creating a new locale See http://momentjs.com/guides/#/warnings/define-locale/ for more info. @ https://yastatic.net/s3/kinopoisk-frontend/frontend-www/release/_next/static/chunks/05f4fc47-7fbce2998add0ab8.js:0
+[  171659ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://www.kinopoisk.ru/series/913033/:0
+[  188206ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://storage.mds.yandex.net/get-bstor/17660834/45c205bf-24bd-4a22-b0a7-06f88b54a567.js:12
+[  188442ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/:0
+[  189065ms] [INFO] [Kinobox] Initializing. Version: 2025-10-28 @ https://fbphdplay.top/kinobox.js:0
+[  189386ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://fbdomen.cfd/series/913033/:0
+[  189463ms] [INFO] [Kinobox] Switch to player: Alloha @ https://fbphdplay.top/kinobox.js:0
+[  189463ms] [INFO] [Kinobox] Loading iframe: https://theatre.stravers.live/?token_movie=adcc459c6e12a07a9fe92bf56f37b3&token=45e20a5f584becf7a64dffb7174ddf @ https://fbphdplay.top/kinobox.js:0
+[  190101ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/favicon.ico:0
+[  190102ms] [LOG] {name: Полицейский с Рублёвки, original_name: Policeman from Rublevka, alternative_name: null, year: 2016, category: 2} @ https://fbdomen.cfd/titlename.js:8
+[  190437ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://vak345.com/csn/202605301257.js?v=03208824bea369b060dba1f2083d6a4c&_t=1780135054535.535&ma=9116051a-6199-899a-7c7c-97a3674a9cca&retry=1&rnd=1780135054880:0
+[  191026ms] [WARNING] test ready @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  191431ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://imasdk.googleapis.com/cekh8i:0
+[  192989ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://px.adhigh.net/p/cm/adriver?u=A5WZQAiNQTvY4OL59Tky_og:0
+[  192995ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.adriver.ru/cgi-bin/sync.cgi?dsp_id=117&external_id=Dkhdt-ZzqjPwulY707FM:0
+[  192996ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://redirect.frontend.weborama.fr/rd?url=https%3A%2F%2Fssp.adriver.ru%2Fcgi-bin%2Fsync.cgi%3Fssp_id%3D20323%26external_id%3D%7BWEBO_CID%7D:0
+[  193003ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/cookiesync/dsp/soloway-video?uid=A5WZQAiNQTvY4OL59Tky_og:0
+[  193008ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.adriver.ru/cgi-bin/sync.cgi?ssp_id=20323&external_id=r/LZzysjMpK5TF.8nM2Cou:0
+[  193008ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://top-fwz1.mail.ru/counter?id=3198035;pid=A5WZQAiNQTvY4OL59Tky_og:0
+[  193008ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.new-programmatic.com/userbind?src=adr&id=A5WZQAiNQTvY4OL59Tky_og:0
+[  193017ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a5wzqainqtvy4ol59tky_og-adr.ops.beeline.ru/p?ssp=adr&id=A5WZQAiNQTvY4OL59Tky_og:0
+[  193017ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://www.acint.net/rmatch?dp=85&euid=A5WZQAiNQTvY4OL59Tky_og&r=https%3A%2F%2Fssp.adriver.ru%2Fcgi-bin%2Fsync.cgi%3Fdsp_id%3D153%26external_id%3D%24%7BUSER_ID%7D:0
+[  193024ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sm.rtb.mts.ru/p?ssp=adriver&id=A5WZQAiNQTvY4OL59Tky_og:0
+[  193024ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.bumlam.com/?src=adr2&uid=A5WZQAiNQTvY4OL59Tky_og:0
+[  193160ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://traffaret.com/s/traff.js:0
+[  193187ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://worker.sttsmntz.ru/stats/format:0
+[  193350ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/adv/kbDH64c7yFY_jqB7YcKn5B9WNUO9jTf4R-Iv8-tMa5Tv5jEM4bDUdA/jsvpaid:0
+[  193354ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/adv/kbDH64c7yFY_jqB7YcKn5B9WNUO9jTf4R-Iv8-tMa5RmKT8mMTS4mQ/jsvpaid:0
+[  193354ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/ad/1271433:0
+[  193441ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/adv/kbDH64c7yFY_jqB7YcKn5B9WNUO9jTf4R-Iv8-tMa5TYTHVthG6trA/jsvpaid:0
+[  193534ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://6a6c401861.ad.moe.video/vast?pid=12173&vpt=sticky&advertCount=5&backendCount=2&vt=vpaid&vl=0&rnd=1780135058.9581282&referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F:0
+[  193585ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://c3bd1c6861ad.moe.video/vast?pid=10107&vpt=sticky&advertCount=5&backendCount=2&vt=vpaid&vl=0&rnd=1780135059.0464535&referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F:0
+[  193585ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://c3bd1c6861.ad.moe.video/vast?pid=10107&vpt=sticky&advertCount=5&backendCount=2&vt=vpaid&vl=0&rnd=1780135058.9591641&referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F:0
+[  193638ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.bidster.net/vast/11b02a40-fb49-4f06-b6fa-9083f5088b3f?domain=fbdomen.cfd&page=%2Fseries%2F913033%2F&width=1440&height=330:0
+[  193716ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://code.moviead55.ru/vast2?key=03208824bea369b060dba1f2083d6a4c&sid=autoplay&cp.adsource=KW2&cp.adtype=pre&vt=100&fp=[fp]&w=1440&h=330&vid=&fpro=&rdd1=true&ma=9116051a-6199-899a-7c7c-97a3674a9cca&tanc=https%3A%2F%2Ffbdomen.cfd&suri=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&cp.session=a547080b-afaf-09e0-a1f3-98f0b7341e11&cp.referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&cp.cb=fa15f027-034b-c53e-50c8-26a608e759ad:0
+[  193737ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://adv.widdimo.com/vast/57z9Elgqx?pageUrl=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F:0
+[  193947ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.bidster.net/vast/cd7540f3-b255-4cf9-bc87-20a3786a6348?domain=fbdomen.cfd&page=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&width=1440&height=330:0
+[  193986ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.adseedtech.com/vast/be1b7cd3-c982-488b-99ce-0d2443c596bf?domain=fbdomen.cfd:0
+[  194014ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb-track.programmatica.com/track/vast/xzGAMBy_dJMmCnU-rYeC2LWi-558IjBDNWGstv5s75hzB8ETvp1ZeIgRKkPwDvKeZg_IEMe1Lp4697UqFqwVUZaLgjVqDAlks1vc5bexxs43c2t0GNtvUGHAYeoxF3QCF-KYQEvocSp_qRYDGr0RPrWXvPQeMrSxjHRMZu-PUQD3n81t0h_dlc_U0iE_3bvWfMAABGIrH6TWA5MX7O5zR_13fnl6iiKn2YymXTqZq93JQbP90mqvcJgKIhlBzPoRQ6xogTTLP6TFz5KXclONEV690NYKJczOjQNuHnmck5GRk-eVuvxTpVI3rHzSxZ7HawwlergRywpr-wQqA6sNpfgFUGawZmvGDv33bg2quw7qPnEYwgarbCX5blmzEER0Sqv6euFx_smEkH8hvEkqwaC4dKI2MImVROKZTNH4HsKp9Ah79-_aYEAk21bNDd1LYmYyy--sPsogjhquE8JT6EdMNxIBXEPJUiga6dQlkW6qhz__HYqd-Gm2MOOhN3cL7fghdYbGlSLxQRNsRydxbMORccZHP084XNZKcc7aoDCpZZGLY8ohD5-s2tzANY7q8ei8TFE_GYXpRuoDKSilnal1d-PgL7yQC1VPioSQVNAb6MO2WgKRY3wZZhQG1PytL4MTUaLO6eaFAoic2pamhT9eZ1W2iUa8jf3qWc66O0sorejr4dZRJNbmF7fs6u25HlD9UEfjk3GPklT_n-w1DGryI4bKuLMyT473RxlhU1elkRGMHxcjTWj_w7d2sJekg_uw5SX_TTTon0IIFGlX7A?code=303:0
+[  194173ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.adseedtech.com/vast/6076b509-a29b-42e0-8cbc-15f7d3d2d1f1?domain=fbdomen.cfd&page=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&width=1440&height=330:0
+[  194334ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://servers1.adriver.ru/mf/0014450/0014450751/0/10.mp4:0
+[  194417ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  195050ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cdn1.moe.video/player/mvplayer.min.js:0
+[  197024ms] [WARNING] Unsupported quality option: 480, using 360 instead @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  197470ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.gonet-ads.com/match/videohead?id=37Z6VnC02c7UFE:0
+[  198128ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://a.atraffic.ru/sync?ssp=3&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198183ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.ussp.io/sync?ssp=3712:0
+[  198230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cr.frontend.weborama.fr/cr?key=techdig&url=https%3A%2F%2Fsync.opendsp.ru%2Fmatch%2Fweborama%3Fid%3DMTlkNjY5Y2M2OGM4MTZhMA:0
+[  198242ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cs.alfasense.com/p?ssp=ot&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198245ms] [ERROR] WebSocket connection to 'wss://theatre.stravers.live/ws/?sid=0THnnYS-bbBupkgkOBCfse9F7yesX-U2f6fS3RarI74kY5xp4PLSvpQqMU-vXSIz60ACSuJ5dJYS-lejfNSPMvXVH0sXtK0RkTKGzT42RHUzxL0APn8i1eDZf3ymg5OueLKyDmXPgq3cxtkT3p0x3VUrmvM17tbxQwoP47VAsM6G2-IPiuQ1vHNUazLQep_bcBAs59gkwt6s_rqeEBtWTOKbzYhHUtasVy9SU4sXTJh8-kVOQaeQt5j18RZfSFdMwKh7qhBIB6SnxQnd5UyC-KYuAVeLOSWKioeI8UVvuzvcHtenWzViYoWf_Go9_6qf-nVD&v=2.1&t=1780135063677' failed: Error in connection establishment: net::ERR_CONNECTION_RESET @ https://theatre.stravers.live/?token_movie=adcc459c6e12a07a9fe92bf56f37b3&token=45e20a5f584becf7a64dffb7174ddf:10
+[  198245ms] [ERROR] [WS] error attempt=0 reconn=false @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  198247ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adspector.io/sync?ssp=97:0
+[  198254ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.com.ru/otmrtb-sync?uid=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198255ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.targetrtb.com/userbind?src=otm&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198259ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adspector.io/sync?ssp=24&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://s.suprion.ru/p?s=otm&u=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198262ms] [WARNING] Unsupported quality option: 480, using 360 instead @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  198263ms] [WARNING] [WS] close code=1006 reason=- wasOpen=false attempt=0 val=null @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  198287ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adlook.tech/sync?ssp=2:0
+[  198288ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://vma.mts.ru/match/second?ssp=26&exu=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198290ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cs.agency2.ru/p?ssp=ai:0
+[  198294ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://fcgi4.gnezdo.ru/cookie_matching/otmvideonow_ssp/?id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198294ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://redirect.frontend.weborama.fr/rd?url=https%3A%2F%2Fsync.dmp.otm-r.com%2Fmatch%2Fweborama%3Fid%3D{WEBO_CID}:0
+[  198298ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://dmg.digitaltarget.ru/1/7493/i/i?a=656&e=NmExYWI0OTIyYzRlYTUxMQ%3D%3D&i=123:0
+[  198301ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.zentotem.net/match?sspuid=d55ptqc00bhvk4mlshlg&userid=NmExYWI0OTIyYzRlYTUxMQ%3D%3D&rt=https%3A%2F%2Fsync.dmp.otm-r.com%2Fmatch%2Fzentotem%3Fid%3D%7B%7Boui%7D%7D:0
+[  198305ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.upravel.com/image?source=otm&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D&return_url=https%3A%2F%2Fsync.dmp.otm-r.com%2Fmatch%2Fmgcomm%3Fid%3D%7BUID%7D:0
+[  198306ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.upravel.com/aidata/sync?back=SYNC:0
+[  198308ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adspector.io/sync?ssp=99:0
+[  198310ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.ussp.io/sync?ssp=3031&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198313ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://an.yandex.ru/mapuid/videonowssp/:0
+[  198318ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adiam.tech/sync?ssp=45&id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198321ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://an.yandex.ru/mapuid/otmrtbis/NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198380ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://px.adhigh.net/p/cm/otm_video:0
+[  198402ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ck.silvermob.com/sync?pid=458&uid=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198423ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cache.betweendigital.com/sections/2/4824296.js:0
+[  198445ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://x.ctrltech.ai/usersync/ssp/17:0
+[  198449ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cr-frontend.weborama-tech.ru/cr?key=otm&url=https%3A%2F%2Fsync.dmp.otm-r.com%2Fmatch%2Fweborama%3Fid%3D{WEBO_CID}:0
+[  198450ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adspector.io/sync?ssp=96:0
+[  198452ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=12&b=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198503ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://r.utraff.com/sync?ssp=3423:0
+[  198505ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.otm-r.com/match/stable?mpid=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198526ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.gonet-ads.com/match/OTM?rid=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  198530ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.lotus-dsp.ru/sync?id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D&ssp=BeelineADX:0
+[  198532ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm.pxltag.com/sync?platform_id=16cc021f70444fd5bed72d4d41ecab34&external_id=NmExYWI0OTIyYzRlYTUxMQ%3D%3D&sync_url=https%3A%2F%2Fsync.dmp.otm-r.com%2Fmatch%2Fadwile_dsp%3Fid%3D%7Binner_id%7D:0
+[  198544ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.linkssp.ru/cm?key=f911d1553e49195bb434273dc63408fd&location=https%3A%2F%2Fsync.dmp.otm-r.com%2Fmatch%2Flink%3Fid%3D%7Buid%7D:0
+[  198554ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://7645621857316414737-otm.ops.beeline.ru/p?ssp=otm&id=7645621857316414737:0
+[  198578ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm-ssp.voxexchange.io/sync/69dcb63770e7b2a6a44010c9?evid=:0
+[  203281ms] [WARNING] safetyTimeOut 13816.900000035763 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  203915ms] [WARNING] adtagstartloading 14450.600000023842 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  205479ms] [WARNING] adtagstartloading 16014.700000047684 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  205922ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://kimberlite.io/rtb/pix/v0/OaeaFkV2ySLm-PNt_Mj1Mr_C-vo/PfNybAUAKCoRZ3B1Yl91aWRkMjExM2JzaSBCY2NuaSC1AWN2YXIgmeeWlQRiY2kg4afRiAZmZG9tYWlua2ZiZG9tZW4uY2ZkYmJpAGNhcGkDY3NzcCcJc2t5YWR2ZXJ0Z3NpdGVfaWQgobCaBGNiaWRuYWhxMG5RZlU2cTRBRFFjZHNwa21lZGlhc25pcGVyaHNpdGVfdWlkZDQwOThjZGV2Z2Rlc2t0b3BiY3Rkc2l0ZWJkaQ1iaXBtOTUuMjUuMTY3LjE0Nw:0
+[  205927ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://kimberlite.io/rtb/pix/s0/KT4-4rVd0iPctPMSZRibuIYfo3s/PfNybAUAKCoRZ3B1Yl91aWRkMjExM2JzaSBCY2NuaSC1AWN2YXIgmeeWlQRiY2kg4afRiAZmZG9tYWlua2ZiZG9tZW4uY2ZkYmJpAGNhcGkDY3NzcCcJc2t5YWR2ZXJ0Z3NpdGVfaWQgobCaBGNiaWRuYWhxMG5RZlU2cTRBRFFjZHNwa21lZGlhc25pcGVyaHNpdGVfdWlkZDQwOThjZGV2Z2Rlc2t0b3BiY3Rkc2l0ZWJkaQ1iaXBtOTUuMjUuMTY3LjE0Nw:0
+[  206036ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.bumlam.com/new/a/CgjLXdZeRSjKXhDnjYiXAhid6erQBg**?src=v&s_showgif=1&s_actid=renderv0&rnd=0.44620039335701445:0
+[  206131ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:0
+[  206168ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.bumlam.com/new/a/CgjLXdZeRSjKXhDnjYiXAhid6erQBg**?src=v&s_showgif=1&s_actid=renderv1&rnd=0.5920092786745758:0
+[  206886ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://srv224.com/z__P-sCEgA74Z-sVtBqreMnxl98H4B7xVpI3KkUIh8GhJapGnjL-7TLo3jlfs8W2AVhyyqZNKar9bVX1v-_j25DlwE7w6uDY:0
+[  206887ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://static.terratraf.com/helper/info.js:0
+[  206889ms] [WARNING] adtagstartloading 17424.80000001192 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  207001ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://afm01.com/go/336?sub1=534:0
+[  207001ms] [WARNING] Error: TypeError: Failed to fetch
+    at ws.fetchVAST (https://theatre.stravers.live/js/rmp-vast.min.js?v=2.43:1:198034) @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  207002ms] [WARNING] adtagstartloading 17537.900000035763 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  207149ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.bumlam.com/new/vs/CgjLXdZeRSjKXhDnjYiXAhid6erQBg**:0
+[  207635ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://r3.adstag0102.xyz/code/video-steam/?id=14&vast=3&channel1=fbdomen.cfd:0
+[  207635ms] [WARNING] Error: TypeError: Failed to fetch
+    at ws.fetchVAST (https://theatre.stravers.live/js/rmp-vast.min.js?v=2.43:1:198034) @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  207636ms] [WARNING] safetyTimeOut 18172.700000047684 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  208109ms] [WARNING] adtagstartloading 18645.700000047684 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  208457ms] [WARNING] adtagstartloading 18993.600000023842 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  209914ms] [WARNING] adtagstartloading 20449.80000001192 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  211271ms] [WARNING] adtagstartloading 21807.80000001192 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  211274ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://r3.adstag0102.xyz/code/video-steam/?id=14&vast=3&channel1=fbdomen.cfd:0
+[  211274ms] [WARNING] Error: TypeError: Failed to fetch
+    at ws.fetchVAST (https://theatre.stravers.live/js/rmp-vast.min.js?v=2.43:1:198034) @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  211275ms] [WARNING] safetyTimeOut 21811.200000047684 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  211423ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/favicon.ico:0
+[  211532ms] [WARNING] PM count 1, count view 0 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  211728ms] [WARNING] PM count 2, count view 0 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  217983ms] [LOG] InventoryCore 2.1.6 added to page @ https://watchfeed.tv/inventory/core.js:0
+[  218021ms] [LOG] InventoryCore 2.1.6 constructor {type: banner, host: 6465, playMode: autoplay, container: ut-banner, width: 300} @ https://watchfeed.tv/inventory/core.js:0
+[  218848ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adspend.space/umg?uid=36KwvDc743ZL6q:0
+[  218861ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.bumlam.com/?src=utr1&uid=ZVsPxkTT-z48bcMsQhDJZXdYyRbkG1j3nx0utcvg70uCoHSx8ks55T-OlaSzUM-S:0
+[  218865ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/cookiesync/redirect?redirect_url=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3DPH5UK38YEsPcORKEjqtBqgxj9gXoJ3Y86r9gko-upcQhYcyxoe7L60yTuCuw8LMK%26buyerid%3D%24%7BUUID%7D:0
+[  218866ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://www.acint.net/rmatch?dp=53&r=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3Dzyer4S3lkmJLn8uE3YM5ZZ5aQDG7Wtx7r1gHD0Y38amJHHc6ypOtGiXF-EOjb2cq%26buyerid%3D%24%7BUSER_ID%7D:0
+[  218867ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://kimberlite.io/rtb/sync/utraff:0
+[  218871ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adiam.tech/sync?ssp=2&url=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3DElranK80GOdTVCQFIclhzYcN-y0JI6qijHXqqa5IKk_SLtyqs7bS9hdaILBIEa99%26buyerid%3D:0
+[  218872ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.utraff.com/sync?dsp=GetIntent&buyerid=yyttSlW3xO.AikABlGed1Egng:0
+[  218873ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://s.uuidksinc.net/match/2999/?remote_uid=36KwvDc743ZL6q:0
+[  218875ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.ohmy.bid/cm?ssp=umg&redirect_url=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3Dx3fz6KOxH-W48055vvQgdQ1zzV9HHrWRHtN3pBuymMLHsWsditQwFMmIqRb1neeC%26buyerid%3D%7Buid%7D:0
+[  218937ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp-statistics.dsp.nt.technology/api/cookie-sync/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJVTUdfMTczNzk4NTQyNTkxNyJ9.DxYkVURHUd9KBDhLhNPf3zUk3o0-Vsp8FN1KGG-If_UdblmOLvHU52ZSvYZj7og0qf82unHuyLXmx7zuSZjGIw/sync/internal/redirect?r=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3D2pNmbKNBa4SZcYEcNnvG12GD0x8OfTu7A4FA1Zns07xHpFvwYoOfCeVIJJhqsnmE%26buyerid%3D%24%7BUSER_ID%7D:0
+[  218938ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.lotus-dsp.ru/sync?id=36KwvDc743ZL6q&ssp=UMG:0
+[  218942ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.programmatica.com/match/UMG?id=36KwvDc743ZL6q:0
+[  218947ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sm.rtb.mts.ru/p?ssp=umedia:0
+[  218951ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://xdeep.space/sync/umg:0
+[  218953ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.utraff.com/sync?utctx=75cz5iMpP5h3h2-3cB-rVWkOsRe-3hXjPwUQBREIkLccSicceTYFrRGxUHeZ10u9&buyerid=a83f390c-2e79-5296-89cd-f084e3d7827d:0
+[  218955ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.giraff.io/rtb/sync?ssp=umg-ssp&redirect=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3DSNCJOxg9n39mGZnXiA9ZDjsUejWjLEEdMnb8QMI76UmQ84RN7h9ywOMsy0J6Y65Z%26buyerid%3D%24%7BUID%7D%20:0
+[  218960ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.linkssp.ru/cm?key=bee30d0653ada59332c58a2e6975105a&location=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3DgEpsGCM665SI2gtf5A37kimL7UMBH_4P6Ip5M4mn_xJHfLaXOphe_YN1fsngquzV%26buyerid%3D%7Buid%7D:0
+[  218964ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.videohead.tech/sync?ssp=2:0
+[  218967ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://s.suprion.ru/p?s=umg&r=https%3A%2F%2Fa.ussp.io%2Fsync%3Fdsp%3D116%26buyerid%3D%7BUID%7D:0
+[  218969ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://pixel.dsp.onetarget.ru/umg/pixel?id=36KwvDc743ZL6q:0
+[  218970ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.udsp.io/sync?ssp=uSSP&id=36KwvDc743ZL6q:0
+[  218970ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://r.ussp.io/sync?dsp=OTM&buyerid=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  218978ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp-statistics.dev.dsp1.nominaltechno.com/api/cookie-sync/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJVTUdfMTcyNDgyOTE0NzE2MCJ9.ZhvoUaSyQSLvxm9jI7NTXs2bIds55xZpCm_W9fr2VZBdTXSBDOE1BJ-Z80g88KL40w0gVQZDnqfswn34T8ep1w/sync/internal/redirect?r=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3D8SRIAquOiPwzNM5AXOmHAev7L5jjC4ajBSs60CWQz0TeXzr9Lfj01fuJlPgdKdKL%26buyerid%3D%24%7BUSER_ID%7D:0
+[  218981ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.al-adtech.com/api/sync/umg:0
+[  219000ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.upravel.com/bringads/sync:0
+[  219014ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.utraff.com/sync?dsp=139&buyerid=5416vsoXtjR9Jt:0
+[  219074ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://uid.ssp.bidvol.com/csg?pid=673ad9&r=https%3A%2F%2Fa.ussp.io%2Fsync%3Fdsp%3DBidvol%26buyerid%3D%7BUID%7D:0
+[  219147ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.linkssp.ru/cm?key=bee30d0653ada59332c58a2e6975105a&location=https%3A%2F%2Fa.ussp.io%2Fsync%3Futctx%3DovdJg__3OvK0kEWA-GOxxZ3TN-ffNEYcza-S9M4TlSZ7g6z2JXjN0aVNeD5tboWl%26buyerid%3D%7Buid%7D:0
+[  219624ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ads.t.proga.space/statistics/sync/adlook?u=14gMukNcpwVwe3:0
+[  223421ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://prodmp.ru/adspend-sync.gif?dsp_provider_id=2&uid=b83384d5-0166-44a0-95b0-8e075a63623a&r=:0
+[  223455ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.ohmy.bid/cm?ssp=yabbi&redirect_url=https%3A%2F%2Fbid.sspnet.tech%2Fsync%2Freverse%3Fdsp_slug%3Dohmybid%26dsp_user_id%3D%7Buid%7D%26sync_id%3D9db23777-d665-4a08-acb4-5910298ecc5c:0
+[  226072ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  226074ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  226699ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.video-mech.ru/match.js:0
+[  226886ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://x01.aidata.io/platform.js?pixel=0892394&v=1780135092338&url=about%3Asrcdoc&is_js_referrer=1&origin_referrer=&add_headers=1&data=%7B%22v%22%3A%222.1.2%22%2C%22ios%22%3A%22000%22%2C%22dur%22%3A72%2C%22data%22%3A%5B%22YB%2F9%2Bpz%2FkEAAAAAAAHJiQAAAAAAAcmJAAAAAAAByYkAAAAAAQABiQAAAAADAoWBAAAAAAAB0IkAAAAAAAENiQAA44GbIAl9A%22%2C%22AQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAeAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAhAMAAKAFAAAAAAAAAAAAAAAAAAAAAAAA%22%2C%22vswGhegCo6zashxuw95wXAAAAABhnjAT4m3t5%2BJR2ydbJi3FWunx0g%3D%3D%22%2C%22EAAkEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%3D%22%5D%2C%22m%22%3A%22MW41ZnppeCAxYWJlajh6IDAgMXBidTgycyBzazhkY2kgMiAxeWE1MWo5IDF2ejg1emEgc2s4ZGNpIDEwZmZzNzYgMSAxZDFpcW1h%22%2C%22payload%22%3A%22afa4fc88ef3bf855%3A1%22%7D:0
+[  227191ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227191ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227191ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227191ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227192ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  227193ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  227230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://api.a.mts.ru/api/ia/v1/ids/vis-id?flowId=0ad8d3f8-90df-189f-8191-0983a062000a:0
+[  227231ms] [ERROR] Error: Error occured by TypeError: Failed to fetch
+    at https://static.a.mts.ru/id/pixel.js:1:30901
+    at Generator.throw (<anonymous>)
+    at s (https://static.a.mts.ru/id/pixel.js:1:30161) @ https://static.a.mts.ru/id/pixel.js:0
+[  226072ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  226074ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  226072ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  226074ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  229024ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  229025ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  226072ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  226074ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://exchange.buzzoola.com/multi/adn:0
+[  229708ms] [LOG] !SIZE! 1440 330 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  229833ms] [ERROR] CTX request error 0 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  229833ms] [WARNING] Suspension of work [CTX request/parsing error] @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  229833ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.ussp.io/ctx?vid=kOOKpZPftyfPn45khwvTEJUFX9eIIWmG0szFSmQedes&origin=https%3A%2F%2Ffbdomen.cfd&origins=https%3A%2F%2Ffbdomen.cfd&width=1440&height=330&v=2.1.6&h=fbdomen.cfd:0
+[  229874ms] [LOG] !SIZE! 1440 330 @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  229877ms] [ERROR] CTX request error 0 @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  229877ms] [WARNING] Suspension of work [CTX request/parsing error] @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  229877ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adspector.io/ctx?vid=8sCflmnvEsPT7tEnlOHULk92jrAGP-eW6G82j5dDk1Y&origin=https%3A%2F%2Ffbdomen.cfd&origins=https%3A%2F%2Ffbdomen.cfd&width=1440&height=330&v=2.1.6&h=fbdomen.cfd:0
+[  229910ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cdn-rtb.sape.ru/js/uids.js:0
+[  229914ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  230120ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ad.adriver.ru/cgi-bin/json.cgi?sid=1&ad=719473&bt=55&pid=3198680&bid=7189165&bn=7189165&tuid=1&cfa=1&cid=A5WZQAiNQTvY4OL59Tky_og:0
+[  230222ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://gwh.trust-id.ru/ext-id:0
+[  230238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.ohmy.bid/hb:0
+[  230238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.hybrid.ai/auction/prebid:0
+[  230239ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://kimberlite.io/rtb/bid/pbjs:0
+[  230242ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://r.utraff.com/yandex:0
+[  230242ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://px.adhigh.net/rtb/direct_banner?bid_id=6af0b9c9e1fb26&pid=215&tid=AD_Alfadart.ru_M_banner_300x250&known=1&is_video=false&resp_type=JSON&provider=direct.prebidjs&size=300x250&floor=10.91&cur=RUB:0
+[  230245ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp-rtb.sape.ru/prebid:0
+[  230300ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  230336ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://asr.openssp.ru/yhb:0
+[  230342ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  230378ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  230392ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://pbs.alfasns.com/yandex/auction:0
+[  230397ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.otm-r.com/adjson?tz=-180&w=300&h=250&domain=fbdomen.cfd&l=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&s=38014&cur=RUB&bidid=16e2f872f5944718&transactionid=&auctionid=&bidfloor=0:0
+[  230428ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  230428ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  230600ms] [LOG] onError @ https://fbdomen.cfd/series/913033/:45
+[  231429ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  231430ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  231430ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  234808ms] Invalid or unexpected token
+[  234961ms] [LOG] [Object] @ https://show.openssp.ru/show.js:0
+[  236497ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  236497ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  236660ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  236660ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  237388ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  237388ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  237739ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  237739ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  237766ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/929782?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  237977ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  237977ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  238118ms] [LOG] Sync: [https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  238120ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  238144ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1522078?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  238190ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  238190ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239192ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239192ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239203ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239227ms] [LOG] Load VAST tag: https://ad.moe.video/vast?pid=13069&vpt=sticky&advertCount=1&vt=vpaid&vl=0&deviceMode=all&background=none&rnd=28778&referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239280ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239280ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  239565ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  239565ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  239837ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.bumlam.com/?src=mvn&uid=d565e515652fe16f7269:0
+[  239840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.new-programmatic.com/userbind?src=moevideo&id=d565e515652fe16f7269:0
+[  239842ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.programmatica.com/match/MoeVideo?id=d565e515652fe16f7269:0
+[  239845ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sm.rtb.mts.ru/p?ssp=moevideo&id=d565e515652fe16f7269:0
+[  239847ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://px.adhigh.net/p/cm/moevideo:0
+[  239849ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.upravel.com/moevideo_outstream/sync:0
+[  239850ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.rambler.ru/set?partner_id=f14de6f1-fb82-4373-9a57-bf8347061ce2&id=d565e515652fe16f7269:0
+[  239851ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.adspector.io/sync?ssp=22:0
+[  239873ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=6&b=05190555-b455-4f87-4c5b-c43434d50f50:0
+[  239873ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=12&b=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  239887ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=20&b=0700007FF8721A6A5640DB740224C7D6:0
+[  239888ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=14&b=995d554a-46b8-4e41-b173-00f6de73050e:0
+[  239890ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.upravel.com/moevideo_nord/sync:0
+[  239891ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?b=A5WZQAiNQTvY4OL59Tky_og&d=2:0
+[  239892ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.ohmy.bid/cm?ssp=mvvideo:0
+[  239893ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=4&b=ahpy-S6bovw:0
+[  239894ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://fcgi4.gnezdo.ru/cookie_matching/moevideo_instream/:0
+[  239897ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.linkssp.ru/cm?key=e8d8a1a328ed80f9397920c45c69b1b4&location=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D37%26b%3D%7Buid%7D:0
+[  239897ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.linkssp.ru/cm?key=af2153fbaa913034dfb5e17a6bd035af&location=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D38%26b%3D%7Buid%7D:0
+[  239898ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://match.ohmy.bid/cm?ssp=mvban:0
+[  239900ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://pixel.dsp.onetarget.ru/moevideo/sync?id=d565e515652fe16f7269:0
+[  239925ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=10&b=c1b0e181-465c-4629-a44e-f8d9d03c207d:0
+[  239925ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=26&b=VU7QoCTbZZNpNlE:0
+[  239928ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adsp.io/match/mv_out?id=${USER_ID}:0
+[  239930ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adsp.io/match/mv_ins?id=${USER_ID}:0
+[  239950ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cdn3.moe.video/rutube/video.feed.1365023.json:0
+[  239953ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.lotus-dsp.ru/sync?ssp=MoeVideo&id=d565e515652fe16f7269:0
+[  239953ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cdn3.moe.video/rutube/video.default.json:0
+[  239955ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://match.qtarget.tech/userbind?src=moevideo&id=d565e515652fe16f7269:0
+[  239964ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm.pxltag.com/rsync?platform_id=7dcd9c5600104bb9b65b45f366b26d70&sync_url=http%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D51%26b%3D%7Binner_id%7D:0
+[  239965ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://moevideo-sync.rutarget.ru/sync:0
+[  239965ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://rtb.moe.video/cs?d=36&b=NmExYWI0OTIyYzRlYTUxMQ%3D%3D:0
+[  239965ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm.pxltag.com/rsync?platform_id=1371bdf81882410a8d89a315bd8cf0ca&sync_url=http%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D52%26b%3D%7Binner_id%7D:0
+[  239966ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adsp.io/match/moevideo_banner?id=d565e515652fe16f7269:0
+[  239967ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.techdsp.ru/sync?src=mvn&uid=d565e515652fe16f7269:0
+[  239977ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://prodmp.ru/adspend-sync.gif?dsp_provider_id=2&uid=b83384d5-0166-44a0-95b0-8e075a63623a&r=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D13%26b%3Db83384d5-0166-44a0-95b0-8e075a63623a:0
+[  239991ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://ssp.bidvol.com/usersync?pubid=189:0
+[  240000ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.dvgroup.com/match/MoeVideo?id=d565e515652fe16f7269:0
+[  240001ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://smi2.ru/counter/sync.gif?system=my_video&cb=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D40%26b%3D%24UID:0
+[  240038ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.q-bid.ru/match?ssp=moevideovideo&location=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D49%26b%3D%7Buid%7D:0
+[  240039ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.q-bid.ru/match?ssp=moevideobanner&location=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D48%26b%3D%7Buid%7D:0
+[  240056ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://a.bringads.ru/sync?ssp=20:0
+[  240075ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  240076ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  240080ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  240081ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  240226ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  240336ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  248016ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  248016ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  248030ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  248183ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  248509ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  248513ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  248515ms] [LOG] MT: creative display time %c7 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  248529ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  248536ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  249024ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  249848ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  251594ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  255045ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SScxmMjpb4VL:234
+[  255047ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  255049ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  255050ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  259825ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SScxmMjpb4VL:234
+[  259826ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  259828ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  259830ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  264780ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264781ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264782ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264783ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264783ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264783ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264783ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264783ms] [ERROR] Permissions policy violation: encrypted-media is not allowed in this document. @ https://static.a.mts.ru/id/pixel.js:0
+[  264783ms] [WARNING] Encrypted Media access has been blocked because of a Feature Policy applied to the current document. See https://crbug.com/414348233 for more details. @ https://static.a.mts.ru/id/pixel.js:0
+[  264872ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SScxmMjpb4VL:234
+[  264873ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  264874ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  264875ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  265186ms] [LOG] [buzzoola] onFetch @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:19
+[  266041ms] [LOG] [buzzoola] onError @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:37
+[  266041ms] [LOG] [buzzoola] onNoad @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:41
+[  266041ms] [LOG] [buzzoola] onDestroy @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:45
+[  268077ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  269196ms] [WARNING] Mixed Content: The page at 'https://ads.betweendigital.com/adi?frl=3&ref=https%3A%2F%2Fpub-eu.p.otm-r.com%2Fadi%3Fs%3D27347%26w%3D300%26h%3D250%26tz%3D-180%26ref%3Dhttps%25253A%25252F%25252Ffbdomen.cfd%25252Fseries%25252F913033%25252F%26rr%3Ddirect%26rand%3D530851cb%3D1780135133417&tz=-180&fl=0&ord=3769753630877180.5&c2s=1&r_seq=0&tld=ZmJkb21lbi5jZmQ=&tagType=adi&w=300&h=250&s=4824296&jst=ai' was loaded over HTTPS, but requested an insecure element 'http://sync.pmbmonetize.live/psync?t=s&e=134&cb=https%3A%2F%2Fads.betweendigital.com%2Fmatch%3Fbidder_id%3D446%26external_user_id%3D%25USER_ID%25'. This request was automatically upgraded to HTTPS, For more information see https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html @ https://ads.betweendigital.com/adi?frl=3&ref=https%3A%2F%2Fpub-eu.p.otm-r.com%2Fadi%3Fs%3D27347%26w%3D300%26h%3D250%26tz%3D-180%26ref%3Dhttps%25253A%25252F%25252Ffbdomen.cfd%25252Fseries%25252F913033%25252F%26rr%3Ddirect%26rand%3D530851cb%3D1780135133417&tz=-180&fl=0&ord=3769753630877180.5&c2s=1&r_seq=0&tld=ZmJkb21lbi5jZmQ=&tagType=adi&w=300&h=250&s=4824296&jst=ai:0
+[  269356ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  269919ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SScxmMjpb4VL:234
+[  269920ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  269924ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  270039ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  273189ms] [INFO] Version: 2.112.0-embed @ https://static.rutube.ru/raichu-embed/index.d10b0d74e8d10eebc74a.js:0
+[  273236ms] [INFO] New session_id generated. sessionId: '2742983071780133074_1780135138690' @ https://static.rutube.ru/raichu-embed/index.d10b0d74e8d10eebc74a.js:0
+[  274342ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://goya.rutube.ru/online/b899afabe074fabe9d64c0ef76b94354/?start=1&user=&s=&cid=64d44c23-af0b-43a3-90e1-917fa2ffff95&pid=aff6981c-7af2-47a2-beb3-651dcfc4abfe&mid=1&live=0&rightholderid=&authorid=26582751&bigtv=0&ref=moe.video&session=64d44c23-af0b-43a3-90e1-917fa2ffff95&track=455102664&tv=0&viewid=773243870903d164d8f89f6fcc0707c5&m=AVOD&p=&ps=&pe=&swt=ike2lGSbDriRWKt5lxQXnw&ewt=1780221538&l=0&ot=rtb&ar=&fingerprintId=afb8b87736406df47265194df4a96ba0&referral_rutube=&resource_id=&url_location=https%3A%2F%2Frutube.ru%2Fplay%2Fembed%2Fb899afabe074fabe9d64c0ef76b94354%3Freferer%3Dmoe.video%26dist%3Dmoe.video%26tp%3Dweb%26t%3D0%26q%3D360%26anc%3Dfbdomen.cfd_fbdomen.cfd_fbdomen.cfd&abtag=%5B%5D&appver=2.112.0-embed&os={{os}}&dvn={{dvn}}&dvm={{dvm}}&ydevid={{ydevid}}&id_website=&yclid=1780133074794634362&id_distribution=&yclid_p=&rline_id={{rline_id}}&dur=753&user_subscription_id=&listnasrv=na&iscs=0&contentsubscript=0&ad_sdkver={{ad_sdkver}}&rhld=&promo_id={{promo_id}}&t=1780135139778:0
+[  274346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://goya.rutube.ru/online/b899afabe074fabe9d64c0ef76b94354/?user=&s=&cid=64d44c23-af0b-43a3-90e1-917fa2ffff95&pid=aff6981c-7af2-47a2-beb3-651dcfc4abfe&mid=1&live=0&rightholderid=&authorid=26582751&pos=0&wt=0&wt2={{wt}}&bigtv=0&ref=moe.video&session=64d44c23-af0b-43a3-90e1-917fa2ffff95&track=455102664&tv=0&event_source=rutube&viewid=773243870903d164d8f89f6fcc0707c5&m=AVOD&p=&ps=&pe=&swt=ike2lGSbDriRWKt5lxQXnw&ewt=1780221538&l=0&ot=rtb&ar=&url_location=https%3A%2F%2Frutube.ru%2Fplay%2Fembed%2Fb899afabe074fabe9d64c0ef76b94354%3Freferer%3Dmoe.video%26dist%3Dmoe.video%26tp%3Dweb%26t%3D0%26q%3D360%26anc%3Dfbdomen.cfd_fbdomen.cfd_fbdomen.cfd&abtag=%5B%5D&appver=2.112.0-embed&os={{os}}&dvn={{dvn}}&dvm={{dvm}}&id_website=&id_distribution=&ydevid={{ydevid}}&yclid=1780133074794634362&yclid_p=&rline_id={{rline_id}}&dur=753&user_subscription_id=&listnasrv=na&iscs=0&contentsubscript=0&t=1780135139799:0
+[  274604ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://932211.log.rutube.ru/?t=1780135139778:0
+[  274605ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://942211.log.rutube.ru/?t=1780135139797:0
+[  274605ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://932211.log.rutube.ru/?t=1780135139783:0
+[  274605ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://932211.log.rutube.ru/?t=1780135139786:0
+[  293535ms] [WARNING] The resource https://yastatic.net/partner-code-bundles/1305206/vas-bundles/bundles-es2017/loader.bundle.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://rutube.ru/play/embed/b899afabe074fabe9d64c0ef76b94354?referer=moe.video&dist=moe.video&tp=web&t=0&q=360&anc=fbdomen.cfd_fbdomen.cfd_fbdomen.cfd:0
+[  294511ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  294512ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  294514ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  294673ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  294710ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  294715ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  294717ms] [LOG] MT: creative display time %c6 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  294728ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  294771ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  295229ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  295730ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  297792ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  299809ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSypPDvhMZvZ:234
+[  299809ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  299810ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  299812ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  304590ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSypPDvhMZvZ:234
+[  304591ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  304592ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  304595ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  309636ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSypPDvhMZvZ:234
+[  309638ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  309638ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  309640ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  314683ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSypPDvhMZvZ:234
+[  314683ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  314684ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  314794ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  317035ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  317260ms] [LOG] Sync: [https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI, https://dm.hybrid.ai/match?id=430] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  317266ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  317303ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  317432ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  317432ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  318434ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  318434ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  318434ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  321891ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  321892ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  321897ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  322042ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  322043ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  322045ms] [LOG] MT: creative display time %c2 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  322047ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  322072ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  322152ms] [LOG] pauseAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:207
+[  322401ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  322557ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  323057ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  325111ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  333698ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSd0XFoYetVL:234
+[  333699ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  333699ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  333702ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  338479ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSd0XFoYetVL:234
+[  338480ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  338480ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  338482ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  343525ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSd0XFoYetVL:234
+[  343527ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  343529ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  343537ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  348572ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/6/index.html?ss=SSd0XFoYetVL:234
+[  348574ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  348576ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  348687ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  350719ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  350720ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  351516ms] [ERROR] Failed to load resource: net::ERR_CERT_DATE_INVALID @ https://vast.nashindex.ru/vast395611003:0
+[  351519ms] [ERROR] Failed to load resource: net::ERR_CERT_DATE_INVALID @ https://vast.nashindex.ru/vast395671542:0
+[  352046ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  352046ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  352062ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  352074ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  352074ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  352216ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  352232ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  352234ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  352235ms] [LOG] MT: creative display time %c2 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  352238ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  352307ms] [LOG] pauseAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:207
+[  352558ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  352754ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  353069ms] [LOG] InventoryCore 2.1.6 added to page @ https://watchfeed.tv/inventory/core.js:0
+[  353143ms] [LOG] InventoryCore 2.1.6 constructor {type: banner, host: 6465, playMode: autoplay, container: ut-banner, width: 300} @ https://watchfeed.tv/inventory/core.js:0
+[  353254ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  355300ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  361586ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  362487ms] [LOG] onError @ :45
+[  363466ms] [ERROR] Mixed Content: The page at 'https://fbdomen.cfd/series/913033/' was loaded over HTTPS, but requested an insecure resource 'http://ssp.voxexchange.io/Sync/6968fee6810d984cf4a3b063?evid=uid&redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F827434b8-0ec1-4943-b4be-773536b05b0f%3Fid%3D%7BDSP_USER_ID%7D'. This request has been blocked; the content must be served over HTTPS. @ https://cdn.bidster.net/banner/dist/tag.js:0
+[  363589ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://a4p.adpartner.pro/ssp/match?redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F17803463-06cc-44aa-82cc-40a82622e4de%3Fid%3D%7Buser_id%7D:0
+[  363692ms] [ERROR] Access to fetch at 'https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  363692ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8:0
+[  363725ms] [ERROR] Access to fetch at 'https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: The value of the 'Access-Control-Allow-Origin' header in the response must not be the wildcard '*' when the request's credentials mode is 'include'. @ https://fbdomen.cfd/series/913033/:0
+[  363725ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID:0
+[  363876ms] [ERROR] Access to fetch at 'https://a.adiam.tech/sync?ssp=38&id=657d9249-8491-e672-a666-6084fe67edb9' (redirected from 'https://cmr.bidderstack.com/bidster/cm?user_id=b2653c1425fe7f2e9d0a8') from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  363876ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://a.adiam.tech/sync?ssp=38&id=657d9249-8491-e672-a666-6084fe67edb9:0
+[  363960ms] [ERROR] Access to fetch at 'https://sync.adkernel.com/user-sync?zone=342085&r=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fdbc4a243-6f27-4ce1-a89e-a29c7a25a8b9%3Fid%3D%7BUID%7D' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  363961ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://sync.adkernel.com/user-sync?zone=342085&r=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fdbc4a243-6f27-4ce1-a89e-a29c7a25a8b9%3Fid%3D%7BUID%7D:0
+[  364062ms] [ERROR] Access to fetch at 'https://ads.tds.bid/api/v1/sync?ssp_id=5&ssp_uid=b2653c1425fe7f2e9d0a8' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  364062ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ads.tds.bid/api/v1/sync?ssp_id=5&ssp_uid=b2653c1425fe7f2e9d0a8:0
+[  365997ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://ssp.bidster.net/sync/(REDIRECT_URL?id=74e4d4ad-8eb0-4697-bcb5-b5e280b70f75):0
+[  366651ms] [LOG] [Object] @ https://show.openssp.ru/show.js:0
+[  375303ms] [LOG] stopAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:205
+[  375412ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  378396ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  378396ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  378413ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  378564ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  378582ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  378583ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  378584ms] [LOG] MT: creative display time %c3 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  378587ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  378657ms] [LOG] pauseAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:207
+[  378907ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  379103ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  379604ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  381652ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  401650ms] [LOG] stopAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:205
+[  401756ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  402923ms] [LOG] [buzzoola] onFetch @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:19
+[  403214ms] [LOG] [buzzoola] onError @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:37
+[  403214ms] [LOG] [buzzoola] onNoad @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:41
+[  403215ms] [LOG] [buzzoola] onDestroy @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1296719:45
+[  193716ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://code.moviead55.ru/vast2?key=03208824bea369b060dba1f2083d6a4c&sid=autoplay&cp.adsource=KW2&cp.adtype=pre&vt=100&fp=[fp]&w=1440&h=330&vid=&fpro=&rdd1=true&ma=9116051a-6199-899a-7c7c-97a3674a9cca&tanc=https%3A%2F%2Ffbdomen.cfd&suri=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&cp.session=a547080b-afaf-09e0-a1f3-98f0b7341e11&cp.referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&cp.cb=fa15f027-034b-c53e-50c8-26a608e759ad:0
+[  193716ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://code.moviead55.ru/vast2?key=03208824bea369b060dba1f2083d6a4c&sid=autoplay&cp.adsource=KW2&cp.adtype=pre&vt=100&fp=[fp]&w=1440&h=330&vid=&fpro=&rdd1=true&ma=9116051a-6199-899a-7c7c-97a3674a9cca&tanc=https%3A%2F%2Ffbdomen.cfd&suri=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&cp.session=a547080b-afaf-09e0-a1f3-98f0b7341e11&cp.referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&cp.cb=fa15f027-034b-c53e-50c8-26a608e759ad:0
+[  404553ms] [LOG] !SIZE! 1440 330 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  405071ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  405072ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  405072ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  405072ms] [LOG] [Report, Report] @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  405276ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  405276ms] [LOG] [Report] @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  405314ms] [LOG] version 3 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:362
+[  405316ms] [LOG] setInfo {billingEvent: 2, fbeo: undefined, postBack: true} @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  405506ms] [LOG] version 2 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:362
+[  405828ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  405829ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid.js:238
+[  405829ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid.js:238
+[  405829ms] [LOG] [Report, Report] @ https://static.skwstat.ru/v20/vpaid.js:238
+[  405872ms] [LOG] https://ad.video-mech.ru/tags/110250 @ https://cdnnew.video-mech.ru/box.html?src=https%3A%2F%2Fad.video-mech.ru%2Ftags%2F110250&tag_id=undefined:17
+[  406386ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid.js:238
+[  406386ms] [LOG] [Report] @ https://static.skwstat.ru/v20/vpaid.js:238
+[  406543ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  406575ms] [LOG] setInfo {billingEvent: 2, fbeo: undefined, postBack: true} @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  407279ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  407353ms] [LOG] %cEVENTLOG AdError color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  407355ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  407442ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  407525ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  407577ms] [LOG] checkAdImpression 0 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  407642ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  407797ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  407964ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408125ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408126ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408126ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408127ms] [LOG] [Report, Report] @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408284ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408332ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408332ms] [LOG] [Report] @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408338ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/680270?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd&w=640&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  408338ms] [LOG] %cEVENTLOG AdLoaded color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  408370ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408439ms] [LOG] Sync: [https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  408442ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  408453ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1522078?dl=fbdomen.cfd&content_id=49036731632151183&fpid= @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  408473ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408510ms] [LOG] VIDEOPLAYER {frurlURL: null, globalDuration: 30, rnd: null, reportObserver: ReportingObserver, iframeModule: Object} @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408510ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408510ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408510ms] [LOG] [Report, Report] @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408579ms] [LOG] checkAdImpression 1 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  408639ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  408639ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  408715ms] [LOG] PermissionsPolicyViolationReportBody @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408715ms] [LOG] [Report] @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  408717ms] [LOG] %cEVENTLOG AdLoaded color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid-550-t.js:241
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409164ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] initAd start @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409165ms] [LOG] initAd end @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  409581ms] [LOG] checkAdImpression 2 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  409641ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  409642ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  409659ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  409668ms] [LOG] Load VAST tag: https://ad.adriver.ru/cgi-bin/erle.cgi?sid=233984&bn=2&bt=61&tuid=1&pz=0&vp=5&target=blank&vmindn=0&vmaxdn=120&vminbtr=0&vmaxbtr=12000&rnd=![rnd]&tail256=https%3A%2F%2Ffbdomen.cfd @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  409775ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  409775ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  410582ms] [LOG] checkAdImpression 3 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410658ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] initAd start @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410659ms] [LOG] initAd end @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  410777ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  410777ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  410784ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  410786ms] [LOG] Load VAST tag: https://ad.moe.video/vast?pid=13069&vpt=sticky&advertCount=1&vt=vpaid&vl=0&deviceMode=all&background=none&rnd=22409&referer=https%3A%2F%2Ffbdomen.cfd @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  410933ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  410934ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  411583ms] [LOG] checkAdImpression 4 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  412505ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  412505ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  412587ms] [LOG] checkAdImpression 5 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  412672ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  412673ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  412679ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  412680ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  412727ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://player.moviead55.ru/mp_dist//td/%7Btrace_loaded_url%7D:0
+[  412790ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  412791ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  412793ms] [LOG] MT: creative display time %c3 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  412799ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  412814ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://match.qtarget.tech/userbind?src=moevideo&id=d565e515652fe16f7269:0
+[  412935ms] [LOG] pauseAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:207
+[  413182ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  413259ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm-ssp.voxexchange.io/sync/69dcb63770e7b2a6a44010c9?evid=:0
+[  413261ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://bid.sspnet.tech/sync/moevideo-web?user_id=d565e515652fe16f7269&redirect=https://rtb.moe.video/cs?d=45&b=${USER_ID}:0
+[  413265ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adsp.io/match/mv_ins?id=${USER_ID}:0
+[  413267ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adsp.io/match/mv_out?id=${USER_ID}:0
+[  413317ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  413380ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sp.q-bid.ru/match?ssp=moevideovideo&location=https%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D49%26b%3D%7Buid%7D:0
+[  413381ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://ssp.bidvol.com/usersync?pubid=189:0
+[  413390ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://a.bringads.ru/sync?ssp=20:0
+[  413392ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.adsp.io/match/moevideo_banner?id=d565e515652fe16f7269:0
+[  413425ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://a.lotus-dsp.ru/sync?ssp=MoeVideo&id=d565e515652fe16f7269:0
+[  413479ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm.pxltag.com/rsync?platform_id=7dcd9c5600104bb9b65b45f366b26d70&sync_url=http%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D51%26b%3D%7Binner_id%7D:0
+[  413480ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cm.pxltag.com/rsync?platform_id=1371bdf81882410a8d89a315bd8cf0ca&sync_url=http%3A%2F%2Frtb.moe.video%2Fcs%3Fd%3D52%26b%3D%7Binner_id%7D:0
+[  413589ms] [LOG] InventoryCore 2.1.6 added to page @ https://watchfeed.tv/inventory/core.js:0
+[  413589ms] [LOG] checkAdImpression 6 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  413685ms] [LOG] InventoryCore 2.1.6 constructor {type: banner, host: 6465, playMode: autoplay, container: ut-banner, width: 300} @ https://watchfeed.tv/inventory/core.js:0
+[  413805ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  414591ms] [LOG] checkAdImpression 7 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  415593ms] [LOG] checkAdImpression 8 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  415827ms] [LOG] 5 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  415864ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  415866ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  415866ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  415867ms] [LOG] %cEVENTLOG AdImpression color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  415867ms] [LOG] %cEVENTLOG AdStarted color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  416068ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  416068ms] [LOG] gt @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  416068ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  416068ms] [LOG] Lh @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  416068ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  416110ms] [LOG] %cEVENTLOG AdVideoStart color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  416832ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/680270?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  416997ms] [LOG] Sync: [https://dm.hybrid.ai/match?id=430, https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI, https://exchange.buzzoola.com/cookiesync/redirect?…Fs.suprion.ru%2Fp%3Fs%3Dbuzzoola_ad%26u%3D${UUID}] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  416998ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  417007ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1522078?dl=fbdomen.cfd&content_id=49036731632151183&fpid=V4exBultI4hnFyZzK3R_E @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  417261ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  417261ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  417789ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSDGybCpO4LS:234
+[  417790ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  417793ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  417840ms] [LOG] %cEVENTLOG AdVideoFirstQuartile color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  418263ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  418265ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  418291ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  418296ms] [LOG] Load VAST tag: https://ad.adriver.ru/cgi-bin/erle.cgi?sid=233984&bn=2&bt=61&tuid=1&pz=0&vp=5&target=blank&vmindn=0&vmaxdn=120&vminbtr=0&vmaxbtr=12000&rnd=![rnd]&tail256=https%3A%2F%2Ffbdomen.cfd @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  418411ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  418411ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  419412ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  419412ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  419421ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  419423ms] [LOG] Load VAST tag: https://ad.moe.video/vast?pid=13069&vpt=sticky&advertCount=1&vt=vpaid&vl=0&deviceMode=all&background=none&rnd=11162&referer=https%3A%2F%2Ffbdomen.cfd @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  419468ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  419468ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  420032ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  420032ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  420845ms] [INFO] Version: 2.112.0-embed @ https://static.rutube.ru/raichu-embed/index.d10b0d74e8d10eebc74a.js:0
+[  421141ms] [WARNING] manifestLoadError fatal @ https://static.rutube.ru/raichu-embed/index.d10b0d74e8d10eebc74a.js:0
+[  421153ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://bl.rutube.ru/route/e5fb5d73ea1d2182d21adbc562c6f2a9.m3u8?guids=7cde5b4a-676d-491b-b4c6-8a7ce2e14a7d_808x1440_4700591_D14815_B4498021A192000_F60A44100_avc1.640033_mp4a.40.2,a5ace941-efcb-4f28-b3a0-b2bf92cf8cb0_608x1080_3381006_D14815_B3177098A192000_F60A44100_avc1.640029_mp4a.40.2,ead650df-eb75-4656-b32d-1ebf5ea1a250_408x720_1717412_D14815_B1511818A192000_F60A44100_avc1.640029_mp4a.40.2,a2da9e30-8978-4fe5-bf4c-dfb893cc3256_272x480_769371_D14815_B627658A128035_F60A44100_avc1.4d401f_mp4a.40.2,164e6861-ed5d-4e6a-9f9e-8fdd8264138f_200x360_530540_D14815_B456328A64359_F60A44100_avc1.42c01f_mp4a.40.2,3ebe8918-0af6-4c0b-8a9b-779327f49bc6_136x240_572569_D14815_B500000A64359_F60A44100_avc1.42c01f_mp4a.40.2,218fa631-06dc-4767-8ee3-2aca7e1da99c_80x144_180897_D14815_B106340A64359_F60A44100_avc1.42c01f_mp4a.40.2&sign=SXpmtuGPIBUCAHrYtOPt8g&expire=1780221686&guarantee=6&scheme=https:0
+[  421153ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.rutube.ru/player_events/?app=player-embed&ms=264&did=afb8b87736406df47265194df4a96ba0&pid=d86f1cf5-25e7-43d2-b67b-0b3297ab7a3c&sid=64d44c23-af0b-43a3-90e1-917fa2ffff95&view_id=5e1b9f67d672f285762b8f97cd4bc8f5&ps=initialized&e=dummy&referer=moe.video&video_id=e5fb5d73ea1d2182d21adbc562c6f2a9&track_id=455284129&sm=dm&qm=manual&v=0&l=info&tr=Hls&bw=500000&ver=2.112.0-embed&em=not_skippable_player_error_hls&cid=2742983071780133074&cyc=1&tc=video&vt=main&t=1780135286591:0
+[  421156ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.rutube.ru/player_events/?app=player-embed&ms=266&did=afb8b87736406df47265194df4a96ba0&pid=d86f1cf5-25e7-43d2-b67b-0b3297ab7a3c&sid=64d44c23-af0b-43a3-90e1-917fa2ffff95&view_id=5e1b9f67d672f285762b8f97cd4bc8f5&ps=initialized&e=dummy&referer=moe.video&video_id=e5fb5d73ea1d2182d21adbc562c6f2a9&track_id=455284129&sm=dm&qm=manual&v=0&l=info&tr=Hls&bw=500000&ver=2.112.0-embed&em=not_skippable_player_error_hls&cid=2742983071780133074&cyc=1&tc=video&vt=main&t=1780135286592:0
+[  421156ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.rutube.ru/player_events/?app=player-embed&ms=268&did=afb8b87736406df47265194df4a96ba0&pid=d86f1cf5-25e7-43d2-b67b-0b3297ab7a3c&sid=64d44c23-af0b-43a3-90e1-917fa2ffff95&view_id=5e1b9f67d672f285762b8f97cd4bc8f5&ps=fatal&e=error&referer=moe.video&video_id=e5fb5d73ea1d2182d21adbc562c6f2a9&track_id=455284129&sm=dm&qm=manual&v=0&l=info&tr=Hls&bw=500000&ver=2.112.0-embed&em=manifestLoadError&cid=2742983071780133074&cyc=1&tc=video&vt=main&et=networkError&es=manifestLoadError&ew=in_progress&t=1780135286594:0
+[  421157ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://log.rutube.ru/player_events/?app=player-embed&ms=269&did=afb8b87736406df47265194df4a96ba0&pid=d86f1cf5-25e7-43d2-b67b-0b3297ab7a3c&sid=64d44c23-af0b-43a3-90e1-917fa2ffff95&view_id=5e1b9f67d672f285762b8f97cd4bc8f5&ps=fatal&e=fatal_player_close&referer=moe.video&video_id=e5fb5d73ea1d2182d21adbc562c6f2a9&track_id=455284129&sm=dm&qm=manual&v=0&l=info&tr=Hls&bw=500000&ver=2.112.0-embed&em=manifestLoadError&cid=2742983071780133074&cyc=1&tc=video&vt=main&et=networkError&es=manifestLoadError&ew=in_progress&t=1780135286595:0
+[  421213ms] [ERROR] ProgressEvent @ https://api.vigo.tech/html5/Vigo.min.js:0
+[  421213ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://cdn.vigo.tech/1/balancer?svcid=7fd0:0
+[  422835ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSDGybCpO4LS:234
+[  422837ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  422840ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  422891ms] [LOG] %cEVENTLOG AdVideoMidpoint color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  423165ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  423860ms] [LOG] onError @ :45
+[  424555ms] [WARNING] The resource https://yastatic.net/partner-code-bundles/1305206/vas-bundles/bundles-es2017/loader.bundle.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://rutube.ru/play/embed/e5fb5d73ea1d2182d21adbc562c6f2a9?referer=moe.video&dist=moe.video&tp=web&t=0&q=360&anc=player.moviead55.ru_player.moviead55.ru_player.moviead55.ru_player.moviead55.ru_fbdomen.cfd_fbdomen.cfd:0
+[  427392ms] [ERROR] Mixed Content: The page at 'https://fbdomen.cfd/series/913033/' was loaded over HTTPS, but requested an insecure resource 'http://ssp.voxexchange.io/Sync/6968fee6810d984cf4a3b063?evid=uid&redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F827434b8-0ec1-4943-b4be-773536b05b0f%3Fid%3D%7BDSP_USER_ID%7D'. This request has been blocked; the content must be served over HTTPS. @ https://cdn.bidster.net/banner/dist/tag.js:0
+[  427441ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://a4p.adpartner.pro/ssp/match?redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F17803463-06cc-44aa-82cc-40a82622e4de%3Fid%3D%7Buser_id%7D:0
+[  427441ms] [ERROR] Access to fetch at 'https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: The value of the 'Access-Control-Allow-Origin' header in the response must not be the wildcard '*' when the request's credentials mode is 'include'. @ https://fbdomen.cfd/series/913033/:0
+[  427441ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID:0
+[  427470ms] [ERROR] Access to fetch at 'https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  427470ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8:0
+[  427616ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSDGybCpO4LS:234
+[  427617ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  427623ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  427678ms] [LOG] %cEVENTLOG AdVideoThirdQuartile color:rgb(114, 143, 117); @ https://static.skwstat.ru/v20/vpaid.js:238
+[  427697ms] [ERROR] Access to fetch at 'https://sync.adkernel.com/user-sync?zone=342085&r=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fdbc4a243-6f27-4ce1-a89e-a29c7a25a8b9%3Fid%3D%7BUID%7D' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  427697ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://sync.adkernel.com/user-sync?zone=342085&r=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fdbc4a243-6f27-4ce1-a89e-a29c7a25a8b9%3Fid%3D%7BUID%7D:0
+[  427986ms] [LOG] [Object] @ https://show.openssp.ru/show.js:0
+[  429297ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  429297ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  429302ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  429303ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  429363ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  429364ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  429367ms] [LOG] MT: creative display time %c4 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  429369ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://player.moviead55.ru/mp_dist//td/%7Btrace_loaded_url%7D:0
+[  429377ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  429557ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  429880ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  430380ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  432440ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  432442ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  432663ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSDGybCpO4LS:234
+[  432664ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  432665ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  432773ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  432846ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437419ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] initAd start @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  437420ms] [LOG] initAd end @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  441049ms] [ERROR] Permissions policy violation: accelerometer is not allowed in this document. @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  441049ms] [WARNING] The devicemotion events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  441049ms] [ERROR] Permissions policy violation: accelerometer is not allowed in this document. @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  441049ms] [WARNING] The deviceorientation events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] Subscribe function () { [native code] } @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453426ms] [LOG] initAd start @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  453427ms] [LOG] initAd end @ https://cdnnew.video-mech.ru/vpaid.ifr.c.js:340
+[  473054ms] [LOG] [buzzoola] onFetch @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1323442:19
+[  473066ms] [LOG] [buzzoola] onError @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1323442:37
+[  475522ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  476174ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  490378ms] [LOG] InventoryCore 2.1.6 added to page @ https://watchfeed.tv/inventory/core.js:0
+[  490474ms] [LOG] InventoryCore 2.1.6 constructor {type: banner, host: 6465, playMode: autoplay, container: ut-banner, width: 300} @ https://watchfeed.tv/inventory/core.js:0
+[  492727ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  492727ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  493998ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  494113ms] [LOG] Sync: [https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI, https://dm.hybrid.ai/match?id=430] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  494114ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  494150ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  494287ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  494287ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  495288ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  495289ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  495289ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  497988ms] [LOG] !SIZE! 1440 0 @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  498007ms] [LOG] !SIZE! 1440 0 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  498324ms] [ERROR] Failed to load resource: the server responded with a status of 503 (503) @ https://match.new-programmatic.com/userbind?src=adspctr&id=B4cHvc6KSgbzAdcIy_4gR21IZ9JQVr6v7BWPqqk2S2nE1y74MJgaUgETf9eL0uQ0:0
+[  498410ms] [WARNING] Suspension of work [VAST parsing error (Empty or Broken VAST)] @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  498576ms] [WARNING] Suspension of work [VAST parsing error (Empty or Broken VAST)] @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  499019ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  499626ms] [LOG] onError @ :45
+[  500626ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  500626ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  501070ms] [ERROR] Mixed Content: The page at 'https://fbdomen.cfd/series/913033/' was loaded over HTTPS, but requested an insecure resource 'http://ssp.voxexchange.io/Sync/6968fee6810d984cf4a3b063?evid=uid&redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F827434b8-0ec1-4943-b4be-773536b05b0f%3Fid%3D%7BDSP_USER_ID%7D'. This request has been blocked; the content must be served over HTTPS. @ https://cdn.bidster.net/banner/dist/tag.js:0
+[  501098ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://a4p.adpartner.pro/ssp/match?redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F17803463-06cc-44aa-82cc-40a82622e4de%3Fid%3D%7Buser_id%7D:0
+[  501106ms] [ERROR] Access to fetch at 'https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  501106ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8:0
+[  501120ms] [ERROR] Access to fetch at 'https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: The value of the 'Access-Control-Allow-Origin' header in the response must not be the wildcard '*' when the request's credentials mode is 'include'. @ https://fbdomen.cfd/series/913033/:0
+[  501120ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID:0
+[  501137ms] [LOG] !SIZE! 1440 0 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  501302ms] [LOG] !SIZE! 1440 0 @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  501434ms] [ERROR] Access to fetch at 'https://ads.tds.bid/api/v1/sync?ssp_id=5&ssp_uid=b2653c1425fe7f2e9d0a8' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  501434ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ads.tds.bid/api/v1/sync?ssp_id=5&ssp_uid=b2653c1425fe7f2e9d0a8:0
+[  501440ms] [WARNING] Suspension of work [VAST parsing error (Empty or Broken VAST)] @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  501552ms] [ERROR] Access to fetch at 'https://sync.adkernel.com/user-sync?zone=342085&r=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fdbc4a243-6f27-4ce1-a89e-a29c7a25a8b9%3Fid%3D%7BUID%7D' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  501553ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://sync.adkernel.com/user-sync?zone=342085&r=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fdbc4a243-6f27-4ce1-a89e-a29c7a25a8b9%3Fid%3D%7BUID%7D:0
+[  501592ms] [WARNING] Suspension of work [VAST parsing error (Empty or Broken VAST)] @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  501901ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  502203ms] [LOG] Sync: [https://dm.hybrid.ai/match?id=430] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  502206ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  502239ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  502278ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  502278ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  502960ms] [ERROR] Mixed Content: The page at 'https://fbdomen.cfd/series/913033/' was loaded over HTTPS, but requested an insecure resource 'http://api.adipolo.live/ssp/financial/?apiKey=11ebe578eb43547224587ee25ed89198&from=2025-09-29&endpoint_id=3209'. This request has been blocked; the content must be served over HTTPS. @ https://fbdomen.cfd/series/913033/:0
+[  503278ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  503279ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  503279ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  503324ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://ssp.bidster.net/sync/(REDIRECT_URL?id=74e4d4ad-8eb0-4697-bcb5-b5e280b70f75):0
+[  503622ms] [LOG] [Object] @ https://show.openssp.ru/show.js:0
+[  506366ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  506366ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  506772ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  506773ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  506851ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  506851ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  507631ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/929782?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  507797ms] [LOG] Sync: [https://dm.hybrid.ai/match?id=430, https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  507799ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  507838ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1522078?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  508014ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  508014ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509016ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509017ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509044ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509090ms] [LOG] Load VAST tag: https://ad.moe.video/vast?pid=13069&vpt=sticky&advertCount=1&vt=vpaid&vl=0&deviceMode=all&background=none&rnd=71106&referer=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509144ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509148ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  509568ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  509568ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  510630ms] [INFO] Version: 2.112.0-embed @ https://static.rutube.ru/raichu-embed/index.d10b0d74e8d10eebc74a.js:0
+[  512552ms] [LOG] CALL _hideLoader AdConstrols @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  536069ms] [LOG] [buzzoola] onFetch @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1323442:19
+[  536088ms] [LOG] [buzzoola] onError @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1323442:37
+[  537637ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  538577ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  539239ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  539240ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  539247ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  539376ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  539378ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  539380ms] [LOG] MT: creative display time %c4 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  539416ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  539500ms] [LOG] pauseAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:207
+[  539674ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  539751ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  539916ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  540416ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  544831ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSP6CF6vunJK:234
+[  544832ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  544833ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  544834ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  549612ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSP6CF6vunJK:234
+[  549613ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  549614ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  549616ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  554657ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSP6CF6vunJK:234
+[  554658ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  554659ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  554661ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  559705ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSP6CF6vunJK:234
+[  559707ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  559709ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  559817ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  561580ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  561580ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  561595ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  561741ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  561743ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  561745ms] [LOG] MT: creative display time %c5 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  561776ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  561819ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  561842ms] [LOG] pauseAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:207
+[  562091ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  562328ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  562829ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  564884ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  566814ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSLRT7Vh9GZV:234
+[  566815ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  566816ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  566817ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  571595ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSLRT7Vh9GZV:234
+[  571602ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  571605ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  571608ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  576642ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSLRT7Vh9GZV:234
+[  576644ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  576647ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  576650ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  581688ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/8/index.html?ss=SSLRT7Vh9GZV:234
+[  581689ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  581690ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  581799ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  582913ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  582913ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  583506ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  583506ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  583713ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  583713ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  584179ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=1440&h=330&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  584492ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  584526ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  584579ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  584579ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  584840ms] [LOG] initAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:171
+[  584840ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  585581ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  585583ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  585583ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  586511ms] [WARNING] adtagstartloading 397061.2000000477 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  588323ms] [WARNING] adtagstartloading 398873.5 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  588861ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  588862ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  588879ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  589016ms] [LOG] resizeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:212
+[  589043ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  589156ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  589159ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  589161ms] [LOG] MT: creative display time %c6 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  589246ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  589374ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  589601ms] [WARNING] adtagstartloading 400151.90000003576 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  589764ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  589867ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  590004ms] [WARNING] adtagstartloading 400554.5 @ https://theatre.stravers.live/build/app.770d37e3.js:0
+[  590261ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  592312ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  594329ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSlMDY1Ah0s2:234
+[  594329ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  594330ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  594332ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  599110ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSlMDY1Ah0s2:234
+[  599110ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  599112ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  599116ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  604156ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSlMDY1Ah0s2:234
+[  604157ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  604158ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  604159ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  609203ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSlMDY1Ah0s2:234
+[  609204ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  609207ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  609321ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  611025ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  611026ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  611720ms] [LOG] InventoryCore 2.1.6 added to page @ https://watchfeed.tv/inventory/core.js:0
+[  611780ms] [LOG] InventoryCore 2.1.6 constructor {type: banner, host: 6465, playMode: autoplay, container: ut-banner, width: 300} @ https://watchfeed.tv/inventory/core.js:0
+[  614397ms] [LOG] resizeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:212
+[  614398ms] [LOG] startAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:182
+[  614535ms] [LOG] resumeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:208
+[  614565ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://fbdomen.cfd/series/913033/%7Btrace_loaded_url%7D:0
+[  614873ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  615211ms] [LOG] MT: Lib version: 2021-07-28 @ https://cdn.catsnetwork.ru/storage/banners/lib.js:1
+[  615215ms] [LOG] false @ https://cdn.catsnetwork.ru/storage/banners/lib.js:188
+[  615218ms] [LOG] MT: creative display time %c6 ms color: #ffe060; font-style: italic; background-color: #5a3e61; border-radius: 4px; padding: 2px 10px; @ https://cdn.catsnetwork.ru/storage/banners/lib.js:4866
+[  615230ms] [LOG] creative_v2.js ready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  615791ms] [LOG] creative_v2.js pready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  616255ms] [LOG] creative_v2.js vready @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  616793ms] [LOG] resizeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:212
+[  616866ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  618144ms] [LOG] resizeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:212
+[  618292ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  618866ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  620609ms] [LOG] mt_quarter @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSmLCapGvyAk:234
+[  620610ms] [LOG] creative_v2.js mt_quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  620612ms] [LOG] creative_v2.js quarter @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  620619ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  620628ms] [LOG] resizeAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:212
+[  620866ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  622980ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  623739ms] [LOG] onError @ :45
+[  625390ms] [LOG] mt_half @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSmLCapGvyAk:234
+[  625391ms] [LOG] creative_v2.js mt_half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  625392ms] [LOG] creative_v2.js half @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  625397ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  627409ms] [ERROR] Mixed Content: The page at 'https://fbdomen.cfd/series/913033/' was loaded over HTTPS, but requested an insecure resource 'http://ssp.voxexchange.io/Sync/6968fee6810d984cf4a3b063?evid=uid&redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F827434b8-0ec1-4943-b4be-773536b05b0f%3Fid%3D%7BDSP_USER_ID%7D'. This request has been blocked; the content must be served over HTTPS. @ https://cdn.bidster.net/banner/dist/tag.js:0
+[  627453ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://a4p.adpartner.pro/ssp/match?redirect=https%3A%2F%2Fssp.bidster.net%2Fbind%2F17803463-06cc-44aa-82cc-40a82622e4de%3Fid%3D%7Buser_id%7D:0
+[  627462ms] [ERROR] Access to fetch at 'https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://fbdomen.cfd/series/913033/:0
+[  627462ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cm-ssp.voxexchange.io/sync/6968fee6810d984cf4a3b063?evid=b2653c1425fe7f2e9d0a8:0
+[  627464ms] [ERROR] Access to fetch at 'https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID' from origin 'https://fbdomen.cfd' has been blocked by CORS policy: The value of the 'Access-Control-Allow-Origin' header in the response must not be the wildcard '*' when the request's credentials mode is 'include'. @ https://fbdomen.cfd/series/913033/:0
+[  627465ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://smi2.ru/counter/sync.gif?system=bidster&cb=https%3A%2F%2Fssp.bidster.net%2Fbind%2Fed5cd0f6-cd9c-40cf-8fcd-a431fe5aa3bc%3Fid%3D%24UID:0
+[  628013ms] [LOG] [Object] @ https://show.openssp.ru/show.js:0
+[  630437ms] [LOG] mt_threequarters @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSmLCapGvyAk:234
+[  630439ms] [LOG] creative_v2.js mt_threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  630442ms] [LOG] creative_v2.js threequarters @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  630449ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  635483ms] [LOG] mt_complete @ https://cdn.catsnetwork.ru/storage/banners/1176/7/index.html?ss=SSmLCapGvyAk:234
+[  635484ms] [LOG] creative_v2.js mt_complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  635487ms] [LOG] creative_v2.js complete @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:108
+[  635610ms] [LOG] MT: mtPageNoVisible @ https://cdn.catsnetwork.ru/storage/banners/lib.js:5081
+[  636858ms] [LOG] setAdVolume @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:219
+[  636859ms] [LOG] preVobs 1 @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:180
+[  650779ms] [LOG] stopAd @ https://catsnetwork.ru/storage/banners/vpaid/creative_v2.js:205
+[  653698ms] [LOG] !SIZE! 480 305 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  654395ms] [LOG] f-size (W: 480px; H: 305px;), m-size (W: 560px; H: 300px;) @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  654666ms] [LOG] version 3 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:362
+[  654670ms] [LOG] setInfo {billingEvent: 2, fbeo: undefined, postBack: true} @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  654756ms] [LOG] version 2 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:362
+[  655101ms] [LOG] https://ad.video-mech.ru/tags/110250 @ https://cdnnew.video-mech.ru/box.html?src=https%3A%2F%2Fad.video-mech.ru%2Ftags%2F110250&tag_id=undefined:17
+[  655301ms] [ERROR] Failed to load resource: net::ERR_CERT_DATE_INVALID @ https://vast.nashindex.ru/vast395671542:0
+[  655917ms] [LOG] setInfo {billingEvent: 2, fbeo: undefined, postBack: true} @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  656291ms] [LOG] {preroll: Array(1), pre-preroll: Array(0), post-preroll: Array(0), midroll: Array(0), pre-midroll: Array(0)} @ https://ad.mail.ru/static/admanhtml/rbadman-html5.min.js:6
+[  656917ms] [LOG] checkAdImpression 0 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  657918ms] [LOG] checkAdImpression 1 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  658921ms] [LOG] checkAdImpression 2 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  659210ms] [LOG] [buzzoola] onFetch @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1323442:19
+[  659236ms] [LOG] [buzzoola] onError @ https://traffaret.com/s/adapters/buzzoola/index.html?placementId=1323442:37
+[  659927ms] [LOG] checkAdImpression 3 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  660928ms] [LOG] checkAdImpression 4 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  661814ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  661934ms] [LOG] checkAdImpression 5 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  662031ms] [LOG] {preroll: Array(1), pre-preroll: Array(0), post-preroll: Array(0), midroll: Array(0), pre-midroll: Array(0)} @ https://ad.mail.ru/static/admanhtml/rbadman-html5.min.js:6
+[  662687ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  662936ms] [LOG] checkAdImpression 6 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  663559ms] [ERROR] Permissions policy violation: accelerometer is not allowed in this document. @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  663559ms] [WARNING] The devicemotion events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  663560ms] [ERROR] Permissions policy violation: accelerometer is not allowed in this document. @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  663560ms] [WARNING] The deviceorientation events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features @ https://ds.serving-sys.ru/BurstingCachedScripts//Ad_2_218_3_0/ebHtml5PoliteBanner.js:100
+[  663937ms] [LOG] checkAdImpression 7 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  664938ms] [LOG] checkAdImpression 8 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:509
+[  665150ms] [LOG] 5 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  666659ms] [LOG] JSHandle@node @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  666663ms] [LOG] [] @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  666663ms] [LOG] false false @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  666663ms] [LOG] {isOutStream: true, isInstream: false} [1, 4, 16, 64] @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  667359ms] [LOG] 480 305 @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  680866ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  681386ms] [LOG] 1440 330 @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  681873ms] Uncaught NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:54)
+    at createDivs (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:285:25)
+    at <anonymous> (https://beesratyou.com/machine/horse.js?29040&v=3&u=null&a=0.7647382677808211:328:20)
+[  682836ms] [LOG] 480 305 @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  687402ms] [LOG] JSHandle@node @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  687406ms] [LOG] [] @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  687406ms] [LOG] false false @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  687406ms] [LOG] {isOutStream: true, isInstream: false} [1, 4, 16, 64] @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  688103ms] [LOG] 480 305 @ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_6/VPAIDAPI.js:0
+[  720385ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://a.giraff.io/rtb/sync?ssp=adtek-ssp-video&r=:0
+[  721676ms] [LOG] InventoryCore 2.1.6 added to page @ https://watchfeed.tv/inventory/core.js:0
+[  721751ms] [LOG] InventoryCore 2.1.6 constructor {type: banner, host: 6465, playMode: autoplay, container: ut-banner, width: 300} @ https://watchfeed.tv/inventory/core.js:0
+[  730385ms] [ERROR] Error [11.5s]: VPAID #1 (D50): Event timeout: AdLoaded timer #31 @ https://cdn.adtec.ru/js/vpaid.js?1.2:0
+[  730389ms] [WARNING] Warn [11.5s]: Mngr: Slot #1 error. @ https://cdn.adtec.ru/js/vpaid.js?1.2:0
+[  733512ms] [ERROR] Error [14.6s]: VPAID #2 (D4): AdError: Empty VAST tag @ https://cdn.adtec.ru/js/vpaid.js?1.2:0
+[  733514ms] [WARNING] Warn [14.6s]: Mngr: Slot #2 error. @ https://cdn.adtec.ru/js/vpaid.js?1.2:0
+[  741045ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  737662ms] [LOG] onError @ :45
+[  742535ms] [LOG] [Object] @ https://show.openssp.ru/show.js:0
+[  788537ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  788539ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  789829ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=480&h=305&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  789994ms] [LOG] Sync: [https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI, https://dm.hybrid.ai/match?id=430] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  789998ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  790071ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  790210ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  790211ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  791212ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  791213ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  791213ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  794297ms] [LOG] !SIZE! 480 0 @ https://sdk.adspector.io/vpaidp/ubundle-adspector.js?r=1780174800:0
+[  794373ms] [LOG] !SIZE! 480 0 @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  794990ms] [WARNING] Suspension of work [VAST parsing error (Empty or Broken VAST)] @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  794991ms] [LOG] f-size (W: 480px; H: 305px;), m-size (W: 560px; H: 300px;) @ https://watchfeed.tv/vpaidp/ubundle-union.js?r=1780174800:0
+[  795727ms] [ERROR] Failed to load resource: the server responded with a status of 503 (503) @ https://match.new-programmatic.com/userbind?src=adspctr&id=qvfH9adgrJZ8fJ-BCiuThiIrpXIxKY1I4LerkbkzK6eoNOPqt5v42dxACMAw6ghK:0
+[  797711ms] [LOG] version 3 @ https://sdk.adspector.io/playerUT/bundle.0cfa39bf.js?:355
+[  797717ms] [LOG] setInfo {billingEvent: 2, postBack: true} @ https://sdk.adspector.io/playerUT/bundle.0cfa39bf.js?:0
+[  798439ms] [LOG] version 2 @ https://sdk.adspector.io/playerUT/bundle.0cfa39bf.js?:355
+[  805388ms] [LOG] volume 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  805390ms] [LOG] null @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  806228ms] Uncaught ReferenceError: OK is not defined
+    at <anonymous> (https://sync.dmp.otm-r.com/match/aotm.js:0:0)
+[  806688ms] [LOG] Load VAST tag: https://a.suprion.ru/vast/455196?d=fbdomen.cfd&p=https%3A%2F%2Ffbdomen.cfd%2Fseries%2F913033%2F&w=480&h=305&dt=2&pm=4&u=3cn5kv6tCq66ZI @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  806836ms] [LOG] Sync: [https://sync.dmp.otm-r.com/match/kinoaction?id=3cn5kv6tCq66ZI, https://dm.hybrid.ai/match?id=430] @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  806844ms] [LOG] Process startLinear @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  806931ms] [LOG] Load VAST tag: https://ad.mail.ru/vast/1581611?dl=fbdomen.cfd&content_id=49036731632151183&fpid=TKhtdogyfVOJfLknljSnj @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  807102ms] [ERROR] Refused to get unsafe header "X-Sync" @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  807103ms] [ERROR] ERROR 903 number No Ads in VAST tag url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  808110ms] [ERROR] ERROR 901 number [] url= undefined @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  808116ms] [LOG] Linear done (0) 0 @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0
+[  808117ms] [LOG] Process lineardone @ https://a.suprion.ru/static/vpaid/vpaidk.min.1.7.4.js:0

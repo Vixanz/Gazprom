@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Орбита · Презентация · Газпром Нефть × HSCC 2026</title>
+<style>
+  :root {
+    --gz-blue:   #0055A4;
+    --gz-deep:   #003D7A;
+    --gz-cyan:   #00B8D9;
+    --gz-bg:     #F4F6FA;
+    --gz-card:   #FFFFFF;
+    --gz-ink:    #0F1E33;
+    --gz-muted:  #5B6B85;
+    --gz-line:   #E3E8F1;
+    --gz-good:   #1B9F6A;
+    --gz-warn:   #E07A1A;
+    --gz-bad:    #D14343;
+    --gz-purple: #7B61FF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: -apple-system, "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: var(--gz-ink);
+    background: #B0BAC8;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    padding: 32px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .slide {
+    width: 1280px;
+    height: 720px;
+    background: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    position: relative;
+    overflow: hidden;
+    padding: 48px 56px 40px;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+  }
+  .slide__num {
+    position: absolute;
+    top: 24px; right: 32px;
+    font-size: 12px;
+    color: var(--gz-muted);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  .slide__brand {
+    position: absolute;
+    top: 24px; left: 32px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gz-deep);
+  }
+  .slide__brand span { font-size: 18px; }
+  .slide__footer {
+    position: absolute;
+    bottom: 24px; left: 32px; right: 32px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--gz-muted);
+    border-top: 1px solid var(--gz-line);
+    padding-top: 12px;
+  }
+
+  /* === TITLE (slide 1) === */
+  .slide--title {
+    background: linear-gradient(135deg, #003D7A 0%, #0055A4 60%, #00B8D9 130%);
+    color: white;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+  }
+  .slide--title::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(0,184,217,0.5), transparent 70%);
+    filter: blur(40px);
+  }
+  .slide--title::after {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: -100px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(123,97,255,0.4), transparent 70%);
+    filter: blur(30px);
+  }
+  .title-stars {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 20% 30%, white, transparent),
+      radial-gradient(1px 1px at 70% 60%, white, transparent),
+      radial-gradient(2px 2px at 40% 80%, rgba(255,255,255,0.6), transparent),
+      radial-gradient(1px 1px at 80% 20%, rgba(255,255,255,0.7), transparent),
+      radial-gradient(1px 1px at 30% 70%, rgba(255,255,255,0.5), transparent);
+    opacity: 0.5;
+  }
+  .title-content { position: relative; z-index: 1; }
+  .title-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    margin-bottom: 24px;
+    font-weight: 500;
+  }
+  .title-logo {
+    font-size: 72px;
+    margin-bottom: 4px;
+  }
+  .title-name {
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .title-sub {
+    font-size: 20px;
+    opacity: 0.92;
+    margin-bottom: 32px;
+    max-width: 700px;
+    line-height: 1.4;
+  }
+  .title-meta {
+    display: inline-flex;
+    gap: 16px;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+  .title-meta span {
+    padding: 6px 14px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 6px;
+  }
+
+  /* === Common === */
+  h1.slide-h {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: var(--gz-deep);
+    line-height: 1.15;
+    margin-bottom: 6px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--gz-cyan);
+    display: inline-block;
+  }
+  h1.slide-h::after { display:none; }
+  .slide-lead {
+    font-size: 14px;
+    color: var(--gz-muted);
+    margin-bottom: 16px;
+    max-width: 880px;
+    line-height: 1.45;
+  }
+  .slide-body { flex: 1; display: flex; flex-direction: column; }
+
+  /* === Cards & layouts === */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 14px; }
+
+  .card {
+    background: var(--gz-bg);
+    border: 1px solid var(--gz-line);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .card-accent {
+    background: linear-gradient(135deg, #EAF4FF, white);
+    border-left: 4px solid var(--gz-cyan);
+  }
+  .card-warn {
+    background: #FFF8F0;
+    border-left: 4px solid var(--gz-warn);
+  }
+  .card-good {
+    background: #F0FAF5;
+    border-left: 4px solid var(--gz-good);
+  }
+  .card h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gz-deep);
+    margin-bottom: 6px;
+  }
+  .card p, .card li {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--gz-ink);
+  }
+  .card ul { list-style: none; padding: 0; }
+  .card ul li { padding-left: 14px; position: relative; margin-bottom: 4px; }
+  .card ul li::before {
+    content: '•'; position: absolute; left: 0;
+    color: var(--gz-cyan); font-weight: 700;
+  }
+
+  /* === KPI numbers === */
+  .kpi-big {
+    text-align: center;
+    background: white;
+    border: 1px solid var(--gz-line);
+    border-radius: 12px;
+    padding: 18px 12px;
+  }
+  .kpi-big__num {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--gz-deep);
+    line-height: 1;
+    background: linear-gradient(135deg, var(--gz-blue), var(--gz-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .kpi-big__lbl {
+    font-size: 11px;
+    color: var(--gz-muted);
+    margin-top: 6px;
+    line-height: 1.3;
+  }
+
+  /* === Quote === */
+  .quote {
+    background: var(--gz-bg);
+    border-left: 3px solid var(--gz-cyan);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--gz-ink);
+  }
+  .quote__who {
+    display: block;
+    margin-top: 6px;
+    font-style: normal;
+    font-size: 11px;
+    color: var(--gz-muted);
+    font-weight: 600;
+  }
+
+  /* === Compare table === */
+  table.compare {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+  }
+  table.compare th {
+    background: var(--gz-deep);
+    color: white;
+    text-align: left;
+    padding: 6px 8px;
+    font-weight: 600;
+  }
+  table.compare td {
+    padding: 5px 8px;
+    border-bottom: 1px solid var(--gz-line);
+    background: white;
+  }
+  table.compare tr:nth-child(even) td { background: var(--gz-bg); }
+  .check { color: var(--gz-good); font-weight: 700; }
+  .cross { color: var(--gz-bad); font-weight: 700; }
+
+  /* === Architecture diagram === */
+  .arch {
+    background: var(--gz-bg);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  .arch-row {
+    background: white;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 12px;
+    border-left: 3px solid var(--gz-cyan);
+  }
+  .arch-row strong { color: var(--gz-deep); }
+  .arch-row__head { font-weight: 700; font-size: 13px; color: var(--gz-deep); margin-bottom: 2px; }
+
+  /* === Gantt === */
+  .gantt {
+    display: grid;
+    grid-template-columns: 140px repeat(12, 1fr);
+    gap: 3px;
+    align-items: center;
+    font-size: 11px;
+  }
+  .gantt-h {
+    text-align: center;
+    font-size: 10px;
+    color: var(--gz-muted);
+    padding: 4px 0;
+    font-weight: 600;
+  }
+  .gantt-l { font-weight: 600; padding: 4px 0; font-size: 11px; }
+  .gantt-b {
+    height: 18px;
+    border-radius: 4px;
+  }
+
+  /* === Demo flow === */
+  .flow {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+  }
+  .flow-step {
+    background: var(--gz-bg);
+    border-radius: 8px;
+    padding: 10px 8px;
+    text-align: center;
+    border-top: 3px solid var(--gz-cyan);
+    font-size: 11px;
+  }
+  .flow-step b { color: var(--gz-deep); display: block; font-size: 12px; }
+
+  /* === Print === */
+  @media print {
+    body { background: white; padding: 0; gap: 0; }
+    .slide {
+      box-shadow: none;
+      width: 100%;
+      height: 100vh;
+      page-break-after: always;
+    }
+  }
+
+  /* Nav helper bar */
+  .nav {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border-radius: 999px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    padding: 6px 12px;
+    display: flex;
+    gap: 4px;
+    font-size: 11px;
+    z-index: 100;
+  }
+  .nav a {
+    display: block;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 24px;
+    text-decoration: none;
+    color: var(--gz-muted);
+    font-weight: 700;
+  }
+  .nav a:hover { background: var(--gz-blue); color: white; }
+  @media print { .nav { display: none; } }
+</style>
+</head>
+<body>
+
+<!-- ===================== SLIDE 1: TITLE ===================== -->
+<section class="slide slide--title" id="s1">
+  <div class="title-stars"></div>
+  <div class="title-content">
+    <div class="title-tag">🛰 AI-экосистема T&D · v2026.1</div>
+    <div class="title-logo">🛰</div>
+    <h1 class="title-name">Орбита</h1>
+    <p class="title-sub">Корпоративная AI-экосистема для обучения и развития сотрудников ИТ-кластера «Газпром Нефти»</p>
+    <div class="title-meta">
+      <span>Кейс-чемпионат HSCC × ИТ-кластер «Газпром Нефти»</span>
+      <span>Май 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 2: EXEC SUMMARY ===================== -->
+<section class="slide" id="s2">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">02 / 10</div>
+  <h1 class="slide-h">Executive Summary</h1>
+  <p class="slide-lead">Один абзац, который объясняет суть проекта</p>
+
+  <div class="slide-body">
+    <div class="card card-accent" style="margin-bottom: 16px;">
+      <p style="font-size: 16px; line-height: 1.55;">
+        <strong>«Орбита»</strong> — тонкий AI-слой над существующей <strong>Websoft HCM</strong>, который соединяет всё, что уже есть в компании
+        (курсы, регламенты, грейды, KPI, календарь) и отдаёт сотруднику <strong>одного умного помощника</strong>. Он отвечает на вопросы по
+        корп. документам, подбирает курсы под цель карьеры, планирует день с окнами под обучение и эскалирует сложный вопрос к живому
+        ментору со смарт-резюме. Сотрудник получает персональный путь развития, не открывая 5 разных систем. Руководитель видит дашборд
+        «ресурсы команды» с метриками <strong>до/после</strong> обучения. Всё — в защищённом on-prem контуре на T-pro 2.0.
+      </p>
+    </div>
+
+    <div class="grid-4" style="margin-top: auto;">
+      <div class="kpi-big">
+        <div class="kpi-big__num">−40%</div>
+        <div class="kpi-big__lbl">Time-to-competency у новых сотрудников</div>
+      </div>
+      <div class="kpi-big">
+        <div class="kpi-big__num">+25%</div>
+        <div class="kpi-big__lbl">Продуктивность за счёт экономии на рутине</div>
+      </div>
+      <div class="kpi-big">
+        <div class="kpi-big__num">×∞</div>
+        <div class="kpi-big__lbl">Консультаций вместо 5 платных в год</div>
+      </div>
+      <div class="kpi-big">
+        <div class="kpi-big__num">14 мес</div>
+        <div class="kpi-big__lbl">Срок окупаемости по NPV-модели</div>
+      </div>
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Корпоративная AI-экосистема T&D</span>
+    <span>ИТ-кластер Газпром Нефти × HSCC · 2026</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 3: TEAM ===================== -->
+<section class="slide" id="s3">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">03 / 10</div>
+  <h1 class="slide-h">Команда</h1>
+  <p class="slide-lead">Кто и что делал в проекте</p>
+
+  <div class="slide-body" style="justify-content: center;">
+    <div class="grid-4">
+      <div class="card" style="text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gz-blue),var(--gz-cyan));margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:24px;">К</div>
+        <h4>Капитан команды</h4>
+        <p style="color:var(--gz-muted);font-size:12px;">[Имя Фамилия]</p>
+        <p style="margin-top:8px;font-size:12px;">Координация проекта, AI-слой, концепция, прототип Next.js, презентация</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gz-cyan),var(--gz-good));margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:24px;">В</div>
+        <h4>Дизайнер / Frontend</h4>
+        <p style="color:var(--gz-muted);font-size:12px;">Влад [Фамилия]</p>
+        <p style="margin-top:8px;font-size:12px;">UX-исследование, дизайн всех экранов в Figma, верстка прототипа</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gz-warn),var(--gz-bad));margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:24px;">А</div>
+        <h4>Аналитик</h4>
+        <p style="color:var(--gz-muted);font-size:12px;">[Имя Фамилия]</p>
+        <p style="margin-top:8px;font-size:12px;">Рыночный анализ, финмодель, ROI-расчёт, риски и митигация</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gz-purple),var(--gz-deep));margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:24px;">Р</div>
+        <h4>Презентация / Контент</h4>
+        <p style="color:var(--gz-muted);font-size:12px;">[Имя Фамилия]</p>
+        <p style="margin-top:8px;font-size:12px;">Сторителлинг, оформление слайдов, проработка сценариев и спичей</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 24px; text-align: center; padding: 16px; background: var(--gz-bg); border-radius: 12px;">
+      <strong style="color:var(--gz-deep);">Время на проект:</strong> 7 дней разработки концепции + прототипа · 4 человека · ~120 человеко-часов суммарно
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Команда</span>
+    <span>03 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 4: PROBLEM ===================== -->
+<section class="slide" id="s4">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">04 / 10</div>
+  <h1 class="slide-h">Проблема: четыре боли, четыре системы</h1>
+  <p class="slide-lead">Из кейса: на совещании руководители одного за другим описывают одну и ту же проблему — фрагментацию</p>
+
+  <div class="slide-body">
+    <div class="grid-2" style="gap:14px;margin-bottom: 14px;">
+      <div class="quote">
+        «Специалисты тратят значительное время на выбор курса. Внутренняя библиотека насчитывает десятки программ.»
+        <span class="quote__who">— Анна, директор по персоналу</span>
+      </div>
+      <div class="quote">
+        «Новые сотрудники сталкиваются с большим объёмом материалов. Целостной картины прогресса нет.»
+        <span class="quote__who">— Мария, руководитель отдела разработки</span>
+      </div>
+      <div class="quote">
+        «Для карьерных треков я обращаюсь к KPI, оценкам 360°, грейдам. Траекторию собираю вручную.»
+        <span class="quote__who">— Алексей, директор по цифровой трансформации</span>
+      </div>
+      <div class="quote">
+        «Простой вопрос требует проверки нескольких каналов. Используемые средства коммуникации не унифицированы.»
+        <span class="quote__who">— Ольга, руководитель направления кибербезопасности</span>
+      </div>
+    </div>
+
+    <div class="card card-warn">
+      <h4 style="color:var(--gz-warn);font-size:14px;">⚡ Бизнес-эффект фрагментации (валидировано Q&A)</h4>
+      <div class="grid-3" style="margin-top:8px;">
+        <div><strong>21 день</strong><br><span style="font-size:11px;color:var(--gz-muted);">средний онбординг новичка вместо целевых 14</span></div>
+        <div><strong>5 платных консультаций/год</strong><br><span style="font-size:11px;color:var(--gz-muted);">с экспертами — больше не выделяется, лимит исчерпан</span></div>
+        <div><strong>~50% компетенций</strong><br><span style="font-size:11px;color:var(--gz-muted);">устаревают за 2.5 года в IT/digital — без непрерывного обучения</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Проблема</span>
+    <span>04 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 5: MARKET & GAP ===================== -->
+<section class="slide" id="s5">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">05 / 10</div>
+  <h1 class="slide-h">Рынок и Gap-анализ</h1>
+  <p class="slide-lead">11 конкурентов рассмотрены. Ни один не закрывает все 5 контуров в защищённом on-prem периметре под РФ</p>
+
+  <div class="slide-body" style="gap:14px;">
+    <div class="grid-3" style="margin-bottom: 8px;">
+      <div class="kpi-big">
+        <div class="kpi-big__num">$94 млрд</div>
+        <div class="kpi-big__lbl">Мировой рынок HR Tech, 451 Research</div>
+      </div>
+      <div class="kpi-big">
+        <div class="kpi-big__num">$21,1 млрд</div>
+        <div class="kpi-big__lbl">AI-ассистенты к 2030 (CAGR 44.5%)</div>
+      </div>
+      <div class="kpi-big">
+        <div class="kpi-big__num">79%</div>
+        <div class="kpi-big__lbl">сотрудников: «моё обучение не персональное»</div>
+      </div>
+    </div>
+
+    <table class="compare" style="margin-top:auto;">
+      <tr>
+        <th>Платформа</th>
+        <th>LMS курсы</th>
+        <th>Skill graph + AI-карьера</th>
+        <th>RAG по корп. базе</th>
+        <th>Метрики до/после</th>
+        <th>On-prem РФ + 152-ФЗ</th>
+      </tr>
+      <tr><td><strong>Cornerstone Galaxy AI</strong></td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><strong>Docebo AgentHub</strong></td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td>~</td><td class="cross">✕</td></tr>
+      <tr><td><strong>SAP SuccessFactors</strong></td><td class="check">✓</td><td class="check">✓</td><td>~</td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><strong>Workday Skills Cloud</strong></td><td>~</td><td class="check">✓</td><td class="cross">✕</td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><strong>Websoft HCM (РФ)</strong></td><td class="check">✓</td><td>~</td><td class="cross">✕</td><td class="cross">✕</td><td class="check">✓</td></tr>
+      <tr><td><strong>iSpring / Teachbase (РФ)</strong></td><td class="check">✓</td><td class="cross">✕</td><td class="cross">✕</td><td class="cross">✕</td><td class="check">✓</td></tr>
+      <tr><td style="background:rgba(0,184,217,0.20);"><strong>🛰 Орбита</strong></td>
+          <td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+    </table>
+
+    <div class="card card-accent" style="margin-top:8px;">
+      <strong>Вывод:</strong> мы не строим «ещё одну LMS». Берём лучшие практики LMS (Cornerstone), HCM (Workday), LXP (Degreed), коммуникаций (Bitrix24) и собираем в <strong>защищённую AI-надстройку над Websoft</strong> — без замены существующей инфраструктуры.
+  </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Рынок и gap-анализ</span>
+    <span>05 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 6: CONCEPT ===================== -->
+<section class="slide" id="s6">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">06 / 10</div>
+  <h1 class="slide-h">Концепция «Орбиты»</h1>
+  <p class="slide-lead">Что строим и чем принципиально отличаемся от рынка</p>
+
+  <div class="slide-body" style="gap:14px;">
+    <div class="grid-2" style="gap:16px;">
+      <div class="card card-accent">
+        <h4 style="font-size:14px;">🎯 Что это</h4>
+        <p>Тонкий AI-слой над Websoft HCM. Сотрудник видит <strong>одного помощника</strong> в углу экрана — внутри 6 специализированных агентов с эскалацией к живым менторам. Не заменяем существующее — соединяем.</p>
+      </div>
+      <div class="card card-accent">
+        <h4 style="font-size:14px;">🛡 Защищённый контур</h4>
+        <p>Полностью on-prem на серверах в РФ. Open-source LLM из whitelist кейса (T-pro-it-2.0 32B). 152-ФЗ, RBAC, audit trail каждого запроса, anti-hallucination через RAG с цитатами.</p>
+      </div>
+    </div>
+
+    <div style="font-weight:700;color:var(--gz-deep);font-size:14px;margin-top:8px;">
+      6 wow-фич, которых нет «из коробки» у конкурентов:
+    </div>
+
+    <div class="grid-3" style="gap:12px;">
+      <div class="card">
+        <h4>🎯 Карьерный симулятор</h4>
+        <p>Выбираешь целевую роль → граф навыков перерисовывается, показывает gap, рекомендует курсы и сотрудников, кто уже прошёл этот путь</p>
+      </div>
+      <div class="card">
+        <h4>⚡ Микрообучение на задаче</h4>
+        <p>Открываешь рабочий тикет → AI предлагает 5-мин разбор регламента или совет коллеги по похожей задаче</p>
+      </div>
+      <div class="card">
+        <h4>🌱 «Учу-учусь» peer expertise</h4>
+        <p>AI детектит, что Иван хорош в Kafka → предлагает быть ситуативным экспертом 30 мин/неделю с XP за это</p>
+      </div>
+      <div class="card">
+        <h4>📝 Knowledge surfacing</h4>
+        <p>После закрытия задачи AI сам спрашивает: «оформить решение в базу знаний?» — пишет черновик, человек подтверждает</p>
+      </div>
+      <div class="card">
+        <h4>📊 Метрики до/после</h4>
+        <p>Baseline по closure rate, оценкам 360°, скорости PR-ревью. Через 30/90 дней автоматическое сравнение — реальный ROI обучения</p>
+      </div>
+      <div class="card">
+        <h4>✅ Self-service + smart approval</h4>
+        <p>Сотрудник запрашивает курс → AI пишет обоснование апрува со связью «курс → KPI → задача» → руководитель апрувит одной кнопкой</p>
+      </div>
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Концепция</span>
+    <span>06 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 7: ARCHITECTURE ===================== -->
+<section class="slide" id="s7">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">07 / 10</div>
+  <h1 class="slide-h">Архитектура AI-слоя</h1>
+  <p class="slide-lead">Production-grade оркестрация на LangGraph + Hybrid RAG + Skill Graph. Стек из whitelist кейса.</p>
+
+  <div class="slide-body" style="gap:12px;">
+    <div class="grid-2" style="gap:14px;">
+      <div>
+        <div style="font-weight:700;color:var(--gz-deep);font-size:13px;margin-bottom:8px;">Слои системы</div>
+        <div class="arch">
+          <div class="arch-row" style="border-left-color:var(--gz-blue);">
+            <div class="arch-row__head">1. UX</div>
+            Один чат «Орбита» + дашборды (планер, карьера, команда)
+          </div>
+          <div class="arch-row">
+            <div class="arch-row__head">2. Оркестратор · <strong>LangGraph</strong></div>
+            State machine, audit trail, HITL-чекпоинты, маршрутизация интента
+          </div>
+          <div class="arch-row">
+            <div class="arch-row__head">3. 6 агентов</div>
+            Старт-агент · Скилл/Карьерный · Knowledge RAG · Планер · Ментор-матч · Менеджер
+          </div>
+          <div class="arch-row">
+            <div class="arch-row__head">4. Skill Ontology Graph · <strong>Neo4j</strong></div>
+            Узлы: сотрудник, роль, скилл, курс, тикет, документ, ментор
+          </div>
+          <div class="arch-row">
+            <div class="arch-row__head">5. Hybrid RAG · <strong>Qdrant + bge-m3</strong></div>
+            keyword + semantic + vector. Источники: Websoft, регламенты, KPI/360, грейды
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:700;color:var(--gz-deep);font-size:13px;margin-bottom:8px;">Стек on-prem (из whitelist кейса)</div>
+        <table class="compare">
+          <tr><th>Компонент</th><th>Модель</th></tr>
+          <tr><td>Reasoning-агент (RU)</td><td><strong>T-pro-it-2.0:Q8_0</strong> 32B</td></tr>
+          <tr><td>Лёгкий роутер</td><td>T-pro-it-2.0:q4_K_M</td></tr>
+          <tr><td>Код-задачи (Дип:код)</td><td>qwen2.5-coder:32b</td></tr>
+          <tr><td>Схемы / документы</td><td>qwen2.5vl</td></tr>
+          <tr><td>Эмбеддинги (RU)</td><td><strong>bge-m3</strong></td></tr>
+          <tr><td>Векторная БД</td><td>Qdrant on-prem</td></tr>
+          <tr><td>Граф</td><td>Neo4j on-prem</td></tr>
+          <tr><td>GPU инфра</td><td>A100/H100 в контуре РФ</td></tr>
+        </table>
+
+        <div class="card card-good" style="margin-top:10px;">
+          <h4 style="color:var(--gz-good);font-size:13px;">🛡 Безопасность (ответы на вопросы LLM-спеца жюри)</h4>
+          <ul style="font-size:11px;">
+            <li>RBAC: агент видит то, что видит пользователь</li>
+            <li>Анти-prompt injection через input/output guardrails</li>
+            <li>Anti-hallucination — обязательные цитаты из RAG</li>
+            <li>Audit trail каждого вызова (LangGraph + Loki)</li>
+            <li>HITL: рекомендации развития только с подтверждением</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Архитектура AI</span>
+    <span>07 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 8: PROTOTYPE ===================== -->
+<section class="slide" id="s8">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">08 / 10</div>
+  <h1 class="slide-h">Прототип: 7 рабочих экранов</h1>
+  <p class="slide-lead">Кликабельный прототип на Next.js. AI-чат с typing-эффектом, кликабельный skill-граф, реальный демо-флоу.</p>
+
+  <div class="slide-body" style="gap:12px;">
+    <div class="grid-3" style="gap:10px;">
+      <div class="card" style="padding:10px;">
+        <div style="height:88px;background:linear-gradient(135deg,#003D7A,#00B8D9);border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-size:11px;font-weight:600;margin-bottom:6px;">
+          [Скриншот: Дашборд]
+        </div>
+        <h4 style="font-size:12px;margin-bottom:2px;">Главный дашборд</h4>
+        <p style="font-size:10px;color:var(--gz-muted);line-height:1.35;">Hero с рекомендацией, 4 KPI, план дня, мини-орбита, капсула</p>
+      </div>
+      <div class="card" style="padding:10px;">
+        <div style="height:88px;background:linear-gradient(135deg,#0055A4,#00B8D9);border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-size:11px;font-weight:600;margin-bottom:6px;">
+          [Скриншот: AI-чат]
+        </div>
+        <h4 style="font-size:12px;margin-bottom:2px;">AI-чат с Орбитой</h4>
+        <p style="font-size:10px;color:var(--gz-muted);line-height:1.35;">Typing-эффект, цитаты-источники, кнопки действий, эскалация</p>
+      </div>
+      <div class="card" style="padding:10px;">
+        <div style="height:88px;background:linear-gradient(135deg,#7B61FF,#0055A4);border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-size:11px;font-weight:600;margin-bottom:6px;">
+          [Скриншот: Карьера]
+        </div>
+        <h4 style="font-size:12px;margin-bottom:2px;">Карьерный симулятор</h4>
+        <p style="font-size:10px;color:var(--gz-muted);line-height:1.35;">Skill-граф 8 узлов, 4 роли, gap-анализ, рекомендации</p>
+      </div>
+      <div class="card" style="padding:10px;">
+        <div style="height:88px;background:linear-gradient(135deg,#1B9F6A,#00B8D9);border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-size:11px;font-weight:600;margin-bottom:6px;">
+          [Скриншот: Менторы]
+        </div>
+        <h4 style="font-size:12px;margin-bottom:2px;">Менторская сеть</h4>
+        <p style="font-size:10px;color:var(--gz-muted);line-height:1.35;">5 экспертов, матчинг, модалка эскалации с авто-резюме от ИИ</p>
+      </div>
+      <div class="card" style="padding:10px;">
+        <div style="height:88px;background:linear-gradient(135deg,#003D7A,#0055A4);border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-size:11px;font-weight:600;margin-bottom:6px;">
+          [Скриншот: Руководитель]
+        </div>
+        <h4 style="font-size:12px;margin-bottom:2px;">Дашборд руководителя</h4>
+        <p style="font-size:10px;color:var(--gz-muted);line-height:1.35;">Accordion заявок, heatmap 5×8, метрики «до/после», AI-инсайты</p>
+      </div>
+      <div class="card" style="padding:10px;">
+        <div style="height:88px;background:linear-gradient(135deg,#E07A1A,#D14343);border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-size:11px;font-weight:600;margin-bottom:6px;">
+          [Скриншот: Бонусы]
+        </div>
+        <h4 style="font-size:12px;margin-bottom:2px;">Геймификация + Бонусы</h4>
+        <p style="font-size:10px;color:var(--gz-muted);line-height:1.35;">XP, бейджи, лидерборд, магазин — кофе, выходной, мерч</p>
+      </div>
+    </div>
+
+    <div class="card card-accent" style="padding:12px 14px;font-size:12px;line-height:1.5;">
+      <strong>Демо-сценарий 3 минуты:</strong> Логин → Дашборд → Чат «Хочу стать тех-лидом» → Карьерный симулятор → Чат «Конфликт с коллегой» → Эскалация к ментору → Дашборд руководителя (апрув 3 заявок) → Магазин бонусов.
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Прототип</span>
+    <span>08 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 9: ROADMAP + RISKS ===================== -->
+<section class="slide" id="s9">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">09 / 10</div>
+  <h1 class="slide-h">План внедрения 12 месяцев + риски</h1>
+  <p class="slide-lead">Четыре фазы: MVP → пилот → раскат → масштаб. Параллельно — минимизация ключевых рисков.</p>
+
+  <div class="slide-body" style="gap:12px;">
+    <div class="gantt">
+      <div class="gantt-l"></div>
+      <div class="gantt-h">М1</div><div class="gantt-h">М2</div><div class="gantt-h">М3</div>
+      <div class="gantt-h">М4</div><div class="gantt-h">М5</div><div class="gantt-h">М6</div>
+      <div class="gantt-h">М7</div><div class="gantt-h">М8</div><div class="gantt-h">М9</div>
+      <div class="gantt-h">М10</div><div class="gantt-h">М11</div><div class="gantt-h">М12</div>
+
+      <div class="gantt-l">Фаза 1 · MVP</div>
+      <div class="gantt-b" style="background:var(--gz-blue);grid-column:span 3;"></div>
+      <div style="grid-column:span 9;"></div>
+
+      <div class="gantt-l">Фаза 2 · Пилот ИТ-кластера (50 чел.)</div>
+      <div style="grid-column:span 3;"></div>
+      <div class="gantt-b" style="background:var(--gz-cyan);grid-column:span 3;"></div>
+      <div style="grid-column:span 6;"></div>
+
+      <div class="gantt-l">Фаза 3 · Раскат ИТ-кластера (5000 чел.)</div>
+      <div style="grid-column:span 6;"></div>
+      <div class="gantt-b" style="background:var(--gz-good);grid-column:span 4;"></div>
+      <div style="grid-column:span 2;"></div>
+
+      <div class="gantt-l">Фаза 4 · Масштаб + AI-улучшения</div>
+      <div style="grid-column:span 10;"></div>
+      <div class="gantt-b" style="background:var(--gz-purple);grid-column:span 2;"></div>
+    </div>
+
+    <div class="grid-4" style="gap:10px;margin-top:8px;">
+      <div class="card" style="padding:10px 12px;">
+        <h4 style="color:var(--gz-blue);font-size:12px;">🚀 MVP (М1–М3)</h4>
+        <p style="font-size:10px;line-height:1.4;">3 ключевых агента (Knowledge RAG, Скилл-граф, Ментор-матч). Интеграция с Websoft. T-pro в дев-контуре.</p>
+      </div>
+      <div class="card" style="padding:10px 12px;">
+        <h4 style="color:var(--gz-cyan);font-size:12px;">🧪 Пилот (М4–М6)</h4>
+        <p style="font-size:10px;line-height:1.4;">50 сотрудников Backend. Все 6 агентов. Метрики до/после. Итерации. Прод. контур.</p>
+      </div>
+      <div class="card" style="padding:10px 12px;">
+        <h4 style="color:var(--gz-good);font-size:12px;">📈 Раскат (М7–М10)</h4>
+        <p style="font-size:10px;line-height:1.4;">5000 сотрудников ИТ-кластера. Геймификация, магазин. Курс для HR. SLA, on-call.</p>
+      </div>
+      <div class="card" style="padding:10px 12px;">
+        <h4 style="color:var(--gz-purple);font-size:12px;">🌍 Масштаб (М11–М12)</h4>
+        <p style="font-size:10px;line-height:1.4;">Другие направления Газпром Нефти. Peer-expertise. Fine-tuning T-pro на корп. данных.</p>
+      </div>
+    </div>
+
+    <table class="compare" style="margin-top:6px;">
+      <tr><th style="width:60px;">Приоритет</th><th>Риск</th><th>Митигация</th></tr>
+      <tr><td><span style="background:var(--gz-bad);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">HIGH</span></td>
+          <td>Низкое adoption — сотрудники не используют платформу</td>
+          <td>Геймификация + бонусы (кофе/мерч) · «амбассадоры» в отделах · обучение руководителей · интеграция в календарь и почту</td></tr>
+      <tr><td><span style="background:var(--gz-bad);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">HIGH</span></td>
+          <td>Утечка ПДн / нарушение 152-ФЗ</td>
+          <td>Шифрование + ролевая модель · обучение AI на анонимизированных данных · регулярные пентесты + DLP-мониторинг · DPO</td></tr>
+      <tr><td><span style="background:var(--gz-bad);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">HIGH</span></td>
+          <td>Низкая точность AI-рекомендаций / планировщика</td>
+          <td>Human-in-the-loop правка · итеративное обучение на пилоте · A/B-тест двух моделей · fallback на ручное планирование</td></tr>
+      <tr><td><span style="background:var(--gz-warn);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">MED</span></td>
+          <td>Проблемы интеграции корп. систем (SAP, 1C, AD, Websoft)</td>
+          <td>SLA с владельцами систем · координатор от заказчика · fallback-механизмы (кэш, очереди)</td></tr>
+      <tr><td><span style="background:var(--gz-warn);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">MED</span></td>
+          <td>Сопротивление HR (страх потери контроля)</td>
+          <td>Воркшопы «как платформа облегчит работу» · пилот с лояльными HR · включение HR в разработку как экспертов</td></tr>
+      <tr><td><span style="background:var(--gz-warn);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">MED</span></td>
+          <td>Сбои при масштабировании на 5000+ пользователей</td>
+          <td>Микросервисная архитектура · нагрузочное тестирование · авто-расширение ресурсов (K8s)</td></tr>
+      <tr><td><span style="background:var(--gz-muted);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">LOW</span></td>
+          <td>Нехватка квалифицированных кадров (AI/ML, геймдизайн)</td>
+          <td>Аутстаффинг на пик · обучение внутренних сотрудников · реферальная программа</td></tr>
+      <tr><td><span style="background:var(--gz-muted);color:white;padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px;">LOW</span></td>
+          <td>Негатив про геймификацию («детский сад»)</td>
+          <td>Участие опционально · акцент на экономии времени · элементы признания коллегами</td></tr>
+    </table>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · План и риски</span>
+    <span>09 / 10</span>
+  </div>
+</section>
+
+<!-- ===================== SLIDE 10: FINMODEL ===================== -->
+<section class="slide" id="s10">
+  <div class="slide__brand"><span>🛰</span>Орбита</div>
+  <div class="slide__num">10 / 10</div>
+  <h1 class="slide-h">Финансовая модель и ROI</h1>
+  <p class="slide-lead">Финмодель команды: CAPEX 49 млн ₽ · ежемесячный OPEX 11.2 млн ₽ · срок окупаемости <strong>14 месяцев</strong> (NPV-модель)</p>
+
+  <div class="slide-body" style="gap:12px;">
+    <div class="grid-2" style="gap:14px;">
+      <div class="card" style="padding:14px;">
+        <h4 style="font-size:13px;">📊 CAPEX · разработка и запуск</h4>
+        <table class="compare" style="margin-top:6px;">
+          <tr><th>Статья</th><th style="text-align:right;">Сумма, ₽</th></tr>
+          <tr><td>Разработка AI-агентов</td><td style="text-align:right;">18 000 000</td></tr>
+          <tr><td>Инфраструктура: серверы, ПО, DLP</td><td style="text-align:right;">22 000 000</td></tr>
+          <tr><td>Интеграции (SAP, 1C, AD, Websoft, API кафе)</td><td style="text-align:right;">8 000 000</td></tr>
+          <tr><td>Разработка интерактивных игр (5 шт)</td><td style="text-align:right;">6 000 000</td></tr>
+          <tr><td>Пилот: 100 чел. + обучающие материалы</td><td style="text-align:right;">3 000 000</td></tr>
+          <tr style="background:rgba(0,184,217,0.15);"><td><strong>ИТОГО CAPEX</strong></td><td style="text-align:right;"><strong>49 000 000</strong></td></tr>
+          <tr><td colspan="2" style="padding-top:10px;font-weight:700;color:var(--gz-deep);font-size:12px;">💰 OPEX ежемесячно (после запуска)</td></tr>
+          <tr><td>ФОТ команды</td><td style="text-align:right;">3 648 150</td></tr>
+          <tr><td>Поддержка серверов + облако</td><td style="text-align:right;">2 000 000</td></tr>
+          <tr><td>Сопровождение интеграций</td><td style="text-align:right;">3 000 000</td></tr>
+          <tr><td>Бонусы, контент, кибербез, маркетинг, резервы</td><td style="text-align:right;">2 562 666</td></tr>
+          <tr style="background:rgba(0,184,217,0.15);"><td><strong>ИТОГО OPEX/мес</strong></td><td style="text-align:right;"><strong>11 210 816</strong></td></tr>
+        </table>
+      </div>
+
+      <div class="card card-good" style="padding:14px;">
+        <h4 style="color:var(--gz-good);font-size:13px;">📈 Эффект и срок окупаемости</h4>
+        <table class="compare" style="margin-top:6px;">
+          <tr><th>Метрика</th><th style="text-align:right;">Экономия / год</th></tr>
+          <tr><td>−40% time-to-competency онбординга<br/><span style="color:var(--gz-muted);font-size:10px;">~200 новичков × 60К × 7 дн.</span></td>
+              <td style="text-align:right;">8 400 000</td></tr>
+          <tr><td>+20% продуктивности на рутине<br/><span style="color:var(--gz-muted);font-size:10px;">5000 × 30 мин/день × ставка</span></td>
+              <td style="text-align:right;">42 000 000</td></tr>
+          <tr><td>−2 п.п. текучести<br/><span style="color:var(--gz-muted);font-size:10px;">100 чел. × cost of replacement</span></td>
+              <td style="text-align:right;">30 000 000</td></tr>
+          <tr><td>AI-консультации вместо 5 платных<br/><span style="color:var(--gz-muted);font-size:10px;">внешние эксперты + время</span></td>
+              <td style="text-align:right;">6 000 000</td></tr>
+          <tr style="background:rgba(27,159,106,0.20);"><td><strong>Эффект за год 2</strong></td>
+              <td style="text-align:right;"><strong>86 400 000</strong></td></tr>
+        </table>
+
+        <div style="margin-top:10px;padding:10px;background:white;border-radius:8px;text-align:center;">
+          <div style="font-size:10px;color:var(--gz-muted);text-transform:uppercase;">Срок окупаемости (модель команды)</div>
+          <div style="font-size:34px;font-weight:800;background:linear-gradient(135deg,var(--gz-good),var(--gz-cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin:4px 0;">14 месяцев</div>
+          <div style="font-size:10px;color:var(--gz-muted);">Ставка дисконтирования <strong>48%</strong> · Срок жизни 5+ лет · 📎 <a href="#" style="color:var(--gz-blue);font-weight:600;">детальная смета в Excel</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-accent" style="margin-top:auto;padding:10px 14px;font-size:12px;">
+      <strong>Спасибо за внимание!</strong> Прототип: <code style="background:white;padding:2px 6px;border-radius:4px;">localhost:3001</code> · Опрос среди потенциальных пользователей (n=18): <strong style="color:var(--gz-good);">88.9%</strong> видят улучшение качества работы, <strong style="color:var(--gz-good);">94.4%</strong> поддерживают бонусы.
+    </div>
+  </div>
+  <div class="slide__footer">
+    <span>Орбита · Финмодель и ROI</span>
+    <span>10 / 10</span>
+  </div>
+</section>
+
+<!-- Quick navigation -->
+<nav class="nav">
+  <a href="#s1">1</a><a href="#s2">2</a><a href="#s3">3</a><a href="#s4">4</a><a href="#s5">5</a>
+  <a href="#s6">6</a><a href="#s7">7</a><a href="#s8">8</a><a href="#s9">9</a><a href="#s10">10</a>
+</nav>
+
+</body>
+</html>

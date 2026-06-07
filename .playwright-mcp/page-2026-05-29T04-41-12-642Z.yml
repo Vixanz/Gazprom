@@ -1,0 +1,152 @@
+- generic:
+  - generic [active]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - button "previous" [disabled] [ref=e7]:
+              - img "previous" [ref=e8]
+            - generic [ref=e10]:
+              - generic [ref=e11]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e12]:
+              - img "next" [ref=e13]
+          - img
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - generic "Latest available version is detected (16.2.6)." [ref=e19]: Next.js 16.2.6
+            - generic [ref=e20]: Turbopack
+          - img
+      - dialog "Build Error" [ref=e22]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - generic [ref=e29]: Build Error
+              - generic [ref=e30]:
+                - button "Copy Error Info" [ref=e31] [cursor=pointer]:
+                  - img [ref=e32]
+                - button "No related documentation found" [disabled] [ref=e34]:
+                  - img [ref=e35]
+                - button "Attach Node.js inspector" [ref=e37] [cursor=pointer]:
+                  - img [ref=e38]
+            - generic [ref=e47]: Export UserStar doesn't exist in target module
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e56]: ./Documents/gazprom/orbita-next/app/(app)/rewards/page.tsx (6:1)
+              - button "Open in editor" [ref=e57] [cursor=pointer]:
+                - img [ref=e59]
+            - generic [ref=e62]:
+              - generic [ref=e63]: Export UserStar doesn't exist in target module
+              - generic [ref=e64]: 4 |
+              - text: import
+              - generic [ref=e65]: "{"
+              - text: REWARDS
+              - generic [ref=e66]: ","
+              - text: BADGES
+              - generic [ref=e67]: ","
+              - text: LEADERBOARD
+              - generic [ref=e68]: ","
+              - text: USER
+              - generic [ref=e69]: "}"
+              - text: from '@/lib/data'
+              - generic [ref=e70]: ;
+              - generic [ref=e71]: 5 |
+              - text: import
+              - generic [ref=e72]: "{ toast }"
+              - text: from '@/lib/toast'
+              - generic [ref=e73]: ;
+              - text: ">"
+              - generic [ref=e74]: 6 |
+              - text: import
+              - generic [ref=e75]: "{"
+              - generic [ref=e76]: "|"
+              - text: ^^^^^^^ >
+              - generic [ref=e77]: 7 |
+              - text: Coffee
+              - generic [ref=e78]: ","
+              - text: Shirt
+              - generic [ref=e79]: ","
+              - text: CalendarHeart
+              - generic [ref=e80]: ","
+              - text: UserStar
+              - generic [ref=e81]: ","
+              - text: GraduationCap
+              - generic [ref=e82]: ","
+              - text: Gift
+              - generic [ref=e83]: ","
+              - generic [ref=e84]: "|"
+              - text: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ >
+              - generic [ref=e85]: 8 |
+              - text: Lock
+              - generic [ref=e86]: ","
+              - text: Trophy
+              - generic [ref=e87]: ","
+              - text: Zap
+              - generic [ref=e88]: ","
+              - text: Award
+              - generic [ref=e89]: ","
+              - text: Crown
+              - generic [ref=e90]: ","
+              - text: Sparkles
+              - generic [ref=e91]: ","
+              - text: GitPullRequest
+              - generic [ref=e92]: ","
+              - generic [ref=e93]: "|"
+              - text: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ >
+              - generic [ref=e94]: 9 |
+              - text: Building2
+              - generic [ref=e95]: ","
+              - text: Eye
+              - generic [ref=e96]: ","
+              - text: GitMerge
+              - generic [ref=e97]: ","
+              - text: Server
+              - generic [ref=e98]: ","
+              - text: Mic
+              - generic [ref=e99]: ","
+              - text: TrendingDown
+              - generic [ref=e100]: ","
+              - text: Github
+              - generic [ref=e101]: ","
+              - generic [ref=e102]: "|"
+              - text: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ >
+              - generic [ref=e103]: 10 |
+              - text: ShieldCheck
+              - generic [ref=e104]: ","
+              - text: Users
+              - generic [ref=e105]: ","
+              - text: Rocket
+              - generic [ref=e106]: ","
+              - text: ChevronDown
+              - generic [ref=e107]: "|"
+              - text: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ >
+              - generic [ref=e108]: 11 |
+              - generic [ref=e109]: "}"
+              - text: from 'lucide-react'
+              - generic [ref=e110]: ;
+              - generic [ref=e111]: "|"
+              - text: ^^^^^^^^^^^^^^^^^^^^^^
+              - generic [ref=e112]: 12 |
+              - text: import
+              - generic [ref=e113]: "{ useEffect, useState }"
+              - text: from 'react'
+              - generic [ref=e114]: ;
+              - generic [ref=e115]: 13 |
+              - generic [ref=e116]: 14 |
+              - text: const ICON_MAP
+              - generic [ref=e117]: ":"
+              - text: Record
+              - generic [ref=e118]: "<string, any> = { The export UserStar was not found in module [project]/Documents/gazprom/orbita-next/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript). Did you mean to import UserSquare? All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist. Import traces: Client Component Browser: ./Documents/gazprom/orbita-next/app/(app)/rewards/page.tsx [Client Component Browser] ./Documents/gazprom/orbita-next/app/(app)/rewards/page.tsx [Server Component] Client Component SSR: ./Documents/gazprom/orbita-next/app/(app)/rewards/page.tsx [Client Component SSR] ./Documents/gazprom/orbita-next/app/(app)/rewards/page.tsx [Server Component]"
+        - generic [ref=e119]: "1"
+        - generic [ref=e120]: "2"
+    - generic [ref=e125] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e126]:
+        - img [ref=e127]
+      - button "Open issues overlay" [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]: "0"
+          - generic [ref=e134]: "1"
+        - generic [ref=e135]: Issue
+  - alert [ref=e136]

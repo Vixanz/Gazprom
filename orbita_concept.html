@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Орбита — концепция AI-экосистемы T&D для ИТ-кластера Газпром Нефти</title>
+<style>
+  :root {
+    --gz-blue: #0055A4;
+    --gz-deep: #003D7A;
+    --gz-cyan: #00B8D9;
+    --gz-bg: #F4F6FA;
+    --gz-card: #FFFFFF;
+    --gz-ink: #0F1E33;
+    --gz-muted: #5B6B85;
+    --gz-line: #E3E8F1;
+    --gz-warn: #E07A1A;
+    --gz-good: #1B9F6A;
+    --gz-bad: #D14343;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif;
+    background: var(--gz-bg);
+    color: var(--gz-ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--gz-blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code, pre {
+    font-family: "JetBrains Mono", "Menlo", "Consolas", monospace;
+    font-size: 0.92em;
+  }
+  pre {
+    background: #0F1E33;
+    color: #E8EEF7;
+    padding: 18px 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+    line-height: 1.5;
+  }
+  p code { background: #E8EEF7; padding: 1px 6px; border-radius: 4px; color: var(--gz-deep); }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--gz-deep) 0%, var(--gz-blue) 60%, var(--gz-cyan) 130%);
+    color: white;
+    padding: 64px 0 56px;
+  }
+  .hero-inner { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
+  .hero .logo {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(255,255,255,0.12);
+    padding: 8px 16px; border-radius: 999px;
+    font-size: 14px; letter-spacing: 0.5px;
+    margin-bottom: 28px;
+  }
+  .hero .logo span { font-weight: 600; }
+  .hero h1 {
+    font-size: 52px; line-height: 1.08; margin: 0 0 16px;
+    font-weight: 700; letter-spacing: -1px;
+  }
+  .hero .sub {
+    font-size: 22px; opacity: 0.92; max-width: 760px; margin: 0 0 28px;
+  }
+  .hero .meta {
+    display: flex; flex-wrap: wrap; gap: 12px;
+  }
+  .hero .pill {
+    background: rgba(255,255,255,0.16);
+    padding: 8px 14px; border-radius: 8px;
+    font-size: 13px; font-weight: 500;
+  }
+
+  /* LAYOUT */
+  main { max-width: 1100px; margin: 0 auto; padding: 40px 32px 80px; }
+  section { margin-bottom: 56px; scroll-margin-top: 20px; }
+  h2 {
+    font-size: 30px; margin: 0 0 8px;
+    color: var(--gz-deep);
+    border-left: 5px solid var(--gz-cyan);
+    padding-left: 14px;
+    line-height: 1.2;
+  }
+  h2 .num {
+    display: inline-block;
+    background: var(--gz-cyan); color: white;
+    width: 32px; height: 32px; border-radius: 8px;
+    text-align: center; line-height: 32px;
+    font-size: 16px; margin-right: 10px;
+    vertical-align: middle;
+  }
+  h3 {
+    font-size: 20px; margin: 28px 0 10px;
+    color: var(--gz-ink);
+  }
+  h4 { font-size: 16px; margin: 18px 0 6px; color: var(--gz-deep); }
+  .lead {
+    font-size: 17px; color: var(--gz-muted);
+    margin: 6px 0 22px 19px;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--gz-card);
+    border: 1px solid var(--gz-line);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 2px rgba(15,30,51,0.04);
+  }
+  .card.accent {
+    border-left: 4px solid var(--gz-cyan);
+  }
+  .card.warn {
+    border-left: 4px solid var(--gz-warn);
+    background: #FFF8F0;
+  }
+  .card.good {
+    border-left: 4px solid var(--gz-good);
+    background: #F0FAF5;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+  }
+  @media (max-width: 800px) {
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 36px; }
+    .hero .sub { font-size: 18px; }
+    h2 { font-size: 24px; }
+  }
+
+  /* TABLES */
+  table {
+    width: 100%; border-collapse: collapse;
+    background: white;
+    border-radius: 12px; overflow: hidden;
+    border: 1px solid var(--gz-line);
+    font-size: 14.5px;
+  }
+  th, td {
+    padding: 12px 14px; text-align: left;
+    border-bottom: 1px solid var(--gz-line);
+    vertical-align: top;
+  }
+  th {
+    background: var(--gz-deep); color: white;
+    font-weight: 600;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #FAFBFD; }
+
+  /* SCREEN BLOCKS */
+  .screen {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 18px;
+    background: white;
+    border: 1px solid var(--gz-line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 12px;
+  }
+  .screen .num-big {
+    background: linear-gradient(135deg, var(--gz-blue), var(--gz-cyan));
+    color: white;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; font-weight: 700;
+    aspect-ratio: 1;
+    max-width: 110px;
+  }
+  .screen .title { font-weight: 600; font-size: 17px; margin-bottom: 6px; color: var(--gz-deep); }
+  .screen .desc { font-size: 14.5px; color: var(--gz-ink); }
+
+  /* TOC */
+  .toc {
+    background: white; border: 1px solid var(--gz-line);
+    border-radius: 14px; padding: 22px 26px;
+    margin-bottom: 40px;
+  }
+  .toc h3 { margin-top: 0; }
+  .toc ol { padding-left: 22px; }
+  .toc li { margin: 6px 0; }
+
+  /* BADGES */
+  .badge {
+    display: inline-block;
+    padding: 3px 9px; border-radius: 6px;
+    font-size: 12px; font-weight: 600;
+    margin-right: 6px;
+  }
+  .badge.b1 { background: #E0F0FF; color: var(--gz-deep); }
+  .badge.b2 { background: #FFF0DC; color: var(--gz-warn); }
+  .badge.b3 { background: #DDF5E8; color: var(--gz-good); }
+  .badge.b4 { background: #FCE3E3; color: var(--gz-bad); }
+
+  /* HIGHLIGHT */
+  .highlight {
+    background: linear-gradient(180deg, transparent 60%, #FFE583 60%);
+    padding: 0 2px;
+  }
+
+  /* CALLOUT */
+  .callout {
+    background: linear-gradient(135deg, #EAF4FF, #F8FCFF);
+    border: 1px solid #CDE3FA;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 16px 0;
+  }
+  .callout strong { color: var(--gz-deep); }
+
+  /* LIST */
+  ul.clean { padding-left: 20px; }
+  ul.clean li { margin: 5px 0; }
+
+  /* AGENT BLOCK */
+  .agent {
+    background: white;
+    border: 1px solid var(--gz-line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  .agent .icon {
+    background: linear-gradient(135deg, var(--gz-blue), var(--gz-cyan));
+    color: white; border-radius: 10px;
+    width: 60px; height: 60px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+  }
+  .agent .name { font-weight: 700; color: var(--gz-deep); font-size: 16px; margin-bottom: 4px; }
+  .agent .role { font-size: 14px; color: var(--gz-ink); }
+
+  /* FOOTER */
+  footer {
+    background: var(--gz-deep); color: white;
+    padding: 32px;
+    text-align: center;
+    font-size: 14px;
+  }
+  footer a { color: var(--gz-cyan); }
+
+  /* MVP block */
+  .mvp-stage {
+    background: linear-gradient(135deg, #E8F8FF, #FFFFFF);
+    border: 2px solid var(--gz-cyan);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 14px;
+  }
+  .mvp-stage .tag {
+    display: inline-block;
+    background: var(--gz-cyan); color: white;
+    padding: 4px 10px; border-radius: 6px;
+    font-size: 12px; font-weight: 700;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="logo">🛰 <span>Орбита</span> · Кейс-чемпионат HSCC × ИТ-кластер «Газпром Нефти»</div>
+    <h1>Корпоративная AI-экосистема<br/>для обучения и развития</h1>
+    <p class="sub">Платформа, где информация сама находит сотрудника. Один умный AI-агент собирает обучение, карьеру, базу знаний и менторство в защищённом контуре компании.</p>
+    <div class="meta">
+      <span class="pill">📅 Дедлайн: 31.05.2026, 12:00 МСК</span>
+      <span class="pill">⏱ MVP за 2 дня</span>
+      <span class="pill">🔒 On-prem контур</span>
+      <span class="pill">🤖 T-pro-it-2.0</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- TOC -->
+<div class="toc">
+  <h3>📋 Оглавление</h3>
+  <ol>
+    <li><a href="#tldr">TL;DR — что строим</a></li>
+    <li><a href="#market">Рынок 2026: главные сигналы</a></li>
+    <li><a href="#mvp">MVP за 2 дня — что реально делаем</a></li>
+    <li><a href="#agent">AI-агент «Орбита»: простыми словами</a></li>
+    <li><a href="#stack">Стек для прототипа и для прода</a></li>
+    <li><a href="#prod-arch">Полная архитектура (для слайдов)</a></li>
+    <li><a href="#wow">6 фич, которыми обгоняем Cornerstone и Docebo</a></li>
+    <li><a href="#screens">Экраны для Figma — подробно</a></li>
+    <li><a href="#security">Безопасность (то, что спросит LLM-спец в жюри)</a></li>
+    <li><a href="#demo">Сценарий демо для жюри</a></li>
+    <li><a href="#plan2days">План работ на 2 дня</a></li>
+    <li><a href="#sources">Источники</a></li>
+  </ol>
+</div>
+
+<!-- 1. TLDR -->
+<section id="tldr">
+  <h2><span class="num">1</span>TL;DR — что строим</h2>
+  <p class="lead">Один абзац, который должен быть на executive summary слайде.</p>
+
+  <div class="card accent">
+    <p><strong>Орбита</strong> — это AI-надстройка над существующей Websoft HCM. Мы не строим «ещё одну LMS». Мы строим <span class="highlight">тонкий AI-слой</span>, который соединяет всё, что уже есть в компании (курсы, регламенты, грейды, KPI, календарь, портал знаний), и отдаёт сотруднику <strong>одного умного помощника</strong>. Помощник отвечает на вопросы по корп. документам, подбирает курсы под цель карьеры, планирует день с окнами под микрообучение и зовёт живого ментора, когда вопрос слишком сложный.</p>
+    <p>Сотрудник получает персональный путь развития, не открывая пять разных систем. Руководитель получает дашборд «ресурсы команды» с метриками <em>до/после</em> обучения. HR получает рост скоростей онбординга и data-driven кадровый резерв.</p>
+  </div>
+
+  <div class="callout">
+    <strong>Почему это попадает в кейс:</strong> в Q&A жюри прямо сказали — это не мессенджер, это <strong>корпоративный планер задач</strong> + <strong>AI-консультант</strong>, который закрывает дефицит платных консультантов (5 в год на сотрудника) и помогает менять карьерные треки внутри компании.
+  </div>
+</section>
+
+<!-- 2. MARKET -->
+<section id="market">
+  <h2><span class="num">2</span>Рынок 2026: главные сигналы</h2>
+  <p class="lead">Шесть тезисов из свежего рисёрча. Поднимут уровень нарратива.</p>
+
+  <div class="grid-2">
+    <div class="card">
+      <h4>🌍 Cornerstone Galaxy Workforce AI</h4>
+      <p>Объединил <strong>People Graph</strong> (40+ TB данных), Skills Architect, Adaptive Learning Agent, AI Course Assistant. Эталон «agentic-first» T&D-платформы.</p>
+    </div>
+    <div class="card">
+      <h4>🤖 Docebo AgentHub (анонс апр. 2026)</h4>
+      <p>No-code конструктор AI-агентов, Hybrid RAG (keyword + semantic + vector), агенты ходят в SharePoint, Confluence, Drive, Slack.</p>
+    </div>
+    <div class="card">
+      <h4>💼 SAP Joule for SuccessFactors (GA май 2026)</h4>
+      <p>4 агента: Career & Talent, People Intelligence, HR Service, Performance Prep. People Intelligence отвечает на запросы про attrition и skill scarcity.</p>
+    </div>
+    <div class="card">
+      <h4>🇷🇺 Sber GigaEnterprise</h4>
+      <p>AI встроен в 85% внутренних процессов Сбера в защищённом контуре. Прямой РФ-аналог, который оценят руководители.</p>
+    </div>
+    <div class="card">
+      <h4>📊 Тренд №1 2026: Agentic RAG + Skills Graph</h4>
+      <p>Агент сам решает, когда тянуть знания из RAG. Skill ontology — фундамент. Без графа решение выглядит «бот, который ищет курсы».</p>
+    </div>
+    <div class="card">
+      <h4>💔 Большой неудовлетворённый запрос</h4>
+      <p><strong>79% сотрудников</strong> говорят, что обучение «не персональное». <strong>63% L&D-лидеров</strong> признают, что не вытягивают персонализацию. Это и есть боль кейса.</p>
+    </div>
+  </div>
+
+  <h3>ROI-цифры для финансового слайда</h3>
+  <ul class="clean">
+    <li>AI-онбординг: <strong>−40% time-to-competency</strong>, ROI <strong>240%</strong> (Disco 2026).</li>
+    <li>AI-ассистенты на рутине: <strong>+20–25% продуктивности</strong>.</li>
+    <li>Skills ontology в организации: <strong>+107% эффективности расстановки талантов, +98% удержания</strong> (Phenom).</li>
+    <li>Геймификация: 360Learning достиг <strong>91% completion rate</strong> vs 20% у классики.</li>
+  </ul>
+</section>
+
+<!-- 3. MVP -->
+<section id="mvp">
+  <h2><span class="num">3</span>MVP за 2 дня — что реально делаем</h2>
+  <p class="lead">Урезаем до того, что можно собрать с Claude Code за выходные и показать жюри как «работающий прототип».</p>
+
+  <div class="card warn">
+    <h4>⚠ Что выкидываем из MVP (всё это — на слайдах архитектуры, в проде, в roadmap)</h4>
+    <ul class="clean">
+      <li>Интеграции с Jira / Confluence / реальной Websoft — слишком долго, на демо не нужны.</li>
+      <li>Шесть отдельных агентов под капотом — для прототипа делаем <strong>один</strong>.</li>
+      <li>Skill ontology в Neo4j — заменяем на <strong>статичный JSON-граф</strong>, нарисованный D3.js.</li>
+      <li>RBAC, audit trail, guardrails — описываем на слайде безопасности, в коде не реализуем.</li>
+      <li>Реальный векторный поиск по большой базе — заменяем на <strong>10 загруженных .md файлов</strong> с регламентами/курсами.</li>
+      <li>Реальный календарь сотрудника — на экране планера показываем <strong>хардкод-данные</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="mvp-stage">
+    <span class="tag">MVP — РЕАЛЬНО РАБОТАЕТ</span>
+    <h3 style="margin-top:0">Что показываем жюри как живой прототип</h3>
+    <ol>
+      <li><strong>Главный экран сотрудника</strong> — статичные карточки KPI + план дня + рекомендации. <em>(чистая верстка)</em></li>
+      <li><strong>Чат с «Орбитой»</strong> — реально работающий. Сотрудник пишет вопрос → LLM отвечает по 10 загруженным документам с цитатами.</li>
+      <li><strong>Карьерный симулятор</strong> — кликабельный skill graph: выбираешь «хочу стать тех-лидом» → граф перерисовывается, показывает gap, рекомендует 3 курса, предлагает 2 ментора (захардкоженных).</li>
+      <li><strong>Запрос ментора</strong> — кнопка в чате «Эскалировать к человеку» → модалка с авто-резюме разговора и карточками 3 менторов.</li>
+      <li><strong>Дашборд руководителя</strong> — статичный экран: команда из 5 человек, цветовая матрица скиллов, 3 заявки на курсы в pending, график «до/после».</li>
+    </ol>
+    <p style="margin-bottom:0"><strong>Этих 5 экранов хватит, чтобы пройти оба критерия жюри:</strong> «идея и боли» + «функционал и работоспособность».</p>
+  </div>
+
+  <div class="card good">
+    <h4>✅ Что мокаем красиво на слайдах и в Figma, но не кодим</h4>
+    <ul class="clean">
+      <li>Микрообучение на задаче (привязка к Jira).</li>
+      <li>«Учу-учусь» — peer expertise routing.</li>
+      <li>Knowledge surfacing — авто-черновики статей.</li>
+      <li>Мобильное приложение — один статичный экран в Figma.</li>
+      <li>Геймификация «Орбита» — статичная карта на экране достижений.</li>
+      <li>Админка HR — один слайд с описанием.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. AGENT -->
+<section id="agent">
+  <h2><span class="num">4</span>AI-агент «Орбита»: простыми словами</h2>
+  <p class="lead">Что видит сотрудник и что внутри.</p>
+
+  <div class="callout">
+    <strong>Главная мысль:</strong> сотрудник видит <strong>одного помощника</strong> в правом нижнем углу экрана. Никаких «трёх ботов», никаких меню «выбери агента». Один чат, как Telegram. Под капотом — умная маршрутизация (в MVP — упрощённая, в проде — мульти-агент).
+  </div>
+
+  <h3>Что умеет «Орбита» — четыре навыка</h3>
+
+  <div class="agent">
+    <div class="icon">📚</div>
+    <div>
+      <div class="name">1. Отвечать на вопросы по корп. документам</div>
+      <div class="role">Сотрудник: «Какой регламент по проведению код-ревью?» → агент ищет в загруженных доках, отвечает текстом, прикладывает ссылку на источник. Это закрывает 70% бытовых вопросов, которые сейчас идут к HR и наставникам.</div>
+    </div>
+  </div>
+
+  <div class="agent">
+    <div class="icon">🎯</div>
+    <div>
+      <div class="name">2. Подбирать курсы под цель карьеры</div>
+      <div class="role">Сотрудник: «Хочу стать тех-лидом, что прокачать?» → агент смотрит твой грейд и текущие скиллы, сравнивает с целевой ролью, предлагает 3 курса с обоснованием «потому что у тебя слабый менторинг и архитектурные паттерны».</div>
+    </div>
+  </div>
+
+  <div class="agent">
+    <div class="icon">🤝</div>
+    <div>
+      <div class="name">3. Звать живого ментора, когда вопрос сложный</div>
+      <div class="role">Если агент не уверен в ответе или вопрос про карьеру/конфликт — он <strong>пишет резюме разговора</strong> и предлагает кнопку «Запросить сессию с N». N — реальный сотрудник, который уже прошёл этот путь. Закрывает боль «5 платных консультаций в год».</div>
+    </div>
+  </div>
+
+  <div class="agent">
+    <div class="icon">📅</div>
+    <div>
+      <div class="name">4. Помогать спланировать день</div>
+      <div class="role">«Я хочу сегодня закрыть 2 задачи и пройти 30 мин курса» → агент собирает план: задачи в фокус-блоки, перерывы, окно под микрообучение между встречами. После выполнения задач — заполняется «капсула топлива» (геймификация).</div>
+    </div>
+  </div>
+
+  <h3>Что показываем жюри в чате (готовые сценарии)</h3>
+  <p>Готовим <strong>4 заранее протестированных промпта</strong>, чтобы демо точно работало:</p>
+  <ol>
+    <li>«Какие правила оформления pull request в нашем стандарте?» <em>(RAG-ответ из загруженного регламента)</em></li>
+    <li>«Я Senior Backend, хочу стать тех-лидом. С чего начать?» <em>(подбор курсов + ссылка на карьерный симулятор)</em></li>
+    <li>«Помоги спланировать день: 2 встречи, нужно закрыть тикет и пройти курс» <em>(сборка таймлайна)</em></li>
+    <li>«У меня конфликт с коллегой по архитектурному решению, что делать?» <em>(агент даёт совет + предлагает эскалацию к ментору)</em></li>
+  </ol>
+</section>
+
+<!-- 5. STACK -->
+<section id="stack">
+  <h2><span class="num">5</span>Стек для прототипа и для прода</h2>
+  <p class="lead">Чтобы жюри увидел: ребята понимают, что делают, и в проде поедут на разрешённых моделях.</p>
+
+  <h3>Стек прототипа (что собираем за 2 дня)</h3>
+  <table>
+    <tr><th>Слой</th><th>Технология</th><th>Почему</th></tr>
+    <tr><td>UI</td><td>Next.js 14 + Tailwind + shadcn/ui</td><td>Самая быстрая сборка с Claude Code, готовые компоненты.</td></tr>
+    <tr><td>Граф/визуал</td><td>D3.js или react-flow</td><td>Skill graph и карта «Орбиты».</td></tr>
+    <tr><td>LLM (демо)</td><td>Claude API через Claude Code <em>или</em> локальный Ollama с qwen2.5:14b</td><td>На демо что заведётся быстрее. На слайдах указываем T-pro-it-2.0 как целевую модель.</td></tr>
+    <tr><td>RAG</td><td>Простой косинус по эмбеддингам + 10 .md файлов</td><td>Без векторной БД. Хранилище — JSON. На демо хватит.</td></tr>
+    <tr><td>«Данные»</td><td>Статические JSON: сотрудники, скиллы, курсы, менторы, KPI</td><td>Никаких реальных интеграций.</td></tr>
+    <tr><td>Деплой</td><td>Vercel или локальный <code>npm run dev</code> на ноуте Влада</td><td>Демо у жюри в браузере или скринкастом.</td></tr>
+  </table>
+
+  <h3>Стек продакшна (для слайда архитектуры)</h3>
+  <table>
+    <tr><th>Слой</th><th>Технология</th><th>Зачем</th></tr>
+    <tr><td>Основной reasoning-агент</td><td><strong>T-pro-it-2.0:Q8_0</strong> (32B)</td><td>RU-LLM, hybrid reasoning, on-prem. Из whitelist кейса.</td></tr>
+    <tr><td>Лёгкий роутер интента</td><td>T-pro-it-2.0:q4_K_M</td><td>Дёшево и быстро.</td></tr>
+    <tr><td>Код-задачи</td><td>qwen2.5-coder:32b</td><td>Помощь стажёрам «Дип:код».</td></tr>
+    <tr><td>Документы со схемами</td><td>qwen2.5vl</td><td>Архитектурные диаграммы, скрины.</td></tr>
+    <tr><td>Эмбеддинги</td><td>bge-m3</td><td>Лучшие на RU.</td></tr>
+    <tr><td>Векторная БД</td><td>Qdrant on-prem</td><td>Hybrid search.</td></tr>
+    <tr><td>Граф</td><td>Neo4j on-prem</td><td>Skill ontology, people graph.</td></tr>
+    <tr><td>Оркестратор</td><td>LangGraph</td><td>Production-grade, audit trail, HITL-чекпоинты.</td></tr>
+    <tr><td>Бэкенд</td><td>FastAPI + PostgreSQL</td><td>Стандарт для AI-проектов.</td></tr>
+    <tr><td>Контейнеризация</td><td>Docker + Kubernetes (on-prem)</td><td>Изоляция, масштаб.</td></tr>
+  </table>
+</section>
+
+<!-- 6. PROD ARCH -->
+<section id="prod-arch">
+  <h2><span class="num">6</span>Полная архитектура (для слайдов, не для кода)</h2>
+  <p class="lead">Один слайд, на котором показываем, что мы — не «обёртка над ChatGPT».</p>
+
+<pre>
+┌──────────────────────────────────────────────────────────────┐
+│  UX-слой: чат «Орбита» + дашборды (планер, карьера, команда) │
+└──────────────────────────┬───────────────────────────────────┘
+                           │
+┌──────────────────────────▼───────────────────────────────────┐
+│  ОРКЕСТРАТОР (LangGraph) — маршрутизация, state machine,     │
+│  audit trail, HITL-чекпоинты                                 │
+└─┬─────────┬─────────┬─────────┬─────────┬─────────┬──────────┘
+  │         │         │         │         │         │
+┌─▼──┐  ┌──▼──┐  ┌───▼───┐  ┌──▼──┐  ┌──▼──┐  ┌──▼───┐
+│Онб.│  │Скилл│  │Knowl. │  │План.│  │Ментор│ │Менед-│
+│    │  │/Кар.│  │ RAG   │  │     │  │ matc.│ │жер   │
+└────┘  └─────┘  └───────┘  └─────┘  └──────┘ └──────┘
+  │         │         │         │         │         │
+┌─▼─────────▼─────────▼─────────▼─────────▼─────────▼──────────┐
+│  SKILL ONTOLOGY GRAPH (Neo4j) — ядро системы                 │
+│  узлы: сотрудник, роль, скилл, курс, тикет, документ, ментор │
+└──────────────────────────────────────────────────────────────┘
+                           │
+┌──────────────────────────▼───────────────────────────────────┐
+│  Источники (read-only коннекторы):                           │
+│  Websoft HCM • Confluence • КорпПочта • Календарь •          │
+│  KPI/OKR • 360° • Грейды • Карьерные треки                   │
+└──────────────────────────────────────────────────────────────┘
+</pre>
+
+  <h3>Шесть агентов под капотом</h3>
+  <div class="grid-2">
+    <div class="agent"><div class="icon">🚀</div><div><div class="name">Старт-агент</div><div class="role">Онбординг стажёров «Дип:код» и новичков. Чек-листы, доступы, контакты, ежедневный pulse-чек.</div></div></div>
+    <div class="agent"><div class="icon">🎯</div><div><div class="name">Скилл/Карьерный</div><div class="role">Поддерживает skill ontology, делает gap-analysis, предлагает траекторию.</div></div></div>
+    <div class="agent"><div class="icon">📚</div><div><div class="name">Knowledge RAG</div><div class="role">Hybrid RAG по Websoft + регламентам + закрытым тикетам. Всегда с цитатами.</div></div></div>
+    <div class="agent"><div class="icon">📅</div><div><div class="name">Планер</div><div class="role">Смотрит календарь и задачи, собирает план дня с окнами под микрообучение.</div></div></div>
+    <div class="agent"><div class="icon">🤝</div><div><div class="name">Ментор-матч</div><div class="role">Когда вопрос сложный — пишет резюме и матчит ментора по skill overlap и успешным траекториям.</div></div></div>
+    <div class="agent"><div class="icon">👔</div><div><div class="name">Менеджер</div><div class="role">«Здоровье команды», готовность к повышению, авто-обоснование апрува, метрики до/после.</div></div></div>
+  </div>
+</section>
+
+<!-- 7. WOW -->
+<section id="wow">
+  <h2><span class="num">7</span>6 фич, которыми обгоняем Cornerstone и Docebo</h2>
+  <p class="lead">У них этого «из коробки» нет. Это наш wow-фактор.</p>
+
+  <div class="card accent">
+    <h4>🎯 A. Карьерный симулятор</h4>
+    <p>Сотрудник выбирает целевую роль (тех-лид / архитектор / PM) → граф перестраивается, показывает gap, время до цели, <strong>сотрудников, которые прошли этот путь</strong> (готовый ментор) + альтернативные ветки. Объединяет skill graph + people graph + ментор-матч.</p>
+  </div>
+
+  <div class="card accent">
+    <h4>⚡ B. Микрообучение на задаче</h4>
+    <p>Сотрудник открывает рабочую задачу → агент предлагает 5-мин разбор регламента / совет коллеги. Знания приходят в момент, когда они нужны. <em>(в MVP — только слайд)</em></p>
+  </div>
+
+  <div class="card accent">
+    <h4>🌱 C. «Учу-учусь» — peer expertise</h4>
+    <p>Агент детектит, что Иван хорошо разбирается в Kafka (по успешным задачам), предлагает ему быть «ситуативным экспертом» на 30 мин/неделю. Мария получает живого ментора по узкой теме. Решает Q&A-боль «консультанты не знают всех курсов».</p>
+  </div>
+
+  <div class="card accent">
+    <h4>📝 D. Knowledge surfacing</h4>
+    <p>После закрытия задачи агент сам спрашивает: «оформить ваше решение в базу знаний?» — пишет черновик, человек подтверждает. <strong>База знаний растёт сама.</strong></p>
+  </div>
+
+  <div class="card accent">
+    <h4>📊 E. Метрики «до/после» как первый класс</h4>
+    <p>Для каждого назначенного курса фиксируем baseline (closure-rate задач, оценка 360°). Через 30/90 дней — сравнение. Руководитель видит <strong>реальный ROI обучения</strong>, а не «процент прохождения». Это прямо просил жюри в Q&A.</p>
+  </div>
+
+  <div class="card accent">
+    <h4>✅ F. Self-service с smart approval</h4>
+    <p>Сотрудник запрашивает курс → агент пишет обоснование апрува со связью «курс → задача → KPI» → руководитель апрувит одной кнопкой.</p>
+  </div>
+
+  <h3>Геймификация «Орбита» (улучшаем «кружку кофе»)</h3>
+  <div class="card">
+    <p>Идея кружки слабая визуально. Заменяем на <strong>«Карту орбиты»</strong>: солнечная система, где каждая планета = домен знаний (Backend / DevOps / Security / Soft skills). Сотрудник «летит» по треку, заправляясь топливом (XP). Бейджи = «открытые планеты». Магазин бонусов: корп. кофе, мерч, доп. выходной, выбор обучения вне списка, экспертная сессия с лидом направления.</p>
+    <p><strong>Анти-стресс:</strong> streaks как у Duolingo НЕ берём — в корп. среде это токсично. Вместо них — «пульс развития» (тренд за 30 дней), без штрафов за пропуск.</p>
+  </div>
+</section>
+
+<!-- 8. SCREENS -->
+<section id="screens">
+  <h2><span class="num">8</span>Экраны для Figma — подробно</h2>
+  <p class="lead">Дизайн-система: цвета Газпром (#0055A4, #003D7A, #00B8D9), фон #F4F6FA, шрифт Inter, иконки Tabler, скругления 12px.</p>
+
+  <div class="screen">
+    <div class="num-big">0</div>
+    <div>
+      <div class="title">Регистрация / Вход <span class="badge b1">MVP</span></div>
+      <div class="desc"><strong>Левая половина:</strong> фон-фото нефтяной платформы + тёмно-синий градиент сверху, лого Газпрома, название «Орбита» и слоган. <strong>Правая половина (карточка):</strong> поля логин/пароль, кнопка «Войти через корп. SSO» (primary), линк «Забыли пароль?», тогглы «Запомнить меня». Внизу значки 152-ФЗ / ISO 27001 / on-prem. <strong>Mobile:</strong> фон сверху, форма снизу.</div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">1</div>
+    <div>
+      <div class="title">Главный дашборд сотрудника <span class="badge b1">MVP</span></div>
+      <div class="desc">
+        <strong>Левый сайдбар (240px, тёмно-синий):</strong> Лого «Орбита» → Главная, Обучение, Карьера, Планер, База знаний, Чат с Орбитой, Менторы, Достижения, Профиль, Настройки. Внизу — аватар и выход.<br/>
+        <strong>Верхний бар (64px, белый):</strong> глобальный поиск с ⌘+K и AI-подсказками, bell-уведомления, аватар.<br/>
+        <strong>Контент:</strong>
+        <ul class="clean">
+          <li><strong>Hero-карточка</strong>: «Доброе утро, Иван. Сегодня 2 окна по 30 мин под обучение — рекомендую закрыть курс "Кибербезопасность" (25% осталось)». Кнопка «Открыть план».</li>
+          <li><strong>4 KPI-карточки</strong>: Прогресс по грейду (донат 65%), Активные курсы (5), До следующей ступени (2 курса), Достижения (12).</li>
+          <li><strong>Левый стек:</strong> «План на сегодня» (timeline 9–18) + «Орбита рекомендует» (3 карточки курсов с обоснованием).</li>
+          <li><strong>Правый стек:</strong> мини-карта орбиты (skill graph), «Команда» (для руководителя), «Прогресс капсулы» (геймификация).</li>
+        </ul>
+        <strong>Плавающая кнопка-пузырь чата</strong> в правом нижнем углу (иконка спутника, badge с непрочитанными).
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">2</div>
+    <div>
+      <div class="title">Чат с «Орбитой» <span class="badge b1">MVP — главное</span></div>
+      <div class="desc">
+        <strong>Drawer-вариант</strong> (40% ширины справа) и <strong>полноэкранный вариант</strong>.<br/>
+        <strong>Шапка:</strong> иконка спутника, «Орбита онлайн», статус.<br/>
+        <strong>Лента сообщений:</strong> ответы агента с <strong>карточками-цитатами</strong> (название документа + ссылка), кнопками действий «Записаться», «Запросить апрув», «Добавить в план», «Эскалировать к ментору».<br/>
+        <strong>Правый узкий сайдбар (контекст агента):</strong> прозрачно показывает «Я знаю, что ты Senior Backend, цель — тех-лид, грейд 14». Это даёт ощущение контроля.<br/>
+        <strong>Поле ввода:</strong> 4 quick-actions: «Найти курс», «Сменить трек», «Найти эксперта», «Спланировать день».<br/>
+        <strong>Кнопка «Эскалировать к человеку»</strong> — открывает превью авто-резюме и 3 матченных ментора.
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">3</div>
+    <div>
+      <div class="title">Обучение <span class="badge b2">Figma</span></div>
+      <div class="desc">
+        Табы: «Мои курсы» / «Рекомендации Орбиты» / «Каталог» / «Назначено руководителем». Фильтры слева (направление, уровень, длительность, формат, навык). Сетка карточек: обложка, прогресс-бар, теги скиллов. Горизонтальная лента «Микрокурсы 5 мин» внизу. Кнопка «Запросить курс» — открывает модалку с предзаполненным обоснованием от агента.
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">4</div>
+    <div>
+      <div class="title">Карьерный симулятор <span class="badge b1">MVP — киллер-фича</span></div>
+      <div class="desc">
+        <strong>Центр:</strong> большой интерактивный skill graph (D3.js или react-flow). Сотрудник — узел в центре, вокруг — скиллы (цвет = уровень владения).<br/>
+        <strong>Правая панель:</strong> «Кем хочу стать» — выпадающий список (Тех-лид, Архитектор, PM, Эксперт). При выборе граф перерисовывается: красные ноды = gap, появляется список «3 курса + 2 проекта закроют gap», оценка «8 месяцев».<br/>
+        <strong>Под графом:</strong> горизонтальная лента «Сотрудники, которые прошли этот путь» — карточки с кнопкой «Запросить менторство».<br/>
+        <strong>Вкладка «Альтернативные ветки»:</strong> 3 параллельные траектории с трейд-оффами.<br/>
+        <em>Самый зрелищный экран — обязательно в слайдах.</em>
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">5</div>
+    <div>
+      <div class="title">Планер дня/недели <span class="badge b2">Figma</span></div>
+      <div class="desc">
+        Календарный layout. Цвета: задачи (синий), встречи (фиолетовый), обучение (зелёный), AI-предложения (серый dashed «принять/отклонить»). Сверху — кнопка «Перепланировать с Орбитой» (primary). Слева мини-блок «Капсула топлива дня» (заправляется по мере выполнения задач). Под календарём — «Окна для микрообучения сегодня».
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">6</div>
+    <div>
+      <div class="title">База знаний <span class="badge b2">Figma</span></div>
+      <div class="desc">
+        Большое поле поиска «Спросите Орбиту по базе знаний». При запросе: сверху <strong>AI-ответ с пруфами</strong> (3–5 цитат), ниже сетка карточек документов. Фильтры слева: Регламенты, Инструкции, Кейсы, FAQ, Экспертные ответы, Курсы. На карточке — кнопка «Спросить Орбиту по этому документу».
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">7</div>
+    <div>
+      <div class="title">Менторы / Консультации <span class="badge b1">MVP</span></div>
+      <div class="desc">
+        Сверху counter: «Использовано 1 из 5 платных консультаций в год». Большая кнопка «Эскалировать вопрос к ментору» — открывает форму с авто-резюме. Сетка карточек менторов: фото, роль, скиллы, оценка, «прошёл путь X → Y», статус доступности, кнопка «Запросить сессию». Раздел «Рекомендованные именно вам» (AI matchmaking). Раздел «Мои сессии».
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">8</div>
+    <div>
+      <div class="title">Достижения / Игры <span class="badge b2">Figma</span></div>
+      <div class="desc">
+        Большая визуализация «Карта орбиты» — солнечная система, каждая планета = домен (Backend, DevOps, Security, Soft skills). Линия полёта от планеты к планете. Сетка бейджей. Лидерборд команды (опц.). «Магазин бонусов»: карточки наград — кофе, мерч, выходной, экспертная сессия. Стоимость в XP.
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">9</div>
+    <div>
+      <div class="title">Дашборд руководителя <span class="badge b1">MVP</span></div>
+      <div class="desc">
+        Сверху: «3 заявки на курсы ждут апрува» — расширяющаяся плашка с AI-обоснованием, апрув одной кнопкой. <strong>Карта команды (heatmap):</strong> сотрудники по строкам, скиллы по столбцам, цвет = уровень. KPI-карточки: ср. готовность команды, ср. прогресс курсов, текучесть, время онбординга, NPS обучения. <strong>График «до/после обучения»:</strong> метрики KPI команды на временной оси, маркерами — назначенные курсы. AI-инсайты: «Сидоров готов к повышению», «У Петрова просели метрики — рекомендую 1-on-1».
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">10</div>
+    <div>
+      <div class="title">Онбординг стажёра «Дип:код» <span class="badge b2">Figma</span></div>
+      <div class="desc">
+        Линейный чек-лист «Неделя 1 / 2 / 3 / 4» (визуальная полоса прогресса). Слева — список задач недели. В центре — карточка «Сегодняшний шаг» с кнопками «Сделано», «Помощь от Орбиты», «Связаться с наставником». Справа — мини-чат с Орбитой, настроенный на новичка. Внизу — «Команда» с контактами наставника.
+      </div>
+    </div>
+  </div>
+
+  <div class="screen">
+    <div class="num-big">11</div>
+    <div>
+      <div class="title">Мобильное приложение <span class="badge b2">Figma</span></div>
+      <div class="desc">
+        Один экран для презентации. Шапка с приветствием. Большой блок «План на сегодня» (3 ближайших слота). Кнопка «Открыть Орбиту» (чат). Блок «Прогресс капсулы». Bottom-bar: Главная / Обучение / Чат / Профиль.
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- 9. SECURITY -->
+<section id="security">
+  <h2><span class="num">9</span>Безопасность — то, что спросит LLM-спец в жюри</h2>
+  <p class="lead">Один отдельный слайд. Без этого продукт не пройдёт корп. compliance Газпрома.</p>
+
+  <div class="grid-2">
+    <div class="card good">
+      <h4>🔒 Контур и инфраструктура</h4>
+      <ul class="clean">
+        <li>Полностью on-prem: GPU-сервер (A100/H100) внутри периметра.</li>
+        <li>Никаких внешних API. Модели весами в корп. хранилище.</li>
+        <li>Серверы в РФ, 152-ФЗ compliance.</li>
+        <li>Шифрование at-rest и in-transit.</li>
+      </ul>
+    </div>
+    <div class="card good">
+      <h4>🛡 Защита от LLM-специфичных атак</h4>
+      <ul class="clean">
+        <li>Input/output guardrails — фильтр на prompt injection.</li>
+        <li>Anti-hallucination: ответы из RAG только с цитированием источников.</li>
+        <li>Output filter для конфиденциальных данных.</li>
+        <li>LLM-judge на каждый исходящий ответ.</li>
+      </ul>
+    </div>
+    <div class="card good">
+      <h4>👥 Доступ и приватность</h4>
+      <ul class="clean">
+        <li>RBAC: агент видит только то, что видит сотрудник.</li>
+        <li>PII-маскирование в логах.</li>
+        <li>Политика хранения 90 дней.</li>
+        <li>Bias-check карьерных рекомендаций на demographic parity.</li>
+      </ul>
+    </div>
+    <div class="card good">
+      <h4>📋 Аудит и HITL</h4>
+      <ul class="clean">
+        <li>Audit trail: каждый запрос к LLM логируется (LangGraph + Loki/Elastic).</li>
+        <li>Explainable AI: «почему агент так ответил» — видно из лога.</li>
+        <li>Human-in-the-loop: рекомендации развития, апрув курсов, назначение ментора — только с подтверждением.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 10. DEMO -->
+<section id="demo">
+  <h2><span class="num">10</span>Сценарий демо для жюри</h2>
+  <p class="lead">3 минуты показа, которые должны зацепить.</p>
+
+  <div class="card">
+    <h4>📽 Демо-флоу (запоминайте порядок)</h4>
+    <ol>
+      <li><strong>Логин →</strong> главный дашборд сотрудника Ивана. Показываем KPI + план дня + рекомендации. <em>(15 сек)</em></li>
+      <li><strong>Открываем чат «Орбита» →</strong> задаём первый промпт: «Какие правила оформления pull request?». Агент отвечает с цитатой из загруженного регламента. <em>(30 сек)</em></li>
+      <li><strong>Второй промпт →</strong> «Я Senior Backend, хочу стать тех-лидом. С чего начать?». Агент даёт текстовый ответ + кнопка «Открыть карьерный симулятор». <em>(20 сек)</em></li>
+      <li><strong>Кликаем на симулятор →</strong> skill graph. Меняем целевую роль на «Тех-лид». Граф перерисовывается, gap, рекомендации, менторы. <em>(40 сек)</em></li>
+      <li><strong>Возвращаемся в чат →</strong> «У меня конфликт с коллегой по архитектуре». Агент отвечает + кнопка «Эскалировать к ментору». <em>(20 сек)</em></li>
+      <li><strong>Кликаем эскалацию →</strong> модалка с авто-резюме и 3 менторами. Выбираем — отправляется. <em>(20 сек)</em></li>
+      <li><strong>Переключаемся на роль руководителя →</strong> дашборд команды. Heatmap скиллов, 3 заявки на курсы с AI-обоснованием, график «до/после». <em>(30 сек)</em></li>
+      <li><strong>Финал:</strong> возвращаемся на главную, показываем геймификацию (карта орбиты) и мобильный экран в Figma. <em>(15 сек)</em></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 11. PLAN -->
+<section id="plan2days">
+  <h2><span class="num">11</span>План работ на 2 дня</h2>
+  <p class="lead">Распределение по людям. Финиш в ночь на 31 мая.</p>
+
+  <h3>День 1 (29–30 мая)</h3>
+  <table>
+    <tr><th>Кто</th><th>Что</th><th>К концу дня</th></tr>
+    <tr><td>Влад</td><td>Дизайн в Figma: экраны 0, 1, 2, 4, 7, 9. Цвета и компоненты — по этому документу.</td><td>Кликабельный прототип в Figma — 6 экранов.</td></tr>
+    <tr><td>Ты (с Claude Code)</td><td>Поднимаешь Next.js + Tailwind + shadcn. Каркас приложения, левый сайдбар, главный дашборд (статичный). Готовишь 10 .md файлов с фейковыми регламентами/курсами.</td><td>Каркас приложения + статичный дашборд.</td></tr>
+    <tr><td>Анализ</td><td>Финмодель в Excel (структуру дам отдельно).</td><td>Черновик сметы.</td></tr>
+    <tr><td>Презентация</td><td>Каркас слайдов в Figma/PowerPoint: титул, exec summary, проблема, рынок, концепция.</td><td>5 из 10 слайдов.</td></tr>
+  </table>
+
+  <h3>День 2 (30–31 мая до утра)</h3>
+  <table>
+    <tr><th>Кто</th><th>Что</th><th>К концу дня</th></tr>
+    <tr><td>Влад</td><td>Доделать экраны 3, 5, 6, 8, 10, 11. Полировка, состояния, hover.</td><td>Все 11 экранов в Figma + кликабельный прототип.</td></tr>
+    <tr><td>Ты (с Claude Code)</td><td>Чат с агентом (реально работающий с RAG), карьерный симулятор (D3), модалка эскалации к ментору, дашборд руководителя (статичный).</td><td>Работающий прототип, 5 экранов.</td></tr>
+    <tr><td>Анализ</td><td>Риски + митигация, финмодель — финал.</td><td>Слайды рисков и финмодели.</td></tr>
+    <tr><td>Презентация</td><td>Слайды 6–10 + сборка PDF, проверка по требованиям кейса.</td><td>PDF + Excel + загрузка капитаном до 12:00 МСК.</td></tr>
+  </table>
+
+  <div class="callout">
+    <strong>Резерв 30.05 вечер:</strong> сборка финального скринкаста демо-сценария на случай, если прототип у жюри не запустится с лету. Скринкаст всегда работает.
+  </div>
+</section>
+
+<!-- 12. SOURCES -->
+<section id="sources">
+  <h2><span class="num">12</span>Источники</h2>
+  <p class="lead">Поднимут уровень аналитического слайда. Можно ссылаться в PDF.</p>
+
+  <h3>Платформы-эталоны</h3>
+  <ul class="clean">
+    <li><a href="https://www.constellationr.com/insights/news/cornerstone-launches-workforce-ai-eyes-expansion">Cornerstone Workforce AI launch — Constellation Research</a></li>
+    <li><a href="https://www.cornerstoneondemand.com/platform/cornerstone-galaxy-ai/">Cornerstone Galaxy AI Platform</a></li>
+    <li><a href="https://www.docebo.com/products/agenthub/">Docebo AgentHub</a></li>
+    <li><a href="https://www.docebo.com/learning-network/blog/inspire-2026-announcements/">Docebo Inspire 2026 Announcements</a></li>
+    <li><a href="https://www.sap.com/products/artificial-intelligence/ai-agents/agent-use-cases.html">SAP Joule HR Agents</a></li>
+    <li><a href="https://www.savictech.com/insights/sap-successfactors-ai-agents-skills-hr-2026/">SAP SuccessFactors AI Agents 2026</a></li>
+    <li><a href="https://m365admin.handsontek.net/learning-agent-microsoft-365-copilot-become-generally-available/">Microsoft 365 Copilot Learning Agent</a></li>
+  </ul>
+
+  <h3>Skills ontology и agentic AI</h3>
+  <ul class="clean">
+    <li><a href="https://gloat.com/blog/skills-ontology-framework/">Skills Ontology Framework — Gloat</a></li>
+    <li><a href="https://www.cornerstoneondemand.com/resources/article/skills-ontology-101/">Skills Ontology 101 — Cornerstone</a></li>
+    <li><a href="https://www.hrmorning.com/articles/agentic-ai-corporate-learning-absorb/">Agentic AI in Corporate Learning</a></li>
+  </ul>
+
+  <h3>RAG, оркестраторы, HITL</h3>
+  <ul class="clean">
+    <li><a href="https://www.techment.com/blogs/rag-in-2026/">Enterprise RAG in 2026</a></li>
+    <li><a href="https://www.techment.com/blogs/rag-architectures-enterprise-use-cases-2026/">10 RAG Architectures 2026</a></li>
+    <li><a href="https://iterathon.tech/blog/ai-agent-orchestration-frameworks-2026">LangGraph vs CrewAI vs AutoGen 2026</a></li>
+    <li><a href="https://medium.com/@AlignX_AI/designing-human-in-the-loop-for-agentic-workflows-079faec737ed">HITL for Agentic Workflows</a></li>
+    <li><a href="https://bluetweak.com/blog/ai-to-human-handoff/">AI-to-Human Handoff Best Practices</a></li>
+  </ul>
+
+  <h3>Российский контекст</h3>
+  <ul class="clean">
+    <li><a href="https://habr.com/ru/companies/tbank/articles/865582/">T-Pro и T-Lite — Хабр T-Bank</a></li>
+    <li><a href="https://tadviser.com/index.php/Product:T-Pro_(Large_Language_Model,_LLM)">T-Pro — TAdviser</a></li>
+    <li><a href="https://aclanthology.org/2026.eacl-demo.22/">T-pro 2.0 — ACL Demo</a></li>
+    <li><a href="https://soware.ru/products/websoft-hcm">Websoft HCM</a></li>
+    <li><a href="https://nikta.ai/blog/luchshie-ii-agenty-dlya-biznesa-v-rossii-polnyy-gid-20252026">AI-агенты для бизнеса в РФ 2025–2026</a></li>
+  </ul>
+
+  <h3>ROI и финмодель</h3>
+  <ul class="clean">
+    <li><a href="https://www.disco.co/blog/how-to-calculate-the-roi-of-ai-onboarding-programs-in-2026">ROI of AI Onboarding 2026 — Disco</a></li>
+    <li><a href="https://www.techclass.com/resources/learning-and-development-articles/maximizing-ai-training-roi-for-enterprises-a-2026-guide-for-l-and-d-leaders">AI Training ROI Guide 2026</a></li>
+    <li><a href="https://vc.ru/ai/2791769-stoimost-ii-agenta-dlya-biznesa">Стоимость AI-агента для бизнеса в РФ</a></li>
+    <li><a href="https://www.rbc.ru/education/05/02/2026/697162269a794772c9cf9991">РБК: сколько стоит AI-агент</a></li>
+  </ul>
+
+</section>
+
+</main>
+
+<footer>
+  <p>🛰 Концепция «Орбита» · Подготовлено для кейс-чемпионата HSCC × ИТ-кластер «Газпром Нефти»</p>
+  <p>Дедлайн: 31.05.2026, 12:00 МСК</p>
+</footer>
+
+</body>
+</html>

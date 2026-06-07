@@ -1,0 +1,121 @@
+/* === Орбита · База === */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--gz-font);
+  font-size: var(--gz-fs-14);
+  line-height: var(--gz-lh-normal);
+  color: var(--gz-ink);
+  background: var(--gz-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: var(--gz-fw-700);
+  line-height: var(--gz-lh-tight);
+  color: var(--gz-ink);
+}
+
+h1 { font-size: var(--gz-fs-32); }
+h2 { font-size: var(--gz-fs-24); }
+h3 { font-size: var(--gz-fs-20); }
+h4 { font-size: var(--gz-fs-16); }
+
+p { margin: 0; }
+
+a {
+  color: var(--gz-blue);
+  text-decoration: none;
+  transition: color var(--gz-dur-fast) var(--gz-ease-out);
+}
+a:hover { color: var(--gz-cyan); }
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+img, svg { display: block; max-width: 100%; }
+
+/* === Утилиты === */
+.u-flex { display: flex; }
+.u-flex-col { display: flex; flex-direction: column; }
+.u-items-center { align-items: center; }
+.u-justify-between { justify-content: space-between; }
+.u-justify-center { justify-content: center; }
+.u-gap-4  { gap: var(--gz-s-4); }
+.u-gap-8  { gap: var(--gz-s-8); }
+.u-gap-12 { gap: var(--gz-s-12); }
+.u-gap-16 { gap: var(--gz-s-16); }
+.u-gap-24 { gap: var(--gz-s-24); }
+.u-grow { flex: 1; }
+.u-text-center { text-align: center; }
+.u-text-muted { color: var(--gz-muted); }
+.u-text-small { font-size: var(--gz-fs-13); }
+.u-text-tiny  { font-size: var(--gz-fs-12); }
+.u-text-large { font-size: var(--gz-fs-20); }
+.u-text-bold { font-weight: var(--gz-fw-600); }
+.u-mt-8  { margin-top: var(--gz-s-8); }
+.u-mt-16 { margin-top: var(--gz-s-16); }
+.u-mt-24 { margin-top: var(--gz-s-24); }
+.u-mt-32 { margin-top: var(--gz-s-32); }
+.u-mb-8  { margin-bottom: var(--gz-s-8); }
+.u-mb-16 { margin-bottom: var(--gz-s-16); }
+.u-mb-24 { margin-bottom: var(--gz-s-24); }
+.u-hidden { display: none !important; }
+.u-clickable { cursor: pointer; }
+.u-mono { font-family: var(--gz-font-mono); }
+.u-truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Скроллбар */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--gz-line);
+  border-radius: var(--gz-r-pill);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--gz-muted); }
+
+/* Селекшн */
+::selection {
+  background: var(--gz-cyan-20);
+  color: var(--gz-ink);
+}
+
+/* Фокус */
+:focus-visible {
+  outline: 2px solid var(--gz-cyan);
+  outline-offset: 2px;
+}
+button:focus, input:focus, a:focus { outline: none; }
+button:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid var(--gz-cyan);
+  outline-offset: 2px;
+}

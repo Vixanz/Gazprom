@@ -1,0 +1,245 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+      - navigation [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: Рабочее место
+          - link "Главная" [ref=e14] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e16]
+            - generic [ref=e19]: Главная
+          - link "Чат с Орбитой AI" [ref=e20] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e21]
+            - generic [ref=e23]: Чат с Орбитой
+            - generic [ref=e24]: AI
+        - generic [ref=e25]:
+          - generic [ref=e26]: Развитие
+          - link "Карьера" [ref=e27] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e28]
+            - generic [ref=e32]: Карьера
+          - link "Менторы" [ref=e33] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e34]
+            - generic [ref=e38]: Менторы
+          - link "Магазин бонусов" [ref=e39] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e40]
+            - generic [ref=e44]: Магазин бонусов
+        - generic [ref=e45]:
+          - generic [ref=e46]: Управление
+          - link "Команда" [ref=e47] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e48]
+            - generic [ref=e53]: Команда
+      - generic [ref=e54]:
+        - generic [ref=e55]: ИП
+        - generic [ref=e56]:
+          - generic [ref=e57]: Иван Петров
+          - generic [ref=e58]: Senior · грейд 14
+        - link "Выйти" [ref=e59] [cursor=pointer]:
+          - /url: /
+          - img [ref=e60]
+    - main [ref=e63]:
+      - generic [ref=e64]:
+        - heading "Главная" [level=1] [ref=e65]
+        - generic [ref=e66]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e67]
+          - generic [ref=e68]: ⌘K
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - button "Сотрудник" [ref=e71]
+            - button "Руководитель" [ref=e72]
+          - button [ref=e73]:
+            - img [ref=e74]
+          - generic [ref=e78]: ИП
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - heading "Доброе утро, Иван" [level=2] [ref=e81]:
+            - text: Доброе утро, Иван
+            - img [ref=e82]
+          - paragraph [ref=e84]: Сегодня в плане 6 активностей и 2 окна под обучение от Орбиты
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - img [ref=e89]
+              - text: Рекомендация Орбиты на сегодня
+            - heading "Закройте курс «Кибербезопасность» — 25% осталось" [level=3] [ref=e91]
+            - paragraph [ref=e92]: У вас 2 свободных окна по 30 мин. Курс закрывает требование для повышения и связан с задачей GZP-2042.
+            - generic [ref=e93]:
+              - button "▶ Продолжить курс" [ref=e94]
+              - button "Открыть план" [ref=e95]
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - img [ref=e98]
+              - generic [ref=e101]:
+                - generic [ref=e102]: "0"
+                - generic [ref=e103]: "%"
+            - generic [ref=e104]: Прогресс по грейду
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - img [ref=e108]
+            - generic [ref=e110]: Активные курсы
+            - generic [ref=e111]: "0"
+            - generic [ref=e112]: ↗ +2 за месяц
+          - generic [ref=e113]:
+            - img [ref=e115]
+            - generic [ref=e118]: Завершено всего
+            - generic [ref=e119]: "0"
+            - generic [ref=e120]: ↗ +3 за месяц
+          - generic [ref=e121]:
+            - img [ref=e123]
+            - generic [ref=e127]: До след. грейда
+            - generic [ref=e128]: 0 курса
+            - generic [ref=e129]: ↗ −1 за месяц
+          - generic [ref=e130]:
+            - img [ref=e132]
+            - generic [ref=e138]: Достижения
+            - generic [ref=e139]: 0 / 40
+            - generic [ref=e140]: ↗ +2 за месяц
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - generic [ref=e144]:
+                - generic [ref=e145]:
+                  - generic [ref=e146]: План на сегодня
+                  - generic [ref=e147]: Ближайшие 4 слота
+                - button "Открыть планер" [ref=e148]:
+                  - text: Открыть планер
+                  - img [ref=e149]
+              - generic [ref=e151]:
+                - generic [ref=e152]:
+                  - generic [ref=e153]:
+                    - generic [ref=e154]: 09:00
+                    - generic [ref=e155]: 30 мин
+                  - generic [ref=e158]:
+                    - generic [ref=e159]: Daily standup
+                    - generic [ref=e160]: Команда Backend
+                  - generic [ref=e162]:
+                    - img [ref=e163]
+                    - text: Встреча
+                - generic [ref=e168]:
+                  - generic [ref=e169]:
+                    - generic [ref=e170]: 09:30
+                    - generic [ref=e171]: 90 мин
+                  - generic [ref=e174]:
+                    - generic [ref=e175]: "GZP-2042: рефакторинг billing"
+                    - generic [ref=e176]: Текущая задача
+                  - generic [ref=e178]:
+                    - img [ref=e179]
+                    - text: Задача
+                - generic [ref=e182]:
+                  - generic [ref=e183]:
+                    - generic [ref=e184]: 11:00
+                    - generic [ref=e185]: 30 мин
+                  - generic [ref=e188]:
+                    - generic [ref=e189]: "Курс: Кибербезопасность"
+                    - generic [ref=e190]: 25% осталось — окно от Орбиты
+                  - generic [ref=e192]:
+                    - img [ref=e193]
+                    - text: Обучение
+                - generic [ref=e195]:
+                  - generic [ref=e196]:
+                    - generic [ref=e197]: 11:30
+                    - generic [ref=e198]: 60 мин
+                  - generic [ref=e201]:
+                    - generic [ref=e202]: 1-on-1 с тимлидом
+                    - generic [ref=e203]: Обсуждение трека
+                  - generic [ref=e205]:
+                    - img [ref=e206]
+                    - text: Встреча
+            - generic [ref=e211]:
+              - generic [ref=e213]:
+                - generic [ref=e214]:
+                  - img [ref=e215]
+                  - text: Орбита рекомендует
+                - generic [ref=e217]: По цели «Тех-лид» и текущим задачам
+              - generic [ref=e218]:
+                - link "Системный дизайн на практике 6 нед. Senior Закроет gap по Architecture" [ref=e219] [cursor=pointer]:
+                  - /url: /career
+                  - img [ref=e221]
+                  - generic [ref=e224]:
+                    - generic [ref=e225]: Системный дизайн на практике
+                    - generic [ref=e226]:
+                      - generic [ref=e227]:
+                        - img [ref=e228]
+                        - text: 6 нед.
+                      - generic [ref=e231]: Senior
+                    - generic [ref=e232]:
+                      - img [ref=e233]
+                      - text: Закроет gap по Architecture
+                - link "Менторство и обратная связь 4 нед. Senior Закроет gap по Менторинг" [ref=e235] [cursor=pointer]:
+                  - /url: /career
+                  - img [ref=e237]
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: Менторство и обратная связь
+                    - generic [ref=e242]:
+                      - generic [ref=e243]:
+                        - img [ref=e244]
+                        - text: 4 нед.
+                      - generic [ref=e247]: Senior
+                    - generic [ref=e248]:
+                      - img [ref=e249]
+                      - text: Закроет gap по Менторинг
+                - link "Soft skills для тех-лидов 3 нед. Senior Закроет gap по Soft Skills" [ref=e251] [cursor=pointer]:
+                  - /url: /career
+                  - img [ref=e253]
+                  - generic [ref=e256]:
+                    - generic [ref=e257]: Soft skills для тех-лидов
+                    - generic [ref=e258]:
+                      - generic [ref=e259]:
+                        - img [ref=e260]
+                        - text: 3 нед.
+                      - generic [ref=e263]: Senior
+                    - generic [ref=e266]:
+                      - img [ref=e267]
+                      - text: Закроет gap по Soft Skills
+          - generic [ref=e269]:
+            - link "Моя орбита 12 из 40 планет ⚡ 4 280 XP +120 сегодня" [ref=e270] [cursor=pointer]:
+              - /url: /rewards
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - generic [ref=e273]: Моя орбита
+                  - generic [ref=e274]: 12 из 40 планет
+                - img [ref=e275]
+              - img [ref=e277]:
+                - img [ref=e286]
+              - generic [ref=e288]:
+                - text: ⚡
+                - strong [ref=e289]: 4 280
+                - text: XP
+                - generic [ref=e290]: +120 сегодня
+            - generic [ref=e291]:
+              - generic [ref=e292]:
+                - generic [ref=e293]: Заправка дня
+                - generic [ref=e294]: Заполняется при выполнении задач
+              - generic [ref=e295]:
+                - img [ref=e296]
+                - generic [ref=e301]:
+                  - generic [ref=e302]: 0%
+                  - generic [ref=e303]:
+                    - text: До бонуса осталось
+                    - strong [ref=e304]: 2 задачи
+                  - link "Магазин бонусов" [ref=e305] [cursor=pointer]:
+                    - /url: /rewards
+                    - img [ref=e306]
+                    - text: Магазин бонусов
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - img [ref=e313]
+                - generic [ref=e315]:
+                  - generic [ref=e316]: Спросить Орбиту
+                  - generic [ref=e317]: Один помощник для всех вопросов
+              - link "Открыть чат" [ref=e318] [cursor=pointer]:
+                - /url: /chat
+                - img [ref=e319]
+                - text: Открыть чат
+  - button "Open Next.js Dev Tools" [ref=e326] [cursor=pointer]:
+    - img [ref=e327]

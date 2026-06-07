@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#003D7A" />
+  <title>Орбита · Корпоративная AI-экосистема T&D</title>
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+
+  <style>
+    body { overflow: hidden; height: 100vh; }
+    .login {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    .login__visual {
+      position: relative;
+      background: var(--gz-grad-1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: var(--gz-s-48);
+      color: white;
+    }
+    .login__visual::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 80% 20%, rgba(0, 184, 217, 0.35), transparent 50%),
+        radial-gradient(circle at 20% 80%, rgba(123, 97, 255, 0.30), transparent 50%);
+      pointer-events: none;
+    }
+    .login__visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><circle cx='100' cy='100' r='1' fill='white' opacity='0.3'/><circle cx='30' cy='40' r='1.5' fill='white' opacity='0.5'/><circle cx='170' cy='60' r='1' fill='white' opacity='0.4'/><circle cx='150' cy='150' r='1.2' fill='white' opacity='0.5'/><circle cx='50' cy='170' r='0.8' fill='white' opacity='0.3'/><circle cx='80' cy='30' r='1' fill='white' opacity='0.4'/></svg>");
+      opacity: 0.5;
+      pointer-events: none;
+    }
+    .login__planet {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .login__planet--1 {
+      width: 400px; height: 400px;
+      right: -120px; top: -120px;
+      background: radial-gradient(circle at 30% 30%, rgba(0,184,217,0.30), transparent 70%);
+      filter: blur(40px);
+      animation: floatA 12s ease-in-out infinite;
+    }
+    .login__planet--2 {
+      width: 260px; height: 260px;
+      left: -80px; bottom: -80px;
+      background: radial-gradient(circle at 60% 40%, rgba(123,97,255,0.35), transparent 70%);
+      filter: blur(30px);
+      animation: floatB 16s ease-in-out infinite;
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-20px, 30px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(30px, -20px); }
+    }
+
+    .login__brand {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: var(--gz-s-12);
+      animation: fadeUp 600ms var(--gz-ease-out) both;
+    }
+    .login__brand-icon {
+      width: 44px; height: 44px;
+      border-radius: var(--gz-r-md);
+      background: var(--gz-white-16);
+      backdrop-filter: blur(10px);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+    }
+    .login__brand-name {
+      font-size: var(--gz-fs-20);
+      font-weight: var(--gz-fw-700);
+    }
+    .login__brand-sub {
+      font-size: var(--gz-fs-13);
+      opacity: 0.85;
+    }
+
+    .login__hero {
+      position: relative;
+      z-index: 1;
+      max-width: 480px;
+      animation: fadeUp 800ms var(--gz-ease-out) 100ms both;
+    }
+    .login__hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gz-white-16);
+      backdrop-filter: blur(10px);
+      padding: 6px 14px;
+      border-radius: var(--gz-r-pill);
+      font-size: var(--gz-fs-13);
+      font-weight: var(--gz-fw-500);
+      margin-bottom: var(--gz-s-20);
+    }
+    .login__hero-tag i { font-size: 14px; }
+    .login__hero h1 {
+      font-size: 48px;
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      color: white;
+      margin-bottom: var(--gz-s-16);
+    }
+    .login__hero p {
+      font-size: var(--gz-fs-16);
+      line-height: 1.6;
+      opacity: 0.88;
+    }
+
+    .login__features {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--gz-s-12);
+      max-width: 520px;
+      animation: fadeUp 800ms var(--gz-ease-out) 240ms both;
+    }
+    .login__feature {
+      background: var(--gz-white-10);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--gz-white-16);
+      border-radius: var(--gz-r-md);
+      padding: var(--gz-s-12) var(--gz-s-16);
+      transition: all var(--gz-dur-fast) var(--gz-ease-out);
+    }
+    .login__feature:hover {
+      background: var(--gz-white-16);
+      transform: translateY(-2px);
+    }
+    .login__feature i {
+      font-size: 20px;
+      color: var(--gz-cyan);
+      display: block;
+      margin-bottom: 6px;
+    }
+    .login__feature-title {
+      font-size: var(--gz-fs-13);
+      font-weight: var(--gz-fw-600);
+      margin-bottom: 2px;
+    }
+    .login__feature-text {
+      font-size: var(--gz-fs-12);
+      opacity: 0.7;
+      line-height: 1.4;
+    }
+
+    /* === Правая часть — форма === */
+    .login__form-side {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--gz-s-48);
+      background: var(--gz-bg);
+      position: relative;
+    }
+    .login__form-side::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 50% 30%, rgba(0, 85, 164, 0.06), transparent 60%);
+      pointer-events: none;
+    }
+    .login__form {
+      width: 100%;
+      max-width: 400px;
+      background: var(--gz-card);
+      border: 1px solid var(--gz-line);
+      border-radius: var(--gz-r-lg);
+      padding: var(--gz-s-32);
+      box-shadow: var(--gz-shadow-elevated);
+      animation: fadeUp 600ms var(--gz-ease-out) 200ms both;
+      position: relative;
+      z-index: 1;
+    }
+    .login__form-head {
+      margin-bottom: var(--gz-s-24);
+    }
+    .login__form-title {
+      font-size: var(--gz-fs-24);
+      font-weight: var(--gz-fw-700);
+      margin-bottom: 4px;
+    }
+    .login__form-sub {
+      font-size: var(--gz-fs-14);
+      color: var(--gz-muted);
+    }
+    .login__field {
+      margin-bottom: var(--gz-s-16);
+    }
+    .login__label {
+      display: block;
+      font-size: var(--gz-fs-13);
+      font-weight: var(--gz-fw-500);
+      color: var(--gz-ink);
+      margin-bottom: 6px;
+    }
+    .login__input-wrap {
+      position: relative;
+    }
+    .login__input-wrap i {
+      position: absolute;
+      left: 12px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--gz-muted);
+      font-size: 18px;
+      pointer-events: none;
+    }
+    .login__input-wrap .input {
+      padding-left: 40px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+    .login__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: var(--gz-s-20);
+      font-size: var(--gz-fs-13);
+    }
+    .login__check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gz-muted);
+      cursor: pointer;
+    }
+    .login__check input { width: 14px; height: 14px; accent-color: var(--gz-blue); }
+    .login__divider {
+      display: flex;
+      align-items: center;
+      gap: var(--gz-s-12);
+      margin: var(--gz-s-20) 0;
+      color: var(--gz-muted);
+      font-size: var(--gz-fs-12);
+    }
+    .login__divider::before, .login__divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--gz-line);
+    }
+    .login__sso {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--gz-s-8);
+      background: white;
+      border: 1px solid var(--gz-line);
+      border-radius: var(--gz-r-sm);
+      padding: 12px;
+      font-weight: var(--gz-fw-500);
+      color: var(--gz-ink);
+      cursor: pointer;
+      transition: all var(--gz-dur-fast) var(--gz-ease-out);
+      width: 100%;
+    }
+    .login__sso:hover {
+      border-color: var(--gz-blue);
+      background: var(--gz-blue-08);
+    }
+
+    .login__security {
+      display: flex;
+      justify-content: center;
+      gap: var(--gz-s-16);
+      margin-top: var(--gz-s-24);
+      padding-top: var(--gz-s-16);
+      border-top: 1px solid var(--gz-line);
+    }
+    .login__security-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: var(--gz-fs-12);
+      color: var(--gz-muted);
+    }
+    .login__security-item i {
+      font-size: 14px;
+      color: var(--gz-good);
+    }
+
+    @media (max-width: 960px) {
+      .login { grid-template-columns: 1fr; }
+      .login__visual { padding: var(--gz-s-24); min-height: 320px; }
+      .login__hero h1 { font-size: 32px; }
+      .login__features { grid-template-columns: 1fr 1fr 1fr; }
+      .login__form-side { padding: var(--gz-s-24); }
+    }
+    @media (max-width: 600px) {
+      .login__features { grid-template-columns: 1fr; }
+      .login__hero h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="login" id="loginRoot">
+  <!-- Левая часть: визуал -->
+  <div class="login__visual">
+    <div class="login__planet login__planet--1"></div>
+    <div class="login__planet login__planet--2"></div>
+
+    <div class="login__brand">
+      <div class="login__brand-icon">🛰</div>
+      <div>
+        <div class="login__brand-name">Орбита</div>
+        <div class="login__brand-sub">ИТ-кластер Газпром Нефти</div>
+      </div>
+    </div>
+
+    <div class="login__hero">
+      <span class="login__hero-tag">
+        <i class="ti ti-sparkles"></i>
+        AI-экосистема T&D · v2026.1
+      </span>
+      <h1>Корпоративная орбита знаний</h1>
+      <p>Один умный помощник для обучения, карьерного развития и коммуникации в защищённом контуре компании. Информация сама находит сотрудника.</p>
+    </div>
+
+    <div class="login__features">
+      <div class="login__feature">
+        <i class="ti ti-robot"></i>
+        <div class="login__feature-title">AI-агент</div>
+        <div class="login__feature-text">on-prem на T-pro 2.0</div>
+      </div>
+      <div class="login__feature">
+        <i class="ti ti-route"></i>
+        <div class="login__feature-title">Карьера</div>
+        <div class="login__feature-text">Skill graph + менторы</div>
+      </div>
+      <div class="login__feature">
+        <i class="ti ti-shield-check"></i>
+        <div class="login__feature-title">Безопасно</div>
+        <div class="login__feature-text">152-ФЗ · ISO 27001</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Правая часть: форма -->
+  <div class="login__form-side">
+    <form class="login__form" id="loginForm" autocomplete="off">
+      <div class="login__form-head">
+        <div class="login__form-title">С возвращением</div>
+        <div class="login__form-sub">Войдите в систему обучения и развития</div>
+      </div>
+
+      <div class="login__field">
+        <label class="login__label" for="login-username">Корп. логин</label>
+        <div class="login__input-wrap">
+          <i class="ti ti-user"></i>
+          <input class="input" id="login-username" type="text" placeholder="i.petrov" value="i.petrov" autofocus required>
+        </div>
+      </div>
+
+      <div class="login__field">
+        <label class="login__label" for="login-password">Пароль</label>
+        <div class="login__input-wrap">
+          <i class="ti ti-lock"></i>
+          <input class="input" id="login-password" type="password" placeholder="••••••••" value="demo2026" required>
+        </div>
+      </div>
+
+      <div class="login__row">
+        <label class="login__check">
+          <input type="checkbox" checked>
+          Запомнить меня
+        </label>
+        <a href="#" style="font-size: var(--gz-fs-13);">Забыли пароль?</a>
+      </div>
+
+      <button class="btn btn--primary btn--lg btn--block" type="submit">
+        Войти
+        <i class="ti ti-arrow-right"></i>
+      </button>
+
+      <div class="login__divider">или</div>
+
+      <button class="login__sso" type="button" id="ssoBtn">
+        <i class="ti ti-key" style="color: var(--gz-blue);"></i>
+        Войти через корп. SSO
+      </button>
+
+      <div class="login__security">
+        <span class="login__security-item">
+          <i class="ti ti-shield-check"></i> 152-ФЗ
+        </span>
+        <span class="login__security-item">
+          <i class="ti ti-certificate"></i> ISO 27001
+        </span>
+        <span class="login__security-item">
+          <i class="ti ti-server"></i> on-prem
+        </span>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  // Параллакс при движении мыши
+  const visual = document.querySelector('.login__visual');
+  const planets = document.querySelectorAll('.login__planet');
+  if (visual && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    document.addEventListener('mousemove', (e) => {
+      const rect = visual.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      planets.forEach((p, i) => {
+        const k = (i + 1) * 12;
+        p.style.translate = `${x * k}px ${y * k}px`;
+      });
+    });
+  }
+
+  // Submit → переход на dashboard
+  const form = document.getElementById('loginForm');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const u = document.getElementById('login-username').value.trim();
+    const p = document.getElementById('login-password').value.trim();
+    if (!u || !p) return;
+    // Анимация выхода
+    document.body.style.transition = 'opacity 300ms ease-out';
+    document.body.style.opacity = '0';
+    setTimeout(() => {
+      window.location.href = 'app.html#dashboard';
+    }, 280);
+  });
+
+  // SSO → тот же переход
+  document.getElementById('ssoBtn').addEventListener('click', () => {
+    document.body.style.transition = 'opacity 300ms ease-out';
+    document.body.style.opacity = '0';
+    setTimeout(() => {
+      window.location.href = 'app.html#dashboard';
+    }, 280);
+  });
+</script>
+
+</body>
+</html>

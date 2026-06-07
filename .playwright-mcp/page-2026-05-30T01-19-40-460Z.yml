@@ -1,0 +1,63 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - img [ref=e6]
+      - generic [ref=e8]:
+        - generic [ref=e9]: Орбита
+        - generic [ref=e10]: ИТ-кластер Газпром Нефти
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - img [ref=e13]
+        - text: AI-экосистема T&D · v2026.1
+      - heading "Корпоративная орбита знаний" [level=1] [ref=e15]:
+        - text: Корпоративная
+        - text: орбита знаний
+      - paragraph [ref=e16]: Один умный помощник для обучения, карьерного развития и коммуникации в защищённом контуре компании. Информация сама находит сотрудника.
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - img [ref=e20]
+        - generic [ref=e22]: AI-агент
+        - generic [ref=e23]: T-pro 2.0 on-prem
+      - generic [ref=e24]:
+        - img [ref=e26]
+        - generic [ref=e28]: Карьера
+        - generic [ref=e29]: Skill graph
+      - generic [ref=e30]:
+        - img [ref=e32]
+        - generic [ref=e34]: Безопасно
+        - generic [ref=e35]: 152-ФЗ
+  - generic [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]: С возвращением
+      - generic [ref=e40]: Войдите в систему обучения и развития
+    - generic [ref=e41]:
+      - generic [ref=e42]: Корп. логин
+      - generic [ref=e43]:
+        - img [ref=e44]
+        - textbox "Корп. логин" [active] [ref=e47]: i.petrov
+    - generic [ref=e48]:
+      - generic [ref=e49]: Пароль
+      - generic [ref=e50]:
+        - img [ref=e51]
+        - textbox "Пароль" [ref=e54]: demo2026
+    - generic [ref=e55]:
+      - generic [ref=e56] [cursor=pointer]:
+        - checkbox "Запомнить меня" [checked] [ref=e57]
+        - text: Запомнить меня
+      - link "Забыли пароль?" [ref=e58] [cursor=pointer]:
+        - /url: "#"
+    - button "Войти" [ref=e59]:
+      - text: Войти
+      - img [ref=e60]
+    - generic [ref=e62]: или
+    - button "Войти через корп. SSO" [ref=e65]
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - img [ref=e68]
+        - text: 152-ФЗ
+      - generic [ref=e71]:
+        - img [ref=e72]
+        - text: ISO 27001
+      - generic [ref=e75]:
+        - img [ref=e76]
+        - text: on-prem

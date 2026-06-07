@@ -1,0 +1,233 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: 🛰
+        - generic [ref=e6]:
+          - generic [ref=e7]: Орбита
+          - generic [ref=e8]: ИТ-кластер
+      - navigation [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: Рабочее место
+          - link "Главная" [ref=e12] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e13]
+            - generic [ref=e16]: Главная
+          - link "Чат с Орбитой AI" [ref=e17] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e18]
+            - generic [ref=e20]: Чат с Орбитой
+            - generic [ref=e21]: AI
+        - generic [ref=e22]:
+          - generic [ref=e23]: Развитие
+          - link "Карьера" [ref=e24] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e25]
+            - generic [ref=e29]: Карьера
+          - link "Менторы" [ref=e30] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e32]
+            - generic [ref=e36]: Менторы
+        - generic [ref=e37]:
+          - generic [ref=e38]: Управление
+          - link "Команда" [ref=e39] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e40]
+            - generic [ref=e45]: Команда
+      - generic [ref=e46]:
+        - generic [ref=e47]: ИП
+        - generic [ref=e48]:
+          - generic [ref=e49]: Иван Петров
+          - generic [ref=e50]: Senior · грейд 14
+        - link "Выйти" [ref=e51] [cursor=pointer]:
+          - /url: /
+          - img [ref=e52]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - heading "Менторы и консультации" [level=1] [ref=e57]
+        - generic [ref=e58]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e59]
+          - generic [ref=e60]: ⌘K
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - button "Сотрудник" [ref=e63]
+            - button "Руководитель" [ref=e64]
+          - button [ref=e65]:
+            - img [ref=e66]
+          - generic [ref=e70]: ИП
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - heading "Менторы и консультации" [level=2] [ref=e73]
+          - paragraph [ref=e74]: 5 бесплатных консультаций в год. AI-агент готовит резюме перед эскалацией.
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: Платные консультации в этом году
+            - generic [ref=e78]: 1 из 5
+            - generic [ref=e79]: Орбита закрывает большую часть запросов сама, экономя ваш лимит. К человеку — только сложные вопросы со смарт-резюме.
+          - button "Эскалировать к ментору" [ref=e82]:
+            - img [ref=e83]
+            - text: Эскалировать к ментору
+        - generic [ref=e87]:
+          - generic [ref=e88]: Рекомендованные Орбитой
+          - generic [ref=e89]: По цели «Тех-лид» и текущему контексту
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - img [ref=e93]
+              - text: Рекомендован Орбитой
+            - generic [ref=e95]:
+              - generic [ref=e96]: АМ
+              - generic [ref=e97]:
+                - generic [ref=e98]: Анна Михайлова
+                - generic [ref=e99]: Тех-лид · Платформа
+                - generic [ref=e100]:
+                  - img [ref=e101]
+                  - text: 4.9 · 47 сессий
+            - generic [ref=e103]:
+              - generic [ref=e104]: Architecture
+              - generic [ref=e105]: Mentoring
+              - generic [ref=e106]: System Design
+            - generic [ref=e107]: Прошла путь Senior → Тех-лид за 9 месяцев. Ведёт 3 команды.
+            - generic [ref=e108]:
+              - img [ref=e109]
+              - text: Senior Backend → Тех-лид
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - img [ref=e115]
+                - text: Свободен(а) сегодня
+              - button "Запросить" [ref=e118]:
+                - img [ref=e119]
+                - text: Запросить
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: МО
+              - generic [ref=e124]:
+                - generic [ref=e125]: Михаил Орлов
+                - generic [ref=e126]: Архитектор · Данные
+                - generic [ref=e127]:
+                  - img [ref=e128]
+                  - text: 4.8 · 62 сессий
+            - generic [ref=e130]:
+              - generic [ref=e131]: Architecture
+              - generic [ref=e132]: Cloud
+              - generic [ref=e133]: Kafka
+            - generic [ref=e134]: Спроектировал event-bus для 12 продуктов кластера.
+            - generic [ref=e135]:
+              - img [ref=e136]
+              - text: Тех-лид → Архитектор
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - img [ref=e142]
+                - text: Свободен(а) на неделе
+              - button "Запросить" [ref=e145]:
+                - img [ref=e146]
+                - text: Запросить
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - generic [ref=e150]: ЕС
+              - generic [ref=e151]:
+                - generic [ref=e152]: Елена Соколова
+                - generic [ref=e153]: Head of Product
+                - generic [ref=e154]:
+                  - img [ref=e155]
+                  - text: 4.7 · 38 сессий
+            - generic [ref=e157]:
+              - generic [ref=e158]: Product
+              - generic [ref=e159]: Soft Skills
+              - generic [ref=e160]: Leadership
+            - generic [ref=e161]: Переход из инженерии в продукт за 14 месяцев.
+            - generic [ref=e162]:
+              - img [ref=e163]
+              - text: Senior Backend → Product Manager
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - img [ref=e169]
+                - text: Занят(а)
+              - button "Запросить" [ref=e172]:
+                - img [ref=e173]
+                - text: Запросить
+          - generic [ref=e175]:
+            - generic [ref=e176]:
+              - generic [ref=e177]: ДЛ
+              - generic [ref=e178]:
+                - generic [ref=e179]: Дмитрий Лазарев
+                - generic [ref=e180]: Staff Engineer
+                - generic [ref=e181]:
+                  - img [ref=e182]
+                  - text: 5 · 84 сессий
+            - generic [ref=e184]:
+              - generic [ref=e185]: Architecture
+              - generic [ref=e186]: DevOps
+              - generic [ref=e187]: Mentoring
+            - generic [ref=e188]: Принципал-инженер платформы. Менторит 12 человек.
+            - generic [ref=e189]:
+              - img [ref=e190]
+              - text: Senior → Staff
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - img [ref=e196]
+                - text: Свободен(а) сегодня
+              - button "Запросить" [ref=e199]:
+                - img [ref=e200]
+                - text: Запросить
+          - generic [ref=e202]:
+            - generic [ref=e203]:
+              - generic [ref=e204]: ИБ
+              - generic [ref=e205]:
+                - generic [ref=e206]: Ирина Беляева
+                - generic [ref=e207]: Engineering Manager
+                - generic [ref=e208]:
+                  - img [ref=e209]
+                  - text: 4.9 · 51 сессий
+            - generic [ref=e211]:
+              - generic [ref=e212]: Mentoring
+              - generic [ref=e213]: Soft Skills
+              - generic [ref=e214]: Leadership
+            - generic [ref=e215]: Управляет 4 командами в кластере.
+            - generic [ref=e216]:
+              - img [ref=e217]
+              - text: Тех-лид → EM
+            - generic [ref=e221]:
+              - generic [ref=e222]:
+                - img [ref=e223]
+                - text: Свободен(а) на неделе
+              - button "Запросить" [ref=e226]:
+                - img [ref=e227]
+                - text: Запросить
+        - generic [ref=e230]:
+          - generic [ref=e231]: Мои сессии
+          - generic [ref=e232]: История и предстоящие встречи
+        - generic [ref=e233]:
+          - generic [ref=e234]:
+            - generic [ref=e235]: АМ
+            - generic [ref=e236]:
+              - generic [ref=e237]: План перехода к тех-лиду
+              - generic [ref=e238]:
+                - strong [ref=e239]: Анна Михайлова
+                - text: · вчера, 15:00 · 45 мин
+            - generic [ref=e240]:
+              - img [ref=e241]
+              - text: ★★★★★
+          - generic [ref=e244]:
+            - generic [ref=e245]: МО
+            - generic [ref=e246]:
+              - generic [ref=e247]: Архитектурное решение для проекта X
+              - generic [ref=e248]:
+                - strong [ref=e249]: Михаил Орлов
+                - text: · 23 мая, 11:00 · 60 мин
+            - generic [ref=e250]:
+              - img [ref=e251]
+              - text: ★★★★★
+          - generic [ref=e254]:
+            - generic [ref=e255]: ДЛ
+            - generic [ref=e256]:
+              - generic [ref=e257]: Обзор технического задания
+              - generic [ref=e258]:
+                - strong [ref=e259]: Дмитрий Лазарев
+                - text: · завтра, 14:00 · 60 мин
+            - generic [ref=e260]:
+              - img [ref=e261]
+              - text: Предстоящая
+  - button "Open Next.js Dev Tools" [ref=e269] [cursor=pointer]:
+    - img [ref=e270]

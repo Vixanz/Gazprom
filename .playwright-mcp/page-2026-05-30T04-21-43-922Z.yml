@@ -1,0 +1,221 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+      - navigation [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: Рабочее место
+          - link "Главная" [ref=e14] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e15]
+            - generic [ref=e18]: Главная
+          - link "Чат с Орбитой AI" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e20]
+            - generic [ref=e22]: Чат с Орбитой
+            - generic [ref=e23]: AI
+          - link "План на день" [ref=e24] [cursor=pointer]:
+            - /url: /planner
+            - img [ref=e25]
+            - generic [ref=e29]: План на день
+        - generic [ref=e30]:
+          - generic [ref=e31]: Развитие
+          - link "Карьера" [ref=e32] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e34]
+            - generic [ref=e38]: Карьера
+          - link "Менторы" [ref=e39] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e40]
+            - generic [ref=e44]: Менторы
+          - link "Магазин бонусов" [ref=e45] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e46]
+            - generic [ref=e50]: Магазин бонусов
+        - generic [ref=e51]:
+          - generic [ref=e52]: Управление
+          - link "Команда" [ref=e53] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e54]
+            - generic [ref=e59]: Команда
+      - generic [ref=e60]:
+        - generic [ref=e61]: ИП
+        - generic [ref=e62]:
+          - generic [ref=e63]: Иван Петров
+          - generic [ref=e64]: Senior · грейд 14
+        - link "Выйти" [ref=e65] [cursor=pointer]:
+          - /url: /
+          - img [ref=e66]
+    - main [ref=e69]:
+      - generic [ref=e70]:
+        - heading "Карьерный симулятор" [level=1] [ref=e71]
+        - generic [ref=e72]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e73]
+          - generic [ref=e74]: ⌘K
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - button "Сотрудник" [ref=e77]
+            - button "Руководитель" [ref=e78]
+          - button [ref=e79]:
+            - img [ref=e80]
+          - generic [ref=e84]: ИП
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - heading "Карьерный симулятор" [level=2] [ref=e87]
+          - paragraph [ref=e88]: Выберите целевую роль — Орбита перестроит граф навыков и подберёт траекторию
+        - generic [ref=e89]:
+          - button "✓ Тех-лид ~ 8 месяцев" [ref=e90]:
+            - generic [ref=e91]: ✓
+            - img [ref=e93]
+            - generic [ref=e97]: Тех-лид
+            - generic [ref=e98]: ~ 8 месяцев
+          - button "Архитектор ~ 12 месяцев" [ref=e99]:
+            - img [ref=e101]
+            - generic [ref=e105]: Архитектор
+            - generic [ref=e106]: ~ 12 месяцев
+          - button "Product Manager ~ 14 месяцев" [ref=e107]:
+            - img [ref=e109]
+            - generic [ref=e113]: Product Manager
+            - generic [ref=e114]: ~ 14 месяцев
+          - button "Staff Engineer ~ 18 месяцев" [ref=e115]:
+            - img [ref=e117]
+            - generic [ref=e120]: Staff Engineer
+            - generic [ref=e121]: ~ 18 месяцев
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - generic [ref=e126]: Карта навыков
+                - generic [ref=e127]: Цвет = уровень (0–5). Пунктир = gap.
+              - generic [ref=e128]:
+                - img [ref=e129]
+                - text: AI-анализ
+            - img [ref=e132]:
+              - generic [ref=e142]:
+                - generic [ref=e144]: Я
+                - generic [ref=e145]: ИП
+              - generic [ref=e146]:
+                - generic [ref=e149]: "5"
+                - generic [ref=e150]: Python
+              - generic [ref=e151]:
+                - generic [ref=e154]: "3"
+                - generic [ref=e155]: System Design
+              - generic [ref=e156]:
+                - generic [ref=e159]: "2"
+                - generic [ref=e160]: Architecture
+              - generic [ref=e161]:
+                - generic [ref=e164]: "4"
+                - generic [ref=e165]: DevOps
+              - generic [ref=e166]:
+                - generic [ref=e169]: "3"
+                - generic [ref=e170]: Cloud
+              - generic [ref=e171]:
+                - generic [ref=e174]: "1"
+                - generic [ref=e175]: Менторинг
+              - generic [ref=e176]:
+                - generic [ref=e179]: "2"
+                - generic [ref=e180]: Soft Skills
+              - generic [ref=e181]:
+                - generic [ref=e184]: "4"
+                - generic [ref=e185]: Kafka
+            - generic [ref=e186]:
+              - generic [ref=e187]: 0 — нет
+              - generic [ref=e189]: 2 — базовый
+              - generic [ref=e191]: 3 — уверенный
+              - generic [ref=e193]: 4 — опытный
+              - generic [ref=e195]: 5 — мастер
+              - generic [ref=e197]:
+                - img [ref=e198]
+                - text: Красный контур — нужно прокачать
+          - generic [ref=e200]:
+            - generic [ref=e202]:
+              - generic [ref=e203]: Целевая роль
+              - generic [ref=e204]: Тех-лид
+              - generic [ref=e205]:
+                - img [ref=e206]
+                - text: 8 месяцев
+              - generic [ref=e209]: Технический лидер команды из 5–8 разработчиков. Отвечает за архитектуру, найм, развитие команды.
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - img [ref=e212]
+                - text: Ключевые gap'ы
+              - generic [ref=e214]:
+                - generic [ref=e215]: Architecture
+                - generic [ref=e219]:
+                  - strong [ref=e220]: "2"
+                  - text: →
+                  - strong [ref=e221]: "5"
+              - generic [ref=e222]:
+                - generic [ref=e223]: Менторинг
+                - generic [ref=e227]:
+                  - strong [ref=e228]: "1"
+                  - text: →
+                  - strong [ref=e229]: "4"
+              - generic [ref=e230]:
+                - generic [ref=e231]: System Design
+                - generic [ref=e235]:
+                  - strong [ref=e236]: "3"
+                  - text: →
+                  - strong [ref=e237]: "5"
+              - generic [ref=e238]:
+                - generic [ref=e239]: Soft Skills
+                - generic [ref=e243]:
+                  - strong [ref=e244]: "2"
+                  - text: →
+                  - strong [ref=e245]: "4"
+              - generic [ref=e246]:
+                - generic [ref=e247]: Cloud
+                - generic [ref=e251]:
+                  - strong [ref=e252]: "3"
+                  - text: →
+                  - strong [ref=e253]: "4"
+            - generic [ref=e254]:
+              - generic [ref=e255]:
+                - img [ref=e256]
+                - text: Рекомендованные курсы
+              - generic [ref=e258] [cursor=pointer]:
+                - img [ref=e260]
+                - generic [ref=e262]:
+                  - generic [ref=e263]: Системный дизайн на практике
+                  - generic [ref=e264]: 6 нед.
+                - generic [ref=e265]: +2 Architecture
+              - generic [ref=e266] [cursor=pointer]:
+                - img [ref=e268]
+                - generic [ref=e270]:
+                  - generic [ref=e271]: Менторство и обратная связь
+                  - generic [ref=e272]: 4 нед.
+                - generic [ref=e273]: +2 Менторинг
+              - generic [ref=e274] [cursor=pointer]:
+                - img [ref=e276]
+                - generic [ref=e278]:
+                  - generic [ref=e279]: Soft skills для тех-лидов
+                  - generic [ref=e280]: 3 нед.
+                - generic [ref=e281]: +1 Soft Skills
+              - button "Записаться на все" [ref=e282]
+              - link "Спросить Орбиту про этот трек" [ref=e283] [cursor=pointer]:
+                - /url: /chat?q=%D0%AF%20%D1%85%D0%BE%D1%87%D1%83%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D0%B5%D1%85-%D0%BB%D0%B8%D0%B4%C2%BB.%20%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9%20%D1%81%D0%B0%D0%BC%D1%8B%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20gap%20%D0%BF%D0%BE%20%D0%BD%D0%B0%D0%B2%D1%8B%D0%BA%D0%B0%D0%BC%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D0%B5%D0%B3%D0%BE%20%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%B5%D0%B5%20%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D1%8C%3F
+                - img [ref=e284]
+                - text: Спросить Орбиту про этот трек
+        - generic [ref=e286]:
+          - generic [ref=e288]:
+            - generic [ref=e289]: Сотрудники, которые прошли этот путь
+            - generic [ref=e290]: Готовые менторы под вашу траекторию
+          - generic [ref=e292]:
+            - generic [ref=e293]:
+              - generic [ref=e294]: АМ
+              - generic [ref=e295]:
+                - generic [ref=e296]: Анна Михайлова
+                - generic [ref=e297]: Тех-лид · Платформа
+            - generic [ref=e298]:
+              - img [ref=e299]
+              - text: Senior Backend → Тех-лид
+            - button "Запросить менторство" [ref=e303]:
+              - img [ref=e304]
+              - text: Запросить менторство
+  - button "Open Next.js Dev Tools" [ref=e312] [cursor=pointer]:
+    - img [ref=e313]

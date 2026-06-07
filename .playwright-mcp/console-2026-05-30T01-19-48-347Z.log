@@ -1,0 +1,59 @@
+[     126ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) @ http://localhost:3001/:0
+[     316ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[     674ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 1672728ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 1672784ms] [LOG] [Fast Refresh] done in 172ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 1913500ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 1913513ms] [LOG] [Fast Refresh] done in 120ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6759944ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6760180ms] [LOG] [Fast Refresh] done in 341ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6784990ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6785257ms] [LOG] [Fast Refresh] done in 357ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6785523ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6785607ms] [LOG] [Fast Refresh] done in 184ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6785735ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6785788ms] [LOG] [Fast Refresh] done in 155ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6786116ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 6786193ms] [LOG] [Fast Refresh] done in 178ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7852446ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JDldbManohZYCxWzv9HQG' failed:  @ http://localhost:3001/_next/static/chunks/0-w._next_dist_client_0wwf3zv._.js:13322
+[ 7853569ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JDldbManohZYCxWzv9HQG' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/0-w._next_dist_client_0wwf3zv._.js:13322
+[ 7854778ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7859100ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) @ http://localhost:3001/:0
+[ 7859174ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7859245ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7859369ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7859388ms] [LOG] [Fast Refresh] done in 120ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7870457ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7870694ms] [LOG] [Fast Refresh] done in 338ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7885312ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7885344ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7945361ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 7945446ms] [LOG] [Fast Refresh] done in 198ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8023757ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8024449ms] [LOG] [Fast Refresh] done in 796ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8158124ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8158138ms] [LOG] [Fast Refresh] done in 117ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8255500ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8256557ms] [LOG] [Fast Refresh] done in 1159ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8422447ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8423086ms] [LOG] [Fast Refresh] done in 740ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8432308ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8432641ms] [LOG] [Fast Refresh] done in 435ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8452785ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8453063ms] [LOG] [Fast Refresh] done in 378ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8773823ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8773855ms] [LOG] [Fast Refresh] done in 139ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8801600ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8803039ms] [LOG] [Fast Refresh] done in 1438ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8803143ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8803164ms] [LOG] [Fast Refresh] done in 121ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8827732ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8827774ms] [LOG] [Fast Refresh] done in 142ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8833483ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8833609ms] [LOG] [Fast Refresh] done in 227ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8836049ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8836166ms] [LOG] [Fast Refresh] done in 218ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8998929ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 8999120ms] [LOG] [Fast Refresh] done in 295ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 9040776ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[ 9040870ms] [LOG] [Fast Refresh] done in 198ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477

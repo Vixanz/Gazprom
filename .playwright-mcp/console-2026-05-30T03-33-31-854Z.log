@@ -1,0 +1,18 @@
+[    1265ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[    1334ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  134619ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  134632ms] [LOG] [Fast Refresh] done in 116ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  231993ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  233050ms] [LOG] [Fast Refresh] done in 1159ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  398940ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  399579ms] [LOG] [Fast Refresh] done in 740ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  408801ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  409134ms] [LOG] [Fast Refresh] done in 434ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  429279ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  429556ms] [LOG] [Fast Refresh] done in 379ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  750316ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  750349ms] [LOG] [Fast Refresh] done in 139ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  778093ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  779589ms] [LOG] [Fast Refresh] done in 1458ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  804225ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  804268ms] [LOG] [Fast Refresh] done in 145ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477

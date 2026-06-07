@@ -1,0 +1,274 @@
+/* === Орбита · Achievements / Orbit map === */
+
+.achv-hero {
+  background: linear-gradient(135deg, #0F1E33 0%, #003D7A 60%, #0055A4 100%);
+  border-radius: var(--gz-r-lg);
+  padding: var(--gz-s-32);
+  position: relative;
+  overflow: hidden;
+  color: white;
+  margin-bottom: var(--gz-s-24);
+  min-height: 480px;
+}
+.achv-hero__stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, rgba(255,255,255,0.7), transparent),
+    radial-gradient(1px 1px at 40% 70%, rgba(255,255,255,0.5), transparent),
+    radial-gradient(2px 2px at 60% 20%, rgba(255,255,255,0.6), transparent),
+    radial-gradient(1px 1px at 80% 50%, rgba(255,255,255,0.7), transparent),
+    radial-gradient(1px 1px at 10% 80%, rgba(255,255,255,0.5), transparent),
+    radial-gradient(2px 2px at 70% 90%, rgba(255,255,255,0.6), transparent),
+    radial-gradient(1px 1px at 30% 10%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1px 1px at 90% 30%, rgba(255,255,255,0.5), transparent);
+  pointer-events: none;
+}
+.achv-hero__info {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--gz-s-32);
+  align-items: center;
+}
+.achv-hero__title { font-size: 32px; line-height: 1.15; margin-bottom: 8px; }
+.achv-hero__desc { opacity: 0.85; max-width: 480px; line-height: 1.55; margin-bottom: var(--gz-s-16); }
+.achv-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gz-s-12);
+}
+.achv-stat {
+  background: var(--gz-white-10);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--gz-white-16);
+  border-radius: var(--gz-r-md);
+  padding: var(--gz-s-12) var(--gz-s-16);
+}
+.achv-stat__value { font-size: 24px; font-weight: var(--gz-fw-700); }
+.achv-stat__label { font-size: 11px; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.orbit-svg-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 420px;
+}
+.orbit-svg { width: 100%; height: 100%; max-width: 540px; }
+
+/* Орбиты */
+.orbit-path {
+  fill: none;
+  stroke: rgba(255,255,255,0.18);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+/* Планеты */
+.planet {
+  transform-box: fill-box;
+}
+.planet-group {
+  transform-origin: 270px 210px;
+  animation: planet-spin linear infinite;
+}
+.planet-group--1 { animation-duration: 30s; }
+.planet-group--2 { animation-duration: 45s; animation-direction: reverse; }
+.planet-group--3 { animation-duration: 60s; }
+.planet-group--4 { animation-duration: 75s; animation-direction: reverse; }
+@keyframes planet-spin {
+  to { transform: rotate(360deg); }
+}
+.planet-label {
+  fill: white;
+  font-size: 12px;
+  font-weight: var(--gz-fw-600);
+  text-anchor: middle;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.5));
+}
+.planet-glow { filter: drop-shadow(0 0 8px currentColor); }
+
+/* Солнце-ядро */
+.orbit-sun {
+  fill: url(#sun-grad);
+  filter: drop-shadow(0 0 24px rgba(255, 184, 0, 0.6));
+  animation: sun-pulse 4s ease-in-out infinite;
+}
+@keyframes sun-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+/* Ракета */
+.rocket-orbit {
+  transform-origin: 270px 210px;
+  animation: planet-spin 30s linear infinite;
+}
+.rocket-icon {
+  font-size: 22px;
+  transform-origin: center;
+}
+
+/* Прогресс до планеты */
+.next-planet {
+  background: var(--gz-white-10);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--gz-white-16);
+  border-radius: var(--gz-r-md);
+  padding: var(--gz-s-12) var(--gz-s-16);
+  margin-top: var(--gz-s-16);
+}
+.next-planet__head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  letter-spacing: 0.5px;
+}
+.next-planet__bar {
+  background: rgba(255,255,255,0.16);
+  height: 8px;
+  border-radius: var(--gz-r-pill);
+  margin-top: 6px;
+  overflow: hidden;
+}
+.next-planet__bar > div {
+  background: linear-gradient(90deg, #00B8D9, #FFFFFF);
+  height: 100%;
+  border-radius: var(--gz-r-pill);
+}
+
+/* === Badges grid === */
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: var(--gz-s-12);
+}
+.badge-tile {
+  background: var(--gz-card);
+  border: 1px solid var(--gz-line);
+  border-radius: var(--gz-r-md);
+  padding: var(--gz-s-16);
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--gz-dur-fast) var(--gz-ease-out);
+}
+.badge-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--gz-shadow-elevated);
+}
+.badge-tile__icon {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: var(--gz-grad-cyan);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin: 0 auto var(--gz-s-12);
+  position: relative;
+}
+.badge-tile__icon::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--gz-cyan);
+  opacity: 0.4;
+}
+.badge-tile--locked .badge-tile__icon {
+  background: var(--gz-ink-08);
+  color: var(--gz-muted);
+}
+.badge-tile--locked .badge-tile__icon::after { display: none; }
+.badge-tile--locked .badge-tile__name { color: var(--gz-muted); }
+.badge-tile__name { font-size: 12px; font-weight: var(--gz-fw-600); }
+
+/* === Leaderboard === */
+.leader-row {
+  display: grid;
+  grid-template-columns: 32px 1fr auto auto;
+  gap: var(--gz-s-12);
+  align-items: center;
+  padding: 10px var(--gz-s-12);
+  border-bottom: 1px solid var(--gz-line);
+}
+.leader-row:last-child { border: none; }
+.leader-row--current {
+  background: var(--gz-blue-08);
+  border-radius: var(--gz-r-sm);
+  border: 1px solid var(--gz-blue-12);
+}
+.leader-rank {
+  font-weight: var(--gz-fw-700);
+  color: var(--gz-muted);
+  text-align: center;
+  font-size: 14px;
+}
+.leader-rank--1 { color: var(--gz-warn); }
+.leader-row .avatar { background: var(--gz-grad-cyan); }
+.leader-name { font-weight: var(--gz-fw-600); font-size: var(--gz-fs-14); }
+.leader-xp {
+  font-weight: var(--gz-fw-700);
+  color: var(--gz-deep);
+  font-size: var(--gz-fs-14);
+}
+.leader-change {
+  font-size: 11px;
+  color: var(--gz-good);
+}
+.leader-change--down { color: var(--gz-bad); }
+.leader-change--same { color: var(--gz-muted); }
+
+/* === Rewards shop === */
+.rewards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--gz-s-12);
+}
+.reward-card {
+  background: var(--gz-card);
+  border: 1px solid var(--gz-line);
+  border-radius: var(--gz-r-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: all var(--gz-dur-fast) var(--gz-ease-out);
+}
+.reward-card:hover { transform: translateY(-2px); box-shadow: var(--gz-shadow-elevated); }
+.reward-card__cover {
+  aspect-ratio: 2 / 1;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 40px;
+  color: white;
+  position: relative;
+}
+.reward-card__cover::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.18), transparent 60%);
+}
+.reward-card__body { padding: var(--gz-s-12); }
+.reward-card__name { font-weight: var(--gz-fw-600); font-size: var(--gz-fs-14); margin-bottom: 6px; }
+.reward-card__price {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--gz-warn-12);
+  color: var(--gz-warn);
+  padding: 3px 8px;
+  border-radius: var(--gz-r-sm);
+  font-size: 12px;
+  font-weight: var(--gz-fw-700);
+}
+
+@media (max-width: 800px) {
+  .achv-hero__info { grid-template-columns: 1fr; }
+  .orbit-svg-wrap { height: 320px; }
+}

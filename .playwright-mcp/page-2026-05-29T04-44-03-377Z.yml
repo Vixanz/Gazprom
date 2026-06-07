@@ -1,0 +1,150 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: 🛰
+        - generic [ref=e6]:
+          - generic [ref=e7]: Орбита
+          - generic [ref=e8]: ИТ-кластер
+      - navigation [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: Рабочее место
+          - link "Главная" [ref=e12] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e13]
+            - generic [ref=e16]: Главная
+          - link "Чат с Орбитой AI" [ref=e17] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e18]
+            - generic [ref=e20]: Чат с Орбитой
+            - generic [ref=e21]: AI
+        - generic [ref=e22]:
+          - generic [ref=e23]: Развитие
+          - link "Карьера" [ref=e24] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e25]
+            - generic [ref=e29]: Карьера
+          - link "Менторы" [ref=e30] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e31]
+            - generic [ref=e35]: Менторы
+          - link "Магазин бонусов" [ref=e36] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e38]
+            - generic [ref=e42]: Магазин бонусов
+        - generic [ref=e43]:
+          - generic [ref=e44]: Управление
+          - link "Команда" [ref=e45] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e46]
+            - generic [ref=e51]: Команда
+      - generic [ref=e52]:
+        - generic [ref=e53]: ИП
+        - generic [ref=e54]:
+          - generic [ref=e55]: Иван Петров
+          - generic [ref=e56]: Senior · грейд 14
+        - link "Выйти" [ref=e57] [cursor=pointer]:
+          - /url: /
+          - img [ref=e58]
+    - main [ref=e61]:
+      - generic [ref=e62]:
+        - heading "Магазин бонусов" [level=1] [ref=e63]
+        - generic [ref=e64]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e65]
+          - generic [ref=e66]: ⌘K
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - button "Сотрудник" [ref=e69]
+            - button "Руководитель" [ref=e70]
+          - button [ref=e71]:
+            - img [ref=e72]
+          - generic [ref=e76]: ИП
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Магазин бонусов 🎁" [level=2] [ref=e79]
+          - paragraph [ref=e80]: Зарабатывайте XP за обучение и развитие, обменивайте на реальные плюшки
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: Ваш баланс
+            - generic [ref=e85]:
+              - img [ref=e86]
+              - text: 4 280
+              - generic [ref=e88]: XP
+            - generic [ref=e89]: "+120 за сегодня · #2 в команде по росту XP"
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - generic [ref=e92]: 🏆
+              - generic [ref=e93]:
+                - generic [ref=e94]: 8/12
+                - generic [ref=e95]: бейджей
+            - generic [ref=e96]:
+              - generic [ref=e97]: ⚡
+              - generic [ref=e98]:
+                - generic [ref=e99]: "12"
+                - generic [ref=e100]: дней подряд
+            - generic [ref=e101]:
+              - generic [ref=e102]: 🎯
+              - generic [ref=e103]:
+                - generic [ref=e104]: "3"
+                - generic [ref=e105]: награды этом квартале
+        - generic [ref=e106]:
+          - button "Магазин" [ref=e107]:
+            - img [ref=e108]
+            - text: Магазин
+          - button "Бейджи" [active] [ref=e113]:
+            - img [ref=e114]
+            - text: Бейджи
+          - button "Лидерборд" [ref=e117]:
+            - img [ref=e118]
+            - text: Лидерборд
+        - generic [ref=e277]:
+          - generic [ref=e278]: Открыто 8 из 12. Каждый бейдж даёт +150 XP при разблокировке.
+          - generic [ref=e279]:
+            - button "Первый PR" [ref=e280]:
+              - img [ref=e282]
+              - generic [ref=e286]: Первый PR
+            - button "Менторинг 1.0" [ref=e287]:
+              - img [ref=e289]
+              - generic [ref=e292]: Менторинг 1.0
+            - button "Архитектор" [ref=e293]:
+              - generic [ref=e294]:
+                - img [ref=e295]
+                - img [ref=e300]
+              - generic [ref=e303]: Архитектор
+            - button "Code Review Pro" [ref=e304]:
+              - img [ref=e306]
+              - generic [ref=e309]: Code Review Pro
+            - button "100 PR" [ref=e310]:
+              - img [ref=e312]
+              - generic [ref=e316]: 100 PR
+            - button "DevOps мастер" [ref=e317]:
+              - img [ref=e319]
+              - generic [ref=e322]: DevOps мастер
+            - button "Лектор" [ref=e323]:
+              - generic [ref=e324]:
+                - img [ref=e325]
+                - img [ref=e329]
+              - generic [ref=e332]: Лектор
+            - button "Тех. долг −50%" [ref=e333]:
+              - img [ref=e335]
+              - generic [ref=e338]: Тех. долг −50%
+            - button "Open Source" [ref=e339]:
+              - generic [ref=e340]:
+                - img [ref=e341]
+                - img [ref=e345]
+              - generic [ref=e348]: Open Source
+            - button "Security Champion" [ref=e349]:
+              - img [ref=e351]
+              - generic [ref=e354]: Security Champion
+            - button "1-on-1 ниндзя" [ref=e355]:
+              - img [ref=e357]
+              - generic [ref=e362]: 1-on-1 ниндзя
+            - button "Пилот SRE" [ref=e363]:
+              - generic [ref=e364]:
+                - img [ref=e365]
+                - img [ref=e371]
+              - generic [ref=e374]: Пилот SRE
+  - button "Open Next.js Dev Tools" [ref=e271] [cursor=pointer]:
+    - img [ref=e272]
+  - alert [ref=e275]

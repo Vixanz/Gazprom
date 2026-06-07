@@ -1,0 +1,411 @@
+[     215ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[     807ms] [LOG] [Fast Refresh] done in 694ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[     921ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[     964ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[    1112ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[    1159ms] [LOG] [Fast Refresh] done in 147ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  108627ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  108664ms] [LOG] [Fast Refresh] done in 144ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  551252ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  551277ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  554043ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  554075ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  557522ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  557531ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  558322ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  558330ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  637258ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  637355ms] [LOG] [Fast Refresh] done in 199ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  656916ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  657077ms] [LOG] [Fast Refresh] done in 235ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  726961ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  727229ms] [LOG] [Fast Refresh] done in 97ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  727349ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  727529ms] [LOG] [Fast Refresh] done in 288ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  751070ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  751349ms] [LOG] [Fast Refresh] done in 364ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  751620ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  751638ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  769727ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  769953ms] [LOG] [Fast Refresh] done in 201ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  770076ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  770085ms] [LOG] [Fast Refresh] done in 109ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  798939ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  799005ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:3318
+[  799106ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  799390ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:3318
+[  799492ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  799686ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:3318
+[  799920ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  799945ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  799955ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  799966ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  800009ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors:0
+[  800087ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._react-dom_075ibp4._.js:15305
+[  800133ms] Error: ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17)
+    at Object.getCompilationErrors (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/base-server.js:1753:26)
+[  800127ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  800130ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  800187ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  800245ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:240:17
+Expected '</', got ')'
+  238 |                     </div>
+  239 |                   </div>
+> 240 |                 ))}
+      |                 ^
+  241 |               </div>
+  242 |             </div>
+  243 |           </div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  800290ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  802630ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  802675ms] [LOG] [Fast Refresh] done in 98ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  802797ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  802990ms] [LOG] [Fast Refresh] done in 294ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  803250ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  803263ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  807522ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  807551ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  807561ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  807570ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  807590ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  807593ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors:0
+[  807620ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._react-dom_075ibp4._.js:15305
+[  807630ms] Error: ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:287:19
+Expected '</', got 'jsx text'
+  285 |                 </span>
+  286 |               </div>
+> 287 |             </div>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 288 |
+      | ^
+> 289 |             {/* Capsule */}
+      | ^^^^^^^^^^^^
+  290 |             <div className="bg-white rounded-xl p-5 border border-[var(--gz-line)] shadow...
+  291 |               <div className="mb-3">
+  292 |                 <div className="text-base font-bold">Заправка дня</div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:287:19)
+    at Object.getCompilationErrors (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/base-server.js:1753:26)
+[  807630ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  807631ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:287:19
+Expected '</', got 'jsx text'
+  285 |                 </span>
+  286 |               </div>
+> 287 |             </div>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 288 |
+      | ^
+> 289 |             {/* Capsule */}
+      | ^^^^^^^^^^^^
+  290 |             <div className="bg-white rounded-xl p-5 border border-[var(--gz-line)] shadow...
+  291 |               <div className="mb-3">
+  292 |                 <div className="text-base font-bold">Заправка дня</div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  807632ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:287:19
+Expected '</', got 'jsx text'
+  285 |                 </span>
+  286 |               </div>
+> 287 |             </div>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 288 |
+      | ^
+> 289 |             {/* Capsule */}
+      | ^^^^^^^^^^^^
+  290 |             <div className="bg-white rounded-xl p-5 border border-[var(--gz-line)] shadow...
+  291 |               <div className="mb-3">
+  292 |                 <div className="text-base font-bold">Заправка дня</div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  807671ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx:287:19
+Expected '</', got 'jsx text'
+  285 |                 </span>
+  286 |               </div>
+> 287 |             </div>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 288 |
+      | ^
+> 289 |             {/* Capsule */}
+      | ^^^^^^^^^^^^
+  290 |             <div className="bg-white rounded-xl p-5 border border-[var(--gz-line)] shadow...
+  291 |               <div className="mb-3">
+  292 |                 <div className="text-base font-bold">Заправка дня</div>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/dashboard/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  807756ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  810480ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  810603ms] [LOG] [Fast Refresh] done in 36ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  810787ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  810807ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  843848ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  843877ms] [LOG] [Fast Refresh] done in 54ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  850264ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  850290ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  856339ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  856367ms] [LOG] [Fast Refresh] done in 27ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  859095ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  859121ms] [LOG] [Fast Refresh] done in 29ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  885281ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  885314ms] [LOG] [Fast Refresh] done in 54ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  887686ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  887728ms] [LOG] [Fast Refresh] done in 45ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  889623ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  889661ms] [LOG] [Fast Refresh] done in 39ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  897929ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  897973ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  897994ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  898028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  898055ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors?_rsc=0b2ULCqpJbU1sCVz:0
+[  898059ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/mentors:0
+[  898090ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._react-dom_075ibp4._.js:15305
+[  898116ms] Error: ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx:308:7
+Expression expected
+  306 |         </div>
+  307 |       </div>
+> 308 |     </>
+      |       ^
+  309 |   );
+  310 | }
+  311 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx:308:7)
+    at Object.getCompilationErrors (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/amvrluck/Documents/gazprom/orbita-next/node_modules/next/dist/server/base-server.js:1753:26)
+[  898103ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  898121ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx:308:7
+Expression expected
+  306 |         </div>
+  307 |       </div>
+> 308 |     </>
+      |       ^
+  309 |   );
+  310 | }
+  311 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  898155ms] [ERROR] ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx:308:7
+Expression expected
+  306 |         </div>
+  307 |       </div>
+> 308 |     </>
+      |       ^
+  309 |   );
+  310 | }
+  311 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Client Component Browser]
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Client Component SSR]
+    ./Documents/gazprom/orbita-next/app/(app)/manager/page.tsx [Server Component] @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1945
+[  898219ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  899414ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  899602ms] [LOG] [Fast Refresh] done in 91ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_06u1e_m._.js:1226
+[  899908ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  899921ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  912812ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477
+[  912832ms] [LOG] [Fast Refresh] done in 85ms @ http://localhost:3001/_next/static/chunks/0-w._next_dist_07k72nt._.js:2477

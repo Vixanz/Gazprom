@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>🎤 Сценарий питча «Орбита» · HSCC × Газпром Нефть</title>
+<style>
+  :root {
+    --gz-blue:   #0055A4;
+    --gz-deep:   #003D7A;
+    --gz-cyan:   #00B8D9;
+    --gz-bg:     #F4F6FA;
+    --gz-card:   #FFFFFF;
+    --gz-ink:    #0F1E33;
+    --gz-muted:  #5B6B85;
+    --gz-line:   #E3E8F1;
+    --gz-good:   #1B9F6A;
+    --gz-warn:   #E07A1A;
+    --gz-bad:    #D14343;
+    --gz-purple: #7B61FF;
+    --gz-rose:   #E91E63;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: var(--gz-ink);
+    background: var(--gz-bg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== HEADER ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--gz-deep) 0%, var(--gz-blue) 60%, var(--gz-cyan) 130%);
+    color: white;
+    padding: 56px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,184,217,0.4), transparent 70%);
+    filter: blur(40px);
+  }
+  .hero-content { position: relative; z-index: 1; }
+  .hero h1 {
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+  }
+  .hero p {
+    font-size: 18px;
+    opacity: 0.9;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .hero-meta {
+    margin-top: 24px;
+    display: inline-flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .hero-meta span {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* ===== TEAM CARDS ===== */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .team-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px 12px;
+    text-align: center;
+    border-top: 4px solid;
+    box-shadow: 0 1px 2px rgba(15,30,51,0.06);
+  }
+  .team-card__role {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+  .team-card__job {
+    font-size: 12px;
+    color: var(--gz-muted);
+  }
+  .team-card__slides {
+    margin-top: 8px;
+    font-size: 11px;
+    color: var(--gz-deep);
+    background: var(--gz-bg);
+    padding: 4px 8px;
+    border-radius: 6px;
+    display: inline-block;
+  }
+
+  /* Color codes for speakers */
+  .clr-cap   { color: var(--gz-blue);   border-color: var(--gz-blue); }
+  .clr-tech  { color: var(--gz-purple); border-color: var(--gz-purple); }
+  .clr-des   { color: var(--gz-rose);   border-color: var(--gz-rose); }
+  .clr-ana   { color: var(--gz-cyan);   border-color: var(--gz-cyan); }
+  .clr-fin   { color: var(--gz-good);   border-color: var(--gz-good); }
+
+  .bg-cap  { background: rgba(0,85,164,0.10);    color: var(--gz-blue); }
+  .bg-tech { background: rgba(123,97,255,0.12);  color: var(--gz-purple); }
+  .bg-des  { background: rgba(233,30,99,0.10);   color: var(--gz-rose); }
+  .bg-ana  { background: rgba(0,184,217,0.15);   color: var(--gz-deep); }
+  .bg-fin  { background: rgba(27,159,106,0.12);  color: var(--gz-good); }
+
+  /* ===== SLIDE CARDS ===== */
+  .slide-card {
+    background: white;
+    border-radius: 16px;
+    margin-bottom: 28px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(15,30,51,0.06);
+    border: 1px solid var(--gz-line);
+  }
+
+  .slide-head {
+    padding: 20px 28px;
+    background: linear-gradient(135deg, var(--gz-bg), white);
+    border-bottom: 1px solid var(--gz-line);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .slide-num {
+    background: var(--gz-deep);
+    color: white;
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  .slide-title-block { flex: 1; min-width: 200px; }
+  .slide-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--gz-deep);
+    line-height: 1.2;
+  }
+  .slide-sub {
+    font-size: 13px;
+    color: var(--gz-muted);
+    margin-top: 2px;
+  }
+  .slide-meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .speaker-badge {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .time-badge {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--gz-ink);
+    color: white;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .slide-body {
+    padding: 24px 28px;
+  }
+
+  /* Section blocks within slide */
+  .sect {
+    margin-bottom: 22px;
+  }
+  .sect:last-child { margin-bottom: 0; }
+  .sect-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--gz-deep);
+    margin-bottom: 10px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--gz-bg);
+  }
+  .sect-title.speech { background: rgba(0,85,164,0.10); color: var(--gz-blue); }
+  .sect-title.show   { background: rgba(0,184,217,0.15); color: var(--gz-deep); }
+  .sect-title.hook   { background: rgba(224,122,26,0.12); color: var(--gz-warn); }
+  .sect-title.qa     { background: rgba(123,97,255,0.12); color: var(--gz-purple); }
+  .sect-title.note   { background: rgba(209,67,67,0.10); color: var(--gz-bad); }
+
+  .speech-text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--gz-ink);
+    background: linear-gradient(135deg, #FFFEF5, white);
+    border-left: 4px solid var(--gz-warn);
+    padding: 18px 22px;
+    border-radius: 0 12px 12px 0;
+    font-style: normal;
+  }
+  .speech-text strong { font-weight: 700; color: var(--gz-deep); }
+  .speech-text em { color: var(--gz-muted); font-style: italic; }
+  .speech-text p + p { margin-top: 12px; }
+
+  .show-list, .qa-list {
+    list-style: none;
+    padding: 0;
+  }
+  .show-list li, .qa-list li {
+    padding: 8px 14px 8px 32px;
+    position: relative;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+    border-radius: 8px;
+  }
+  .show-list li {
+    background: var(--gz-bg);
+  }
+  .show-list li::before {
+    content: '👉';
+    position: absolute;
+    left: 10px;
+    top: 8px;
+  }
+  .qa-list li {
+    background: rgba(123,97,255,0.06);
+    border-left: 3px solid var(--gz-purple);
+    padding-left: 16px;
+  }
+  .qa-list li::before { content: none; }
+  .qa-q {
+    display: block;
+    font-weight: 700;
+    color: var(--gz-deep);
+    margin-bottom: 4px;
+    font-size: 13px;
+  }
+  .qa-q::before { content: '❓ '; }
+  .qa-a {
+    color: var(--gz-ink);
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .qa-a::before { content: '→ '; color: var(--gz-purple); font-weight: 700; }
+
+  .hook-block {
+    background: linear-gradient(135deg, #FFF8F0, white);
+    border-left: 4px solid var(--gz-warn);
+    padding: 12px 18px;
+    border-radius: 0 10px 10px 0;
+    font-size: 14px;
+  }
+  .hook-block strong { color: var(--gz-warn); }
+
+  /* ===== TIMING TABLE ===== */
+  .timing-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 28px;
+    border: 1px solid var(--gz-line);
+  }
+  .timing-card h2 {
+    font-size: 22px;
+    color: var(--gz-deep);
+    margin-bottom: 16px;
+  }
+  table.timing {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  table.timing th {
+    background: var(--gz-deep);
+    color: white;
+    padding: 10px 12px;
+    font-size: 13px;
+    text-align: left;
+  }
+  table.timing td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--gz-line);
+    font-size: 14px;
+  }
+  table.timing tr:nth-child(even) td { background: var(--gz-bg); }
+  table.timing tr.total td {
+    font-weight: 800;
+    background: rgba(0,85,164,0.10);
+    color: var(--gz-deep);
+    border-bottom: none;
+  }
+  .speaker-tag {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  /* ===== CHECKLIST ===== */
+  .checklist {
+    background: white;
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 28px;
+    border-left: 5px solid var(--gz-good);
+  }
+  .checklist h2 {
+    color: var(--gz-good);
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+  .checklist ul {
+    list-style: none;
+    padding: 0;
+  }
+  .checklist li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    font-size: 14px;
+    border-bottom: 1px dashed var(--gz-line);
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .checklist li::before {
+    content: '☐';
+    position: absolute;
+    left: 0;
+    color: var(--gz-good);
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  /* ===== UNIVERSAL Q&A ===== */
+  .univ-qa {
+    background: linear-gradient(135deg, #F5F0FF, white);
+    border-radius: 16px;
+    padding: 24px 28px;
+    border-left: 5px solid var(--gz-purple);
+    margin-bottom: 28px;
+  }
+  .univ-qa h2 {
+    color: var(--gz-purple);
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  /* ===== NAVIGATION ===== */
+  .toc {
+    position: sticky;
+    top: 16px;
+    z-index: 50;
+    background: white;
+    border: 1px solid var(--gz-line);
+    border-radius: 999px;
+    padding: 8px 12px;
+    margin: -20px auto 30px;
+    max-width: max-content;
+    box-shadow: 0 4px 16px rgba(15,30,51,0.10);
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .toc a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    text-decoration: none;
+    color: var(--gz-muted);
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.15s;
+  }
+  .toc a:hover {
+    background: var(--gz-blue);
+    color: white;
+  }
+
+  /* ===== PRINT ===== */
+  @media print {
+    body { background: white; }
+    .hero { padding: 32px; }
+    .toc { display: none; }
+    .slide-card, .timing-card, .checklist, .univ-qa {
+      box-shadow: none;
+      page-break-inside: avoid;
+    }
+    main { max-width: 100%; padding: 16px; }
+  }
+
+  @media (max-width: 720px) {
+    .team-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 32px; }
+    .speech-text { font-size: 15px; padding: 14px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>🎤 Сценарий питча «Орбита»</h1>
+    <p>Финал HSCC × ИТ-кластер «Газпром Нефти». Готовый текст для каждого спикера: что говорить, что показывать, как отвечать на каверзные вопросы.</p>
+    <div class="hero-meta">
+      <span>👥 5 спикеров</span>
+      <span>🎯 10 слайдов</span>
+      <span>⏱ ~11 минут</span>
+      <span>📅 31.05.2026, 12:00 МСК</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ============ TEAM ============ -->
+<div class="team-grid">
+  <div class="team-card clr-cap">
+    <div class="team-card__role clr-cap">🧭 КАПИТАН</div>
+    <div class="team-card__job">Кодер · продукт</div>
+    <div class="team-card__slides">Слайды 1, 2, 8</div>
+  </div>
+  <div class="team-card clr-tech">
+    <div class="team-card__role clr-tech">⚙️ ТЕХНАРЬ</div>
+    <div class="team-card__job">Кодер · AI-слой</div>
+    <div class="team-card__slides">Слайд 7</div>
+  </div>
+  <div class="team-card clr-des">
+    <div class="team-card__role clr-des">🎨 ДИЗАЙНЕР</div>
+    <div class="team-card__job">UX · экраны</div>
+    <div class="team-card__slides">Слайды 6, 8</div>
+  </div>
+  <div class="team-card clr-ana">
+    <div class="team-card__role clr-ana">📊 АНАЛИТИК</div>
+    <div class="team-card__job">Рынок · gap</div>
+    <div class="team-card__slides">Слайды 4, 5</div>
+  </div>
+  <div class="team-card clr-fin">
+    <div class="team-card__role clr-fin">💰 ФИНАНСИСТ</div>
+    <div class="team-card__job">План · ROI</div>
+    <div class="team-card__slides">Слайды 9, 10</div>
+  </div>
+</div>
+
+<!-- ============ TOC ============ -->
+<nav class="toc">
+  <a href="#s1">1</a><a href="#s2">2</a><a href="#s3">3</a><a href="#s4">4</a><a href="#s5">5</a>
+  <a href="#s6">6</a><a href="#s7">7</a><a href="#s8">8</a><a href="#s9">9</a><a href="#s10">10</a>
+  <a href="#timing" style="background:var(--gz-deep);color:white;">⏱</a>
+  <a href="#checklist" style="background:var(--gz-good);color:white;">✓</a>
+</nav>
+
+<!-- ============ SLIDE 1 ============ -->
+<section class="slide-card" id="s1">
+  <div class="slide-head">
+    <div class="slide-num">1</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Титул</div>
+      <div class="slide-sub">Открытие · представление команды и проекта</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-cap">🧭 Капитан</span>
+      <span class="time-badge">0:30</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        «Добрый день, уважаемое жюри. Наша команда <strong>[НАЗВАНИЕ]</strong> представляет проект <strong>«Орбита»</strong> — корпоративную AI-экосистему для обучения и развития сотрудников ИТ-кластера «Газпром Нефти». За 10 минут мы покажем, какую проблему решаем, почему рынок не закрывает её, какое решение мы построили и сколько это стоит. У нас рабочий прототип — мы его покажем. Поехали».
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Просто заголовок и название</li>
+        <li>Уверенно произнести название проекта <strong>«Орбита»</strong> — оно будет звучать ещё 9 раз</li>
+        <li>Не задерживаться — переход к слайду 2</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title qa">❓ Возможные вопросы</div>
+      <ul class="qa-list">
+        <li>
+          <span class="qa-q">Почему «Орбита»?</span>
+          <span class="qa-a">Корпоративная орбита знаний — AI-агенты как спутники сотрудника. Метафора ложится и на геймификацию: карта развития — солнечная система с планетами-компетенциями.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 2 ============ -->
+<section class="slide-card" id="s2">
+  <div class="slide-head">
+    <div class="slide-num">2</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Executive Summary</div>
+      <div class="slide-sub">Один абзац + 4 ключевые цифры</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-cap">🧭 Капитан</span>
+      <span class="time-badge">1:00</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«Если коротко — мы строим не ещё одну LMS. Мы строим тонкий <strong>AI-слой над уже существующей Websoft HCM</strong>. Не заменяем, а соединяем то, что у вас уже есть: курсы, регламенты, грейды, KPI, календарь. И отдаём сотруднику одного умного помощника, который:</p>
+        <p>— отвечает по корп. базе знаний с цитатами,<br>
+        — подбирает курсы под цель карьеры по skill-графу,<br>
+        — планирует день с окнами под обучение,<br>
+        — и эскалирует сложный вопрос к живому ментору со смарт-резюме разговора.</p>
+        <p>Эффекты — четыре ключевые цифры на экране: минус 40% времени до компетентности у новичков, плюс 25% продуктивности на рутине, бесконечные AI-консультации вместо лимита в 5 платных, и срок окупаемости <strong>14 месяцев</strong> по нашей NPV-модели».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Указать на <strong>«AI-надстройка над Websoft»</strong> — это критично, проговорить</li>
+        <li>4 KPI в карточках — поочерёдно по 1-2 секунды на каждую</li>
+        <li>Финансовая цифра <strong>«14 месяцев»</strong> — самая важная, не пропускать</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title hook">🎯 Крючок</div>
+      <div class="hook-block">
+        <strong>«Информация находит человека, а не наоборот»</strong> — цитата из вашего же кейса. Жюри это узнает.
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title qa">❓ Возможные вопросы</div>
+      <ul class="qa-list">
+        <li>
+          <span class="qa-q">Почему не заменить Websoft?</span>
+          <span class="qa-a">Замена 5000 пользователей корп. HCM — это 2-3 года и риск остановки процессов. Надстройка через read-only API даёт эффект за 12 месяцев без рисков. Если Websoft когда-то заменят — Орбита переедет на новую базу.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 3 ============ -->
+<section class="slide-card" id="s3">
+  <div class="slide-head">
+    <div class="slide-num">3</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Команда</div>
+      <div class="slide-sub">Все по очереди представляются</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-cap">🧭 Все</span>
+      <span class="time-badge">0:30</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич (по очереди)</div>
+      <div class="speech-text">
+        <p><strong>Капитан:</strong> «Капитан команды, отвечаю за продуктовую стратегию и разработку прототипа».</p>
+        <p><strong>Технарь:</strong> «Разработка backend и AI-слоя».</p>
+        <p><strong>Дизайнер:</strong> «UX-исследование и весь дизайн платформы».</p>
+        <p><strong>Аналитик:</strong> «Анализ рынка и gap-анализ конкурентов».</p>
+        <p><strong>Финансист:</strong> «Финмодель и риски проекта».</p>
+        <p><strong>Капитан:</strong> «За 7 дней мы собрали концепцию, кликабельный прототип и эту презентацию. Передаю слово аналитику».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Каждый смотрит на жюри, когда говорит свою фразу</li>
+        <li>Не зачитывать слайд — он просто как опора</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 4 ============ -->
+<section class="slide-card" id="s4">
+  <div class="slide-head">
+    <div class="slide-num">4</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Проблема</div>
+      <div class="slide-sub">4 цитаты из кейса + 3 цифры боли</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-ana">📊 Аналитик</span>
+      <span class="time-badge">1:10</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«Кейс описывает четыре боли, и все они — про <strong>фрагментацию</strong>.</p>
+        <p>Анна — HR-директор — говорит: десятки курсов, специалисты теряют время на выбор.<br>
+        Мария — тимлид разработки — не видит целостной картины прогресса новичков.<br>
+        Алексей — директор цифровой трансформации — собирает карьерные треки <strong>вручную</strong> из KPI, 360-оценок и грейдов.<br>
+        Ольга — кибербез — говорит, что простой вопрос требует проверки трёх каналов.</p>
+        <p>Это не проблема "нет курсов". Это проблема "знание не находит человека".</p>
+        <p>Что подтверждают данные:<br>
+        — Онбординг в среднем 21 день вместо целевых 14.<br>
+        — 5 платных консультаций в год <strong>исчерпываются</strong> — это вы сами сказали в Q&A.<br>
+        — В IT-сфере <strong>половина компетенций устаревает за 2.5 года</strong> — без непрерывного обучения это критично».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Поочерёдно тыкать в 4 цитаты из кейса</li>
+        <li>Подчеркнуть <strong>3 цифры боли</strong> внизу — особенно про «5 платных консультаций»</li>
+        <li>Это валидация — мы внимательно слушали Q&A</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title hook">🎯 Крючок</div>
+      <div class="hook-block">
+        <strong>«5 платных консультаций»</strong> — Q&A валидировано, жюри это запомнит.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 5 ============ -->
+<section class="slide-card" id="s5">
+  <div class="slide-head">
+    <div class="slide-num">5</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Рынок и Gap-анализ</div>
+      <div class="slide-sub">$94B HR Tech · 11 конкурентов · наша ниша</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-ana">📊 Аналитик</span>
+      <span class="time-badge">1:10</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«Мировой рынок HR Tech — <strong>94 миллиарда долларов</strong>. AI-ассистенты — отдельный сегмент с ростом 44.5% в год до 21 миллиарда к 2030. При этом <strong>79% сотрудников</strong> говорят, что их обучение <strong>не персональное</strong> — это главный неудовлетворённый запрос.</p>
+        <p>Мы рассмотрели 11 конкурентов — на слайде ключевые семь. У каждого закрыт какой-то один контур: Cornerstone — AI-обучение, SAP SuccessFactors — карьера, Workday — навыки, Websoft — российский HCM.</p>
+        <p>Но <strong>никто не закрывает все пять контуров одновременно в защищённом on-prem периметре под 152-ФЗ</strong>. Зарубежные — не in-Russia. Российские — без agentic AI.</p>
+        <p>Это и есть наша ниша: собрать лучшие практики LMS, LXP, HCM и коммуникаций в <strong>специализированную AI-экосистему для ИТ-кластера</strong>».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>3 KPI верхней строки прочитать вслух</li>
+        <li>В таблице — провести пальцем по <strong>последней строке (Орбита)</strong> — единственная с пятью галочками</li>
+        <li>Зелёная плашка внизу — ключевой вывод</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title qa">❓ Возможные вопросы</div>
+      <ul class="qa-list">
+        <li>
+          <span class="qa-q">Почему не доработать Websoft?</span>
+          <span class="qa-a">Websoft — отличный HCM, но он не agentic-first. AI-слой требует другого UX, другого стека LLM, другого подхода к данным. Дешевле построить надстройку. Кстати, Cornerstone и Docebo тоже идут по этому пути — слой агентов над собственной платформой.</span>
+        </li>
+        <li>
+          <span class="qa-q">$94 млрд — глобальный, а нам сколько?</span>
+          <span class="qa-a">Российский HR Tech — ~3% мирового, т.е. ~2.8 млрд $. Внутренний бюджет на T&D в крупных корпорациях РФ — 0.5–2% от ФОТ.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 6 ============ -->
+<section class="slide-card" id="s6">
+  <div class="slide-head">
+    <div class="slide-num">6</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Концепция «Орбиты»</div>
+      <div class="slide-sub">Что строим + 6 wow-фич</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-des">🎨 Дизайнер</span>
+      <span class="time-badge">1:30</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«Что строим. Один абзац: сотрудник видит <strong>одного помощника</strong> в углу экрана. Как Telegram-бот. Под капотом — 6 специализированных AI-агентов, но пользователь видит <strong>один интерфейс</strong>. Это принципиально важно — мы не показываем сотруднику зоопарк роботов.</p>
+        <p>Что отличает нас от Cornerstone и Docebo. Шесть вещей — назову три ключевые:</p>
+        <p><strong>Первое — карьерный симулятор.</strong> Выбираешь целевую роль — граф навыков <strong>перерисовывается</strong>. Видишь gap, время до цели, и — критично — сотрудников, которые уже прошли этот путь. Это готовые менторы. Это объединение skill graph и people graph.</p>
+        <p><strong>Второе — peer expertise, "учу-учусь".</strong> AI детектит, что Иван закрыл 12 задач по Kafka. Предлагает быть <strong>ситуативным экспертом</strong> 30 минут в неделю — за XP. Решает Q&A-боль "консультанты не знают всех курсов, идут к коллегам".</p>
+        <p><strong>Третье — метрики "до/после"</strong> обучения. Жюри прямо в Q&A это просили: baseline до курса, через 30 и 90 дней — фактический ROI обучения.</p>
+        <p>Это не косметика. Этого нет ни у Cornerstone, ни у Docebo "из коробки"».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>На каждой из 6 wow-фич — задерживаться по 5-7 сек</li>
+        <li>Подчеркнуть три ключевые (1, 3, 5) если время поджимает</li>
+        <li>Можно тыкнуть курсором в каждую карточку</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title hook">🎯 Крючок</div>
+      <div class="hook-block">
+        <strong>«Один помощник, 6 агентов под капотом»</strong> — простота для пользователя, мощь для бэкенда.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 7 ============ -->
+<section class="slide-card" id="s7">
+  <div class="slide-head">
+    <div class="slide-num">7</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Архитектура AI-слоя</div>
+      <div class="slide-sub">5 слоёв + стек on-prem + безопасность</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-tech">⚙️ Технарь</span>
+      <span class="time-badge">1:30</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«Архитектура — пять слоёв.</p>
+        <p>На верху — UX. Один чат и три дашборда.</p>
+        <p>Под ним — <strong>оркестратор на LangGraph</strong>. Это state machine, не просто роутер. Каждый запрос имеет audit trail и HITL-чекпоинты. Если LLM не уверен — оркестратор останавливается и эскалирует человеку. Это важно для жюри, в котором есть LLM-специалист — мы не строим "обёртку над ChatGPT".</p>
+        <p>Под оркестратором — <strong>6 агентов</strong>. Каждый со своей зоной ответственности и собственным промпт-шаблоном.</p>
+        <p>Ядро системы — <strong>skill ontology graph в Neo4j</strong>. Узлы: сотрудник, роль, скилл, курс, тикет, документ, ментор. Без этого графа агенты не работают — это фундамент персонализации.</p>
+        <p>Снизу — <strong>Hybrid RAG на Qdrant + bge-m3</strong> для эмбеддингов. Hybrid — значит keyword + semantic + vector одновременно. Это сегодня production-baseline в enterprise RAG.</p>
+        <p>Стек — <strong>только из whitelist кейса</strong>: T-pro 2.0 от Т-Банка как основная reasoning-модель, qwen2.5-coder для код-задач, bge-m3 для эмбеддингов. Всё <strong>on-prem</strong>: GPU A100 в контуре, никаких внешних API, <strong>152-ФЗ соблюдается полностью</strong>.</p>
+        <p>RBAC — агент видит <strong>только то, что видит сотрудник</strong>. Anti-hallucination — обязательные цитаты из источников. Если ответ без цитаты — он помечается как "мнение модели"».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Палец по архитектурной схеме сверху вниз</li>
+        <li>Подчеркнуть <strong>«из whitelist кейса»</strong> в таблице справа — мы прочитали ТЗ</li>
+        <li>Зелёная плашка — это для LLM-спеца жюри</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title qa">❓ Вопросы LLM-спеца жюри (готовиться отдельно)</div>
+      <ul class="qa-list">
+        <li>
+          <span class="qa-q">Почему T-pro 2.0 а не GigaChat?</span>
+          <span class="qa-a">T-pro открытая, можно дообучать на корп. данных. GigaChat — закрытая API. Нам нужен on-prem reasoning. GigaChat — в резерве на случай downtime локальных GPU.</span>
+        </li>
+        <li>
+          <span class="qa-q">Как боретесь с prompt injection?</span>
+          <span class="qa-a">Input guardrails + LLM-judge на каждый выход + RAG-источники с проверенными доменами. Внешние пользователи к LLM не имеют доступа — только сотрудники через корп. SSO.</span>
+        </li>
+        <li>
+          <span class="qa-q">Стоимость inference?</span>
+          <span class="qa-a">T-pro 32B в Q8 на A100 — около 30 токенов/сек. При 5000 сотрудниках с 10 запросами в день — нужно 2 A100. Это уже в CAPEX.</span>
+        </li>
+        <li>
+          <span class="qa-q">Векторная база — почему Qdrant?</span>
+          <span class="qa-a">Open source, on-prem, Apache 2.0. Performance сопоставим с Pinecone. Альтернатива — pgvector если хотим минимум сервисов.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 8 ============ -->
+<section class="slide-card" id="s8">
+  <div class="slide-head">
+    <div class="slide-num">8</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Прототип</div>
+      <div class="slide-sub">Живое демо 7 экранов на Next.js</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-cap">🧭 Капитан</span>
+      <span class="speaker-badge bg-des">🎨 Дизайнер</span>
+      <span class="time-badge">1:30</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич (Капитан показывает, Дизайнер комментирует)</div>
+      <div class="speech-text">
+        <p><strong>Капитан:</strong> «У нас рабочий прототип на Next.js — 7 кликабельных экранов. Я покажу, дизайнер прокомментирует.</p>
+        <p><em>[Открываем localhost:3001 или скриншоты]</em></p>
+        <p>Дашборд сотрудника — KPI с анимированными счётчиками, план дня от ИИ, мини-карта орбиты.</p>
+        <p>Чат с Орбитой — пишу "Я Senior Backend, хочу стать тех-лидом". AI отвечает с <strong>цитатами из регламентов</strong> — это RAG в действии. И — критично — даёт кнопку <strong>"Открыть карьерный симулятор"</strong>.</p>
+        <p>Кликаю — skill-граф. Меняю целевую роль на "Архитектора" — <strong>граф перерисовывается</strong>. Видны gap'ы, рекомендованные курсы, и <strong>3 сотрудника, прошедшие этот путь</strong> — готовые менторы.</p>
+        <p>Возвращаюсь в чат — "Конфликт с коллегой". AI отвечает + кнопка <strong>"Эскалировать к ментору"</strong>. Кликаю — модалка с <strong>авто-резюме разговора от ИИ</strong> и тремя матченными менторами с процентом совпадения. Это — наш ответ на Q&A-боль "консультанты не знают всех курсов".</p>
+        <p>Переключаю роль на руководителя — заявки на курсы с <strong>AI-обоснованием каждой</strong>, апрув одной кнопкой, heatmap команды 5×8 и график "до/после".</p>
+        <p>Финал — магазин бонусов: 6 наград. 88.9% наших респондентов в опросе сказали, что <strong>бонусы будут уместны</strong>».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>ЛУЧШЕ всего — живое демо в браузере (localhost:3001 или Vercel-ссылка)</li>
+        <li>Если демо упадёт — переключиться на скриншоты на слайде</li>
+        <li>Подчеркнуть: <strong>прототип не картинка, он работает</strong> — это критерий 3 (степень проработки)</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title note">⚠️ План Б — если демо упало</div>
+      <div class="hook-block" style="border-left-color:var(--gz-bad);background:#FFF0F0;">
+        Спокойно: «Подключение временно недоступно, покажу скриншоты». Жюри это нормально воспримет, если есть подготовленный план B.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 9 ============ -->
+<section class="slide-card" id="s9">
+  <div class="slide-head">
+    <div class="slide-num">9</div>
+    <div class="slide-title-block">
+      <div class="slide-title">План внедрения + риски</div>
+      <div class="slide-sub">Gantt 4 фазы + 8 рисков с митигацией</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-fin">💰 Финансист</span>
+      <span class="time-badge">1:10</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«План на 12 месяцев — четыре фазы:</p>
+        <p><strong>MVP</strong> за 3 месяца — три ключевых агента и интеграция с Websoft в дев-контуре.<br>
+        <strong>Пилот</strong> 50 сотрудников Backend ещё 3 месяца — все 6 агентов работают, собираем метрики до/после.<br>
+        <strong>Раскат</strong> на 5000 сотрудников за 4 месяца — геймификация, магазин, обучение HR.<br>
+        <strong>Масштаб</strong> на другие направления Газпром Нефти и fine-tuning T-pro — последние 2 месяца.</p>
+        <p>Мы детально проработали <strong>8 рисков с приоритетом</strong>. Три HIGH:<br>
+        — Низкое adoption — митигация: геймификация, амбассадоры, обучение руководителей.<br>
+        — Утечка ПДн — DPO, пентесты, DLP-мониторинг, анонимизация данных для обучения AI.<br>
+        — Точность AI — human-in-the-loop, A/B-тесты, итеративное дообучение на пилоте.</p>
+        <p>Три MEDIUM — про интеграции, сопротивление HR, масштабирование. Два LOW — кадры и негатив про "детский сад" в геймификации.</p>
+        <p>Каждому риску — конкретная митигация на слайде».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Gantt — провести пальцем по 4 фазам</li>
+        <li>Таблица рисков — задержаться на 3 HIGH, проговорить митигацию</li>
+        <li>MEDIUM и LOW — пробежать списком</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title qa">❓ Возможные вопросы</div>
+      <ul class="qa-list">
+        <li>
+          <span class="qa-q">Что если adoption всё-таки низкое?</span>
+          <span class="qa-a">KPI у руководителей — % сотрудников, использующих платформу. Это переводит вопрос из IT в HR-управление.</span>
+        </li>
+        <li>
+          <span class="qa-q">За 3 месяца MVP реально?</span>
+          <span class="qa-a">MVP — это 3 агента и базовый UX. На прототипе у нас этого почти достаточно за 7 дней. С полным контуром безопасности и интеграциями — 3 месяца реалистичны.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 10 ============ -->
+<section class="slide-card" id="s10">
+  <div class="slide-head">
+    <div class="slide-num">10</div>
+    <div class="slide-title-block">
+      <div class="slide-title">Финансовая модель и ROI</div>
+      <div class="slide-sub">CAPEX 49M ₽ · OPEX 11.2M ₽/мес · окуп. 14 мес</div>
+    </div>
+    <div class="slide-meta">
+      <span class="speaker-badge bg-fin">💰 Финансист</span>
+      <span class="time-badge">1:10</span>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="sect">
+      <div class="sect-title speech">🎤 Спич</div>
+      <div class="speech-text">
+        <p>«Финмодель — слева CAPEX, справа эффект и срок окупаемости.</p>
+        <p><strong>CAPEX 49 миллионов рублей</strong>. Основные статьи: AI-агенты 18, инфраструктура с серверами и DLP — 22, интеграции 8, разработка 5 обучающих игр — 6, пилот — 3.</p>
+        <p><strong>OPEX 11.2 миллиона в месяц</strong> после запуска — ФОТ команды, сопровождение серверов и интеграций, бонусы, маркетинг, резерв на непредвиденные.</p>
+        <p>Эффект — справа. Четыре статьи дают <strong>86 миллионов экономии в год 2</strong>:<br>
+        — Минус 40% времени на онбординг — 8.4 миллиона.<br>
+        — Плюс 20% продуктивности на рутине у 5000 сотрудников — это 42 миллиона.<br>
+        — Снижение текучести на 2 процентных пункта — 30 миллионов экономии на найме.<br>
+        — Бесконечные AI-консультации вместо платных — 6 миллионов.</p>
+        <p><strong>Срок окупаемости по NPV-модели — 14 месяцев</strong> при ставке дисконтирования 48%. Срок жизни решения — 5 лет минимум.</p>
+        <p>Кликабельная ссылка на детальную смету в Excel — прямо в слайде.</p>
+        <p>Бонус: мы провели опрос среди потенциальных пользователей — 18 респондентов. <strong>88.9% видят улучшение качества работы</strong> с платформой. <strong>94.4% поддерживают</strong> бонусную программу. То есть гипотеза adoption — валидирована не только нашим энтузиазмом.</p>
+        <p>Спасибо за внимание. Готовы к вопросам».</p>
+      </div>
+    </div>
+    <div class="sect">
+      <div class="sect-title show">👁 Что показывать</div>
+      <ul class="show-list">
+        <li>Левая таблица CAPEX — прочитать ИТОГО</li>
+        <li>Правая таблица — задержаться на «+20% продуктивности — 42 миллиона»</li>
+        <li>Большая цифра <strong>14 месяцев</strong> — выделить голосом</li>
+        <li>Опрос внизу — проговорить как валидацию</li>
+      </ul>
+    </div>
+    <div class="sect">
+      <div class="sect-title qa">❓ Возможные вопросы</div>
+      <ul class="qa-list">
+        <li>
+          <span class="qa-q">Почему ставка дисконтирования 48%?</span>
+          <span class="qa-a">Корпоративная норма доходности для венчурных IT-проектов в нашей модели. Для классических — 15-20%. При классической ставке окупаемость — 9-10 месяцев.</span>
+        </li>
+        <li>
+          <span class="qa-q">Откуда +20% продуктивности?</span>
+          <span class="qa-a">Бенчмарк рынка AI-ассистентов из вашего же кейса, страница 5. Microsoft и SAP в кейс-стади показывают 20-25%. Мы взяли консервативную нижнюю оценку.</span>
+        </li>
+        <li>
+          <span class="qa-q">18 респондентов — мало</span>
+          <span class="qa-a">Согласны, это пилотная валидация. На фазе MVP — расширенный опрос на 200+ сотрудников Газпром Нефти через HR.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMING ============ -->
+<div class="timing-card" id="timing">
+  <h2>⏱ Тайминг по слайдам</h2>
+  <table class="timing">
+    <tr>
+      <th>#</th>
+      <th>Слайд</th>
+      <th>Спикер</th>
+      <th>Время</th>
+    </tr>
+    <tr><td>1</td><td>Титул</td><td><span class="speaker-tag bg-cap">🧭 Капитан</span></td><td>0:30</td></tr>
+    <tr><td>2</td><td>Exec Summary</td><td><span class="speaker-tag bg-cap">🧭 Капитан</span></td><td>1:00</td></tr>
+    <tr><td>3</td><td>Команда</td><td><span class="speaker-tag bg-cap">🧭 Все</span></td><td>0:30</td></tr>
+    <tr><td>4</td><td>Проблема</td><td><span class="speaker-tag bg-ana">📊 Аналитик</span></td><td>1:10</td></tr>
+    <tr><td>5</td><td>Рынок и Gap</td><td><span class="speaker-tag bg-ana">📊 Аналитик</span></td><td>1:10</td></tr>
+    <tr><td>6</td><td>Концепция</td><td><span class="speaker-tag bg-des">🎨 Дизайнер</span></td><td>1:30</td></tr>
+    <tr><td>7</td><td>Архитектура</td><td><span class="speaker-tag bg-tech">⚙️ Технарь</span></td><td>1:30</td></tr>
+    <tr><td>8</td><td>Прототип</td><td><span class="speaker-tag bg-cap">🧭 Кап.</span> + <span class="speaker-tag bg-des">🎨 Диз.</span></td><td>1:30</td></tr>
+    <tr><td>9</td><td>План + риски</td><td><span class="speaker-tag bg-fin">💰 Финансист</span></td><td>1:10</td></tr>
+    <tr><td>10</td><td>Финмодель</td><td><span class="speaker-tag bg-fin">💰 Финансист</span></td><td>1:10</td></tr>
+    <tr class="total"><td></td><td>ИТОГО</td><td>5 спикеров</td><td>~11:10</td></tr>
+  </table>
+  <div style="margin-top:16px;font-size:13px;color:var(--gz-muted);line-height:1.6;">
+    <p>📍 <strong>Если регламент 7 минут:</strong> сократить слайды 4, 5, 7 до 60 сек каждый и 6, 8 до 75 сек.</p>
+    <p>📍 <strong>Если регламент 10 минут:</strong> сократить слайды 4, 5 до 60 сек.</p>
+    <p>📍 <strong>Если регламент 15 минут:</strong> добавить демо-сценарии и подробнее раскрыть архитектуру.</p>
+  </div>
+</div>
+
+<!-- ============ CHECKLIST ============ -->
+<div class="checklist" id="checklist">
+  <h2>✓ Чек-лист перед выступлением</h2>
+  <ul>
+    <li>Презентация в PDF загружена на сайт чемпионата до <strong>12:00 МСК 31.05.2026</strong></li>
+    <li>Excel-смета прикреплена кликабельной ссылкой</li>
+    <li>Прототип запущен и проверен (<code>localhost:3001</code> или Vercel)</li>
+    <li>Скриншоты прототипа сохранены на случай, если демо не запустится</li>
+    <li>У каждого спикера — этот скрипт распечатан или открыт на телефоне</li>
+    <li>Прорепетировали 2 раза (важно тайминг!)</li>
+    <li>Капитан проверил название команды на загрузке</li>
+  </ul>
+</div>
+
+<!-- ============ UNIVERSAL Q&A ============ -->
+<div class="univ-qa">
+  <h2>💬 Универсальные ответы на каверзные вопросы</h2>
+  <ul class="qa-list">
+    <li>
+      <span class="qa-q">А что вы сделаете уникального, чего нет у Cornerstone?</span>
+      <span class="qa-a">Шесть wow-фич на слайде 6. Главная — связь skill graph + people graph: видишь не только курсы, но и людей, прошедших этот путь. У Cornerstone — раздельные модули.</span>
+    </li>
+    <li>
+      <span class="qa-q">Почему именно T-pro а не Llama или DeepSeek?</span>
+      <span class="qa-a">Из whitelist кейса. T-pro — русскоязычная reasoning-модель с лицензией для коммерческого on-prem. Из whitelist это лучший reasoning для русского языка.</span>
+    </li>
+    <li>
+      <span class="qa-q">Сколько времени до отдачи?</span>
+      <span class="qa-a">Первые метрики до/после — после пилота на 6-м месяце. Полный эффект — после раската на 10-м месяце. Окупаемость — 14 месяцев по NPV-модели.</span>
+    </li>
+    <li>
+      <span class="qa-q">Что если Websoft изменится / уйдёт?</span>
+      <span class="qa-a">Орбита — read-only через API. Если Websoft заменят на 1С:ЗУП или Mirapolis — Орбита переедет за 1-2 месяца. Skill graph и LLM-агенты не зависят от источника.</span>
+    </li>
+    <li>
+      <span class="qa-q">Опасения по 152-ФЗ?</span>
+      <span class="qa-a">Все данные on-prem, серверы РФ, шифрование at-rest и in-transit, RBAC, аудит каждого запроса, DPO в команде. Внешних API нет — даже GigaChat в резерве работает по согласованию с СБ.</span>
+    </li>
+  </ul>
+</div>
+
+<div style="text-align:center;padding:32px;color:var(--gz-muted);font-size:13px;">
+  🛰 Орбита · Корпоративная AI-экосистема T&D · ИТ-кластер «Газпром Нефти» × HSCC 2026
+</div>
+
+</main>
+
+</body>
+</html>

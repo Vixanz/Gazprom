@@ -1,0 +1,13 @@
+[    6324ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'. @ :0
+[    6324ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'wildcards'. @ :0
+[   10080ms] [ERROR] Permissions policy violation: Collection of high-entropy user-agent client hints is disabled for this document. @ https://mc.yandex.ru/metrika/tag.js:472
+[   11297ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://sova.gg/:0
+[   11441ms] [ERROR] Hydration completed but contains mismatches. @ https://sova.gg/_nuxt/DdzT5aO0.js:8
+[   11962ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'. @ :0
+[   11962ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'wildcards'. @ :0
+[   12002ms] [ERROR] Permissions policy violation: Collection of high-entropy user-agent client hints is disabled for this document. @ https://mc.yandex.ru/metrika/tag.js:472
+[   13122ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'. @ :0
+[   13122ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'wildcards'. @ :0
+[   13523ms] [ERROR] Permissions policy violation: Collection of high-entropy user-agent client hints is disabled for this document. @ https://mc.yandex.ru/metrika/tag.js:472
+[   13602ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://sova.gg/login:0
+[   16901ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://o4507578674642944.ingest.us.sentry.io/api/4511093572763649/envelope/?sentry_version=7&sentry_key=64109440ce299571ce9f148a7bbee0db&sentry_client=sentry.javascript.nuxt%2F10.45.0:0

@@ -1,0 +1,310 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - button "Меню" [ref=e3]:
+      - img [ref=e4]
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: 🛰
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+        - button "Закрыть" [ref=e11]:
+          - img [ref=e12]
+      - navigation [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Рабочее место
+          - link "Главная" [ref=e18] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e19]
+            - generic [ref=e22]: Главная
+          - link "Чат с Орбитой AI" [ref=e23] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e24]
+            - generic [ref=e26]: Чат с Орбитой
+            - generic [ref=e27]: AI
+        - generic [ref=e28]:
+          - generic [ref=e29]: Развитие
+          - link "Карьера" [ref=e30] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e31]
+            - generic [ref=e35]: Карьера
+          - link "Менторы" [ref=e36] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e37]
+            - generic [ref=e41]: Менторы
+          - link "Магазин бонусов" [ref=e42] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e43]
+            - generic [ref=e47]: Магазин бонусов
+        - generic [ref=e48]:
+          - generic [ref=e49]: Управление
+          - link "Команда" [ref=e50] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e52]
+            - generic [ref=e57]: Команда
+      - generic [ref=e58]:
+        - generic [ref=e59]: ИП
+        - generic [ref=e60]:
+          - generic [ref=e61]: Иван Петров
+          - generic [ref=e62]: Senior · грейд 14
+        - link "Выйти" [ref=e63] [cursor=pointer]:
+          - /url: /
+          - img [ref=e64]
+    - main [ref=e67]:
+      - generic [ref=e68]:
+        - heading "Дашборд руководителя" [level=1] [ref=e69]
+        - generic [ref=e70]:
+          - button [ref=e71]:
+            - img [ref=e72]
+          - generic [ref=e76]: ИП
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Команда «Backend» — обзор" [level=2] [ref=e79]
+          - paragraph [ref=e80]: 5 сотрудников · Орбита подсветила приоритеты на эту неделю
+        - generic [ref=e81]:
+          - button "3 3 заявки на курсы ждут апрува Каждая — с AI-обоснованием и связью с KPI" [ref=e82]:
+            - generic [ref=e83]:
+              - img [ref=e84]
+              - generic [ref=e87]: "3"
+            - generic [ref=e88]:
+              - generic [ref=e89]: 3 заявки на курсы ждут апрува
+              - generic [ref=e90]: Каждая — с AI-обоснованием и связью с KPI
+            - img [ref=e91]
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e95]: АС
+              - generic [ref=e96]:
+                - generic [ref=e97]: Алексей Сидоров
+                - generic [ref=e98]: 📚 System Design на практике
+                - generic [ref=e99]:
+                  - strong [ref=e100]: "✨ Обоснование Орбиты:"
+                  - text: Курс закрывает ключевой gap (Architecture, +2 уровня). По данным skill-графа — это последний барьер для повышения до Senior. Связан с задачей GZP-2042.
+                - generic [ref=e101]:
+                  - generic [ref=e102]:
+                    - img [ref=e103]
+                    - text: 0 ₽
+                  - generic [ref=e108]:
+                    - img [ref=e109]
+                    - text: 6 нед.
+                  - generic [ref=e112]: высокий приоритет
+              - generic [ref=e113]:
+                - button "Апрув" [ref=e114]:
+                  - img [ref=e115]
+                  - text: Апрув
+                - button "Отклонить" [ref=e117]:
+                  - img [ref=e118]
+                  - text: Отклонить
+            - generic [ref=e121]:
+              - generic [ref=e122]: ДП
+              - generic [ref=e123]:
+                - generic [ref=e124]: Дмитрий Петров
+                - generic [ref=e125]: 📚 Soft skills для тех-лидов
+                - generic [ref=e126]:
+                  - strong [ref=e127]: "✨ Обоснование Орбиты:"
+                  - text: 1-on-1 показали запрос на развитие коммуникации. Соответствует целевой роли Тех-лид. Метрики до/после будут собраны.
+                - generic [ref=e128]:
+                  - generic [ref=e129]:
+                    - img [ref=e130]
+                    - text: 0 ₽
+                  - generic [ref=e135]:
+                    - img [ref=e136]
+                    - text: 3 нед.
+                  - generic [ref=e139]: средний
+              - generic [ref=e140]:
+                - button "Апрув" [ref=e141]:
+                  - img [ref=e142]
+                  - text: Апрув
+                - button "Отклонить" [ref=e144]:
+                  - img [ref=e145]
+                  - text: Отклонить
+            - generic [ref=e148]:
+              - generic [ref=e149]: ОК
+              - generic [ref=e150]:
+                - generic [ref=e151]: Ольга Кузнецова
+                - generic [ref=e152]: "📚 Python Advanced: внутренности"
+                - generic [ref=e153]:
+                  - strong [ref=e154]: "✨ Обоснование Орбиты:"
+                  - text: Закрывает gap по Performance. Связан с инцидентом INC-771.
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - img [ref=e157]
+                    - text: 0 ₽
+                  - generic [ref=e162]:
+                    - img [ref=e163]
+                    - text: 6 нед.
+                  - generic [ref=e166]: низкий
+              - generic [ref=e167]:
+                - button "Апрув" [ref=e168]:
+                  - img [ref=e169]
+                  - text: Апрув
+                - button "Отклонить" [ref=e171]:
+                  - img [ref=e172]
+                  - text: Отклонить
+            - button "Апрув все 3 одной кнопкой" [ref=e176]:
+              - img [ref=e177]
+              - text: Апрув все 3 одной кнопкой
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - img [ref=e183]
+            - generic [ref=e188]: Готовность команды
+            - generic [ref=e189]: 0%
+            - generic [ref=e190]:
+              - img [ref=e191]
+              - text: +4%
+          - generic [ref=e194]:
+            - img [ref=e196]
+            - generic [ref=e198]: Прогресс курсов
+            - generic [ref=e199]: 0%
+            - generic [ref=e200]:
+              - img [ref=e201]
+              - text: +7%
+          - generic [ref=e204]:
+            - img [ref=e206]
+            - generic [ref=e209]: Текучесть YTD
+            - generic [ref=e210]: 0%
+            - generic [ref=e211]:
+              - img [ref=e212]
+              - text: −2.3 п.п.
+          - generic [ref=e215]:
+            - img [ref=e217]
+            - generic [ref=e222]: Онбординг (дни)
+            - generic [ref=e223]: "0"
+            - generic [ref=e224]:
+              - img [ref=e225]
+              - text: с 21 дн
+          - generic [ref=e228]:
+            - img [ref=e230]
+            - generic [ref=e232]: Learning NPS
+            - generic [ref=e233]: "0"
+            - generic [ref=e234]:
+              - img [ref=e235]
+              - text: +12 п.
+        - generic [ref=e238]:
+          - generic [ref=e239]:
+            - generic [ref=e240]:
+              - generic [ref=e241]: Карта компетенций команды
+              - generic [ref=e242]: Heatmap навыков 5 сотрудников · цвет = уровень 0–5
+            - button "Экспорт" [ref=e243]:
+              - img [ref=e244]
+              - text: Экспорт
+          - generic [ref=e248]:
+            - generic [ref=e250]: Python
+            - generic [ref=e251]: System Design
+            - generic [ref=e252]: Architecture
+            - generic [ref=e253]: DevOps
+            - generic [ref=e254]: Cloud
+            - generic [ref=e255]: Менторинг
+            - generic [ref=e256]: Soft Skills
+            - generic [ref=e257]: Kafka
+            - generic [ref=e258]:
+              - generic [ref=e259]: АС
+              - generic [ref=e260]:
+                - generic [ref=e261]: Алексей С.
+                - generic [ref=e262]: Middle+ Backend
+            - generic "Алексей Сидоров · Python · 4/5" [ref=e263] [cursor=pointer]: "4"
+            - generic "Алексей Сидоров · System Design · 3/5" [ref=e264] [cursor=pointer]: "3"
+            - generic "Алексей Сидоров · Architecture · 2/5" [ref=e265] [cursor=pointer]: "2"
+            - generic "Алексей Сидоров · DevOps · 3/5" [ref=e266] [cursor=pointer]: "3"
+            - generic "Алексей Сидоров · Cloud · 3/5" [ref=e267] [cursor=pointer]: "3"
+            - generic "Алексей Сидоров · Менторинг · 2/5" [ref=e268] [cursor=pointer]: "2"
+            - generic "Алексей Сидоров · Soft Skills · 3/5" [ref=e269] [cursor=pointer]: "3"
+            - generic "Алексей Сидоров · Kafka · 3/5" [ref=e270] [cursor=pointer]: "3"
+            - generic [ref=e271]:
+              - generic [ref=e272]: ДП
+              - generic [ref=e273]:
+                - generic [ref=e274]: Дмитрий П.
+                - generic [ref=e275]: Senior Backend
+            - generic "Дмитрий Петров · Python · 5/5" [ref=e276] [cursor=pointer]: "5"
+            - generic "Дмитрий Петров · System Design · 4/5" [ref=e277] [cursor=pointer]: "4"
+            - generic "Дмитрий Петров · Architecture · 3/5" [ref=e278] [cursor=pointer]: "3"
+            - generic "Дмитрий Петров · DevOps · 4/5" [ref=e279] [cursor=pointer]: "4"
+            - generic "Дмитрий Петров · Cloud · 4/5" [ref=e280] [cursor=pointer]: "4"
+            - generic "Дмитрий Петров · Менторинг · 2/5" [ref=e281] [cursor=pointer]: "2"
+            - generic "Дмитрий Петров · Soft Skills · 2/5" [ref=e282] [cursor=pointer]: "2"
+            - generic "Дмитрий Петров · Kafka · 4/5" [ref=e283] [cursor=pointer]: "4"
+            - generic [ref=e284]:
+              - generic [ref=e285]: ОК
+              - generic [ref=e286]:
+                - generic [ref=e287]: Ольга К.
+                - generic [ref=e288]: Middle Backend
+            - generic "Ольга Кузнецова · Python · 4/5" [ref=e289] [cursor=pointer]: "4"
+            - generic "Ольга Кузнецова · System Design · 2/5" [ref=e290] [cursor=pointer]: "2"
+            - generic "Ольга Кузнецова · Architecture · 1/5" [ref=e291] [cursor=pointer]: "1"
+            - generic "Ольга Кузнецова · DevOps · 2/5" [ref=e292] [cursor=pointer]: "2"
+            - generic "Ольга Кузнецова · Cloud · 2/5" [ref=e293] [cursor=pointer]: "2"
+            - generic "Ольга Кузнецова · Менторинг · 1/5" [ref=e294] [cursor=pointer]: "1"
+            - generic "Ольга Кузнецова · Soft Skills · 3/5" [ref=e295] [cursor=pointer]: "3"
+            - generic "Ольга Кузнецова · Kafka · 2/5" [ref=e296] [cursor=pointer]: "2"
+            - generic [ref=e297]:
+              - generic [ref=e298]: ИС
+              - generic [ref=e299]:
+                - generic [ref=e300]: Игорь С.
+                - generic [ref=e301]: Junior Backend
+            - generic "Игорь Смирнов · Python · 3/5" [ref=e302] [cursor=pointer]: "3"
+            - generic "Игорь Смирнов · System Design · 1/5" [ref=e303] [cursor=pointer]: "1"
+            - generic "Игорь Смирнов · Architecture · 1/5" [ref=e304] [cursor=pointer]: "1"
+            - generic "Игорь Смирнов · DevOps · 2/5" [ref=e305] [cursor=pointer]: "2"
+            - generic "Игорь Смирнов · Cloud · 1/5" [ref=e306] [cursor=pointer]: "1"
+            - generic "Игорь Смирнов · Менторинг · 0/5" [ref=e307] [cursor=pointer]: "0"
+            - generic "Игорь Смирнов · Soft Skills · 2/5" [ref=e308] [cursor=pointer]: "2"
+            - generic "Игорь Смирнов · Kafka · 1/5" [ref=e309] [cursor=pointer]: "1"
+            - generic [ref=e310]:
+              - generic [ref=e311]: АВ
+              - generic [ref=e312]:
+                - generic [ref=e313]: Анна В.
+                - generic [ref=e314]: Senior Backend
+            - generic "Анна Волкова · Python · 5/5" [ref=e315] [cursor=pointer]: "5"
+            - generic "Анна Волкова · System Design · 4/5" [ref=e316] [cursor=pointer]: "4"
+            - generic "Анна Волкова · Architecture · 4/5" [ref=e317] [cursor=pointer]: "4"
+            - generic "Анна Волкова · DevOps · 3/5" [ref=e318] [cursor=pointer]: "3"
+            - generic "Анна Волкова · Cloud · 4/5" [ref=e319] [cursor=pointer]: "4"
+            - generic "Анна Волкова · Менторинг · 4/5" [ref=e320] [cursor=pointer]: "4"
+            - generic "Анна Волкова · Soft Skills · 4/5" [ref=e321] [cursor=pointer]: "4"
+            - generic "Анна Волкова · Kafka · 3/5" [ref=e322] [cursor=pointer]: "3"
+        - generic [ref=e323]:
+          - generic [ref=e324]:
+            - generic [ref=e325]:
+              - generic [ref=e326]: Эффект обучения на KPI команды
+              - generic [ref=e327]: «До/после» — closure rate задач, маркеры = назначенные курсы
+            - generic [ref=e328]: ✨ AI-связка курс↔метрика
+          - img [ref=e329]:
+            - generic [ref=e331]: 0%
+            - generic [ref=e333]: 25%
+            - generic [ref=e335]: 50%
+            - generic [ref=e337]: 75%
+            - generic [ref=e339]: 100%
+            - generic [ref=e352]: 📚
+            - generic [ref=e359]: 📚
+            - generic [ref=e364]: Окт
+            - generic [ref=e365]: Ноя
+            - generic [ref=e366]: Дек
+            - generic [ref=e367]: Янв
+            - generic [ref=e368]: Фев
+            - generic [ref=e369]: Мар
+            - generic [ref=e370]: Апр
+            - generic [ref=e371]: Май
+        - generic [ref=e372]:
+          - generic [ref=e373]: AI-инсайты от Орбиты
+          - generic [ref=e374]: Рекомендации по управлению командой на эту неделю
+        - generic [ref=e375]:
+          - generic [ref=e376]:
+            - img [ref=e378]
+            - generic [ref=e381]:
+              - generic [ref=e382]: Сидоров готов к повышению
+              - generic [ref=e383]: Готовность 78%, закрыт ключевой gap по System Design. Рекомендую инициировать процесс повышения.
+              - button "Действовать" [ref=e384]
+          - generic [ref=e385]:
+            - img [ref=e387]
+            - generic [ref=e389]:
+              - generic [ref=e390]: У Петрова просели метрики
+              - generic [ref=e391]: Тренд −5% за месяц, последний 1-on-1 был 6 недель назад. Рекомендую встречу на этой неделе.
+              - button "Действовать" [ref=e392]
+          - generic [ref=e393]:
+            - img [ref=e395]
+            - generic [ref=e397]:
+              - generic [ref=e398]: Команда отстаёт по DevOps
+              - generic [ref=e399]: Средний уровень 2.6/5 при норме 3.5. Орбита рекомендует DevOps Advanced двум сотрудникам в Q3.
+              - button "Действовать" [ref=e400]
+  - button "Open Next.js Dev Tools" [ref=e406] [cursor=pointer]:
+    - img [ref=e407]
+  - alert [ref=e410]

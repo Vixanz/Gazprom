@@ -1,0 +1,156 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+      - navigation [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: Рабочее место
+          - link "Главная" [ref=e14] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e16]
+            - generic [ref=e19]: Главная
+          - link "Чат с Орбитой AI" [ref=e20] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e21]
+            - generic [ref=e23]: Чат с Орбитой
+            - generic [ref=e24]: AI
+        - generic [ref=e25]:
+          - generic [ref=e26]: Развитие
+          - link "Карьера" [ref=e27] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e28]
+            - generic [ref=e32]: Карьера
+          - link "Менторы" [ref=e33] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e34]
+            - generic [ref=e38]: Менторы
+          - link "Магазин бонусов" [ref=e39] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e40]
+            - generic [ref=e44]: Магазин бонусов
+        - generic [ref=e45]:
+          - generic [ref=e46]: Управление
+          - link "Команда" [ref=e47] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e48]
+            - generic [ref=e53]: Команда
+      - generic [ref=e54]:
+        - generic [ref=e55]: ИП
+        - generic [ref=e56]:
+          - generic [ref=e57]: Иван Петров
+          - generic [ref=e58]: Senior · грейд 14
+        - link "Выйти" [ref=e59] [cursor=pointer]:
+          - /url: /
+          - img [ref=e60]
+    - main [ref=e63]:
+      - generic [ref=e333]:
+        - heading "Чат с Орбитой" [level=1] [ref=e334]
+        - generic [ref=e335]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e336]
+          - generic [ref=e337]: ⌘K
+        - generic [ref=e338]:
+          - generic [ref=e339]:
+            - button "Сотрудник" [ref=e340]
+            - button "Руководитель" [ref=e341]
+          - button [ref=e342]:
+            - img [ref=e343]
+          - generic [ref=e347]: ИП
+      - generic [ref=e348]:
+        - generic [ref=e349]:
+          - heading "Чат с Орбитой" [level=2] [ref=e350]
+          - paragraph [ref=e351]: Один помощник для обучения, карьеры и базы знаний · on-prem T-pro 2.0
+        - generic [ref=e352]:
+          - complementary [ref=e353]:
+            - generic [ref=e354]: История
+            - generic [ref=e355]:
+              - generic [ref=e356]: Текущий диалог
+              - generic [ref=e357]: только что
+            - generic [ref=e358] [cursor=pointer]:
+              - generic [ref=e359]: План перехода к тех-лиду
+              - generic [ref=e360]: вчера, 14:20
+            - generic [ref=e361] [cursor=pointer]:
+              - generic [ref=e362]: Регламент работы с инцидентами
+              - generic [ref=e363]: 23 мая
+            - generic [ref=e364] [cursor=pointer]:
+              - generic [ref=e365]: Подбор курсов по DevOps
+              - generic [ref=e366]: 21 мая
+            - generic [ref=e367]: Закреплённые
+            - generic [ref=e368] [cursor=pointer]:
+              - generic [ref=e369]:
+                - img [ref=e370]
+                - text: Резюме встречи с Анной
+              - generic [ref=e372]: 20 мая
+          - generic [ref=e373]:
+            - generic [ref=e374]:
+              - generic [ref=e375]: 🛰
+              - generic [ref=e377]:
+                - generic [ref=e378]: Орбита · AI-агент
+                - generic [ref=e379]: On-prem · T-pro 2.0
+              - generic [ref=e381]:
+                - button "Очистить" [ref=e382]:
+                  - img [ref=e383]
+                - button "Настройки" [ref=e386]:
+                  - img [ref=e387]
+            - generic [ref=e391]:
+              - generic [ref=e392]: 🛰
+              - generic [ref=e395]:
+                - paragraph [ref=e396]:
+                  - text: Привет, Иван! Я
+                  - strong [ref=e397]: Орбита
+                  - text: — корпоративный AI-агент.
+                - paragraph [ref=e398]: "Могу: • Ответить по корп. базе знаний и регламентам. • Подобрать курсы под цель карьеры. • Спланировать день с окнами под обучение. • Эскалировать сложный вопрос к ментору с авто-резюме."
+                - paragraph [ref=e399]: Что вас интересует? Можно нажать одну из быстрых кнопок ниже или написать свой вопрос.
+            - generic [ref=e400]:
+              - generic [ref=e401]:
+                - button "Какие правила оформления pull request?" [ref=e402]:
+                  - img [ref=e403]
+                  - text: Какие правила оформления pull request?
+                - button "Я Senior Backend, хочу стать тех-лидом" [ref=e405]:
+                  - img [ref=e406]
+                  - text: Я Senior Backend, хочу стать тех-лидом
+                - button "Помоги спланировать день" [ref=e408]:
+                  - img [ref=e409]
+                  - text: Помоги спланировать день
+                - button "Конфликт с коллегой по архитектуре" [ref=e411]:
+                  - img [ref=e412]
+                  - text: Конфликт с коллегой по архитектуре
+              - generic [ref=e414]:
+                - textbox "Спросите что-нибудь… (Enter — отправить, Shift+Enter — новая строка)" [ref=e415]
+                - button [ref=e416]:
+                  - img [ref=e417]
+          - complementary [ref=e420]:
+            - generic [ref=e421]:
+              - img [ref=e422]
+              - text: Контекст агента
+            - generic [ref=e425]:
+              - generic [ref=e426]: Сотрудник
+              - generic [ref=e427]: Иван Петров
+              - generic [ref=e428]: Senior Backend · грейд 14
+            - generic [ref=e429]:
+              - generic [ref=e430]: Карьерная цель
+              - generic [ref=e431]: Тех-лид
+              - generic [ref=e432]: ~8 месяцев до цели
+            - generic [ref=e433]:
+              - generic [ref=e434]: Активные курсы
+              - generic [ref=e435]: 5 курсов
+              - generic [ref=e436]:
+                - generic [ref=e437]: Security
+                - generic [ref=e438]: Cloud
+                - generic [ref=e439]: "+3"
+            - generic [ref=e440]:
+              - generic [ref=e441]: Активные задачи
+              - generic [ref=e442]: 3 задачи
+              - generic [ref=e443]: GZP-2042, GZP-2041, GZP-2043
+            - generic [ref=e444]:
+              - generic [ref=e445]:
+                - img [ref=e446]
+                - text: Trusted AI
+              - generic [ref=e449]: Ответы только из корп. базы. Все запросы логируются. 152-ФЗ.
+  - button "Open Next.js Dev Tools" [ref=e328] [cursor=pointer]:
+    - img [ref=e329]
+  - alert [ref=e450]

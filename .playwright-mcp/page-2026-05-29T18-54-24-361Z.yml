@@ -1,0 +1,545 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: 🛰 AI-экосистема T&D · v2026.1
+    - generic [ref=e6]: 🛰
+    - heading "Орбита" [level=1] [ref=e7]
+    - paragraph [ref=e8]: Корпоративная AI-экосистема для обучения и развития сотрудников ИТ-кластера «Газпром Нефти»
+    - generic [ref=e9]:
+      - generic [ref=e10]: Кейс-чемпионат HSCC × ИТ-кластер «Газпром Нефти»
+      - generic [ref=e11]: Май 2026
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]: 🛰
+      - text: Орбита
+    - generic [ref=e15]: 02 / 10
+    - heading "Executive Summary" [level=1] [ref=e16]
+    - paragraph [ref=e17]: Один абзац, который объясняет суть проекта
+    - generic [ref=e18]:
+      - paragraph [ref=e20]:
+        - strong [ref=e21]: «Орбита»
+        - text: — тонкий AI-слой над существующей
+        - strong [ref=e22]: Websoft HCM
+        - text: ", который соединяет всё, что уже есть в компании (курсы, регламенты, грейды, KPI, календарь) и отдаёт сотруднику"
+        - strong [ref=e23]: одного умного помощника
+        - text: . Он отвечает на вопросы по корп. документам, подбирает курсы под цель карьеры, планирует день с окнами под обучение и эскалирует сложный вопрос к живому ментору со смарт-резюме. Сотрудник получает персональный путь развития, не открывая 5 разных систем. Руководитель видит дашборд «ресурсы команды» с метриками
+        - strong [ref=e24]: до/после
+        - text: обучения. Всё — в защищённом on-prem контуре на T-pro 2.0.
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: −40%
+          - generic [ref=e28]: Time-to-competency у новых сотрудников
+        - generic [ref=e29]:
+          - generic [ref=e30]: +25%
+          - generic [ref=e31]: Продуктивность за счёт экономии на рутине
+        - generic [ref=e32]:
+          - generic [ref=e33]: ×∞
+          - generic [ref=e34]: Консультаций вместо 5 платных в год
+        - generic [ref=e35]:
+          - generic [ref=e36]: 240%
+          - generic [ref=e37]: ROI на горизонте 24 месяцев
+    - generic [ref=e38]:
+      - generic [ref=e39]: Орбита · Корпоративная AI-экосистема T&D
+      - generic [ref=e40]: ИТ-кластер Газпром Нефти × HSCC · 2026
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e43]: 🛰
+      - text: Орбита
+    - generic [ref=e44]: 03 / 10
+    - heading "Команда" [level=1] [ref=e45]
+    - paragraph [ref=e46]: Кто и что делал в проекте
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]: К
+          - heading "Капитан команды" [level=4] [ref=e51]
+          - paragraph [ref=e52]: "[Имя Фамилия]"
+          - paragraph [ref=e53]: Координация проекта, AI-слой, концепция, прототип Next.js, презентация
+        - generic [ref=e54]:
+          - generic [ref=e55]: В
+          - heading "Дизайнер / Frontend" [level=4] [ref=e56]
+          - paragraph [ref=e57]: Влад [Фамилия]
+          - paragraph [ref=e58]: UX-исследование, дизайн всех экранов в Figma, верстка прототипа
+        - generic [ref=e59]:
+          - generic [ref=e60]: А
+          - heading "Аналитик" [level=4] [ref=e61]
+          - paragraph [ref=e62]: "[Имя Фамилия]"
+          - paragraph [ref=e63]: Рыночный анализ, финмодель, ROI-расчёт, риски и митигация
+        - generic [ref=e64]:
+          - generic [ref=e65]: Р
+          - heading "Презентация / Контент" [level=4] [ref=e66]
+          - paragraph [ref=e67]: "[Имя Фамилия]"
+          - paragraph [ref=e68]: Сторителлинг, оформление слайдов, проработка сценариев и спичей
+      - generic [ref=e69]:
+        - strong [ref=e70]: "Время на проект:"
+        - text: 7 дней разработки концепции + прототипа · 4 человека · ~120 человеко-часов суммарно
+    - generic [ref=e71]:
+      - generic [ref=e72]: Орбита · Команда
+      - generic [ref=e73]: 03 / 10
+  - generic [ref=e74]:
+    - generic [ref=e75]:
+      - generic [ref=e76]: 🛰
+      - text: Орбита
+    - generic [ref=e77]: 04 / 10
+    - 'heading "Проблема: четыре боли, четыре системы" [level=1] [ref=e78]'
+    - paragraph [ref=e79]: "Из кейса: на совещании руководители одного за другим описывают одну и ту же проблему — фрагментацию"
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - text: «Специалисты тратят значительное время на выбор курса. Внутренняя библиотека насчитывает десятки программ.»
+          - generic [ref=e83]: — Анна, директор по персоналу
+        - generic [ref=e84]:
+          - text: «Новые сотрудники сталкиваются с большим объёмом материалов. Целостной картины прогресса нет.»
+          - generic [ref=e85]: — Мария, руководитель отдела разработки
+        - generic [ref=e86]:
+          - text: «Для карьерных треков я обращаюсь к KPI, оценкам 360°, грейдам. Траекторию собираю вручную.»
+          - generic [ref=e87]: — Алексей, директор по цифровой трансформации
+        - generic [ref=e88]:
+          - text: «Простой вопрос требует проверки нескольких каналов. Используемые средства коммуникации не унифицированы.»
+          - generic [ref=e89]: — Ольга, руководитель направления кибербезопасности
+      - generic [ref=e90]:
+        - heading "⚡ Бизнес-эффект фрагментации (валидировано Q&A)" [level=4] [ref=e91]
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - strong [ref=e94]: 21 день
+            - text: средний онбординг новичка вместо целевых 14
+          - generic [ref=e95]:
+            - strong [ref=e96]: 5 платных консультаций/год
+            - text: с экспертами — больше не выделяется, лимит исчерпан
+          - generic [ref=e97]:
+            - strong [ref=e98]: ~50% компетенций
+            - text: устаревают за 2.5 года в IT/digital — без непрерывного обучения
+    - generic [ref=e99]:
+      - generic [ref=e100]: Орбита · Проблема
+      - generic [ref=e101]: 04 / 10
+  - generic [ref=e102]:
+    - generic [ref=e103]:
+      - generic [ref=e104]: 🛰
+      - text: Орбита
+    - generic [ref=e105]: 05 / 10
+    - heading "Рынок и Gap-анализ" [level=1] [ref=e106]
+    - paragraph [ref=e107]: 11 конкурентов рассмотрены. Ни один не закрывает все 5 контуров в защищённом on-prem периметре под РФ
+    - generic [ref=e108]:
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]: $94 млрд
+          - generic [ref=e112]: Мировой рынок HR Tech, 451 Research
+        - generic [ref=e113]:
+          - generic [ref=e114]: $21,1 млрд
+          - generic [ref=e115]: AI-ассистенты к 2030 (CAGR 44.5%)
+        - generic [ref=e116]:
+          - generic [ref=e117]: 79%
+          - generic [ref=e118]: "сотрудников: «моё обучение не персональное»"
+      - table [ref=e119]:
+        - rowgroup [ref=e120]:
+          - row "Платформа LMS курсы Skill graph + AI-карьера RAG по корп. базе Метрики до/после On-prem РФ + 152-ФЗ" [ref=e121]:
+            - columnheader "Платформа" [ref=e122]
+            - columnheader "LMS курсы" [ref=e123]
+            - columnheader "Skill graph + AI-карьера" [ref=e124]
+            - columnheader "RAG по корп. базе" [ref=e125]
+            - columnheader "Метрики до/после" [ref=e126]
+            - columnheader "On-prem РФ + 152-ФЗ" [ref=e127]
+          - row "Cornerstone Galaxy AI ✓ ✓ ✓ ✓ ✕" [ref=e128]:
+            - cell "Cornerstone Galaxy AI" [ref=e129]:
+              - strong [ref=e130]: Cornerstone Galaxy AI
+            - cell "✓" [ref=e131]
+            - cell "✓" [ref=e132]
+            - cell "✓" [ref=e133]
+            - cell "✓" [ref=e134]
+            - cell "✕" [ref=e135]
+          - row "Docebo AgentHub ✓ ✓ ✓ ~ ✕" [ref=e136]:
+            - cell "Docebo AgentHub" [ref=e137]:
+              - strong [ref=e138]: Docebo AgentHub
+            - cell "✓" [ref=e139]
+            - cell "✓" [ref=e140]
+            - cell "✓" [ref=e141]
+            - cell "~" [ref=e142]
+            - cell "✕" [ref=e143]
+          - row "SAP SuccessFactors ✓ ✓ ~ ✓ ✕" [ref=e144]:
+            - cell "SAP SuccessFactors" [ref=e145]:
+              - strong [ref=e146]: SAP SuccessFactors
+            - cell "✓" [ref=e147]
+            - cell "✓" [ref=e148]
+            - cell "~" [ref=e149]
+            - cell "✓" [ref=e150]
+            - cell "✕" [ref=e151]
+          - row "Workday Skills Cloud ~ ✓ ✕ ✓ ✕" [ref=e152]:
+            - cell "Workday Skills Cloud" [ref=e153]:
+              - strong [ref=e154]: Workday Skills Cloud
+            - cell "~" [ref=e155]
+            - cell "✓" [ref=e156]
+            - cell "✕" [ref=e157]
+            - cell "✓" [ref=e158]
+            - cell "✕" [ref=e159]
+          - row "Websoft HCM (РФ) ✓ ~ ✕ ✕ ✓" [ref=e160]:
+            - cell "Websoft HCM (РФ)" [ref=e161]:
+              - strong [ref=e162]: Websoft HCM (РФ)
+            - cell "✓" [ref=e163]
+            - cell "~" [ref=e164]
+            - cell "✕" [ref=e165]
+            - cell "✕" [ref=e166]
+            - cell "✓" [ref=e167]
+          - row "iSpring / Teachbase (РФ) ✓ ✕ ✕ ✕ ✓" [ref=e168]:
+            - cell "iSpring / Teachbase (РФ)" [ref=e169]:
+              - strong [ref=e170]: iSpring / Teachbase (РФ)
+            - cell "✓" [ref=e171]
+            - cell "✕" [ref=e172]
+            - cell "✕" [ref=e173]
+            - cell "✕" [ref=e174]
+            - cell "✓" [ref=e175]
+          - row "🛰 Орбита ✓ ✓ ✓ ✓ ✓" [ref=e176]:
+            - cell "🛰 Орбита" [ref=e177]:
+              - strong [ref=e178]: 🛰 Орбита
+            - cell "✓" [ref=e179]
+            - cell "✓" [ref=e180]
+            - cell "✓" [ref=e181]
+            - cell "✓" [ref=e182]
+            - cell "✓" [ref=e183]
+      - generic [ref=e184]:
+        - strong [ref=e185]: "Вывод:"
+        - text: мы не строим «ещё одну LMS». Берём лучшие практики LMS (Cornerstone), HCM (Workday), LXP (Degreed), коммуникаций (Bitrix24) и собираем в
+        - strong [ref=e186]: защищённую AI-надстройку над Websoft
+        - text: — без замены существующей инфраструктуры.
+    - generic [ref=e187]:
+      - generic [ref=e188]: Орбита · Рынок и gap-анализ
+      - generic [ref=e189]: 05 / 10
+  - generic [ref=e190]:
+    - generic [ref=e191]:
+      - generic [ref=e192]: 🛰
+      - text: Орбита
+    - generic [ref=e193]: 06 / 10
+    - heading "Концепция «Орбиты»" [level=1] [ref=e194]
+    - paragraph [ref=e195]: Что строим и чем принципиально отличаемся от рынка
+    - generic [ref=e196]:
+      - generic [ref=e197]:
+        - generic [ref=e198]:
+          - heading "🎯 Что это" [level=4] [ref=e199]
+          - paragraph [ref=e200]:
+            - text: Тонкий AI-слой над Websoft HCM. Сотрудник видит
+            - strong [ref=e201]: одного помощника
+            - text: в углу экрана — внутри 6 специализированных агентов с эскалацией к живым менторам. Не заменяем существующее — соединяем.
+        - generic [ref=e202]:
+          - heading "🛡 Защищённый контур" [level=4] [ref=e203]
+          - paragraph [ref=e204]: Полностью on-prem на серверах в РФ. Open-source LLM из whitelist кейса (T-pro-it-2.0 32B). 152-ФЗ, RBAC, audit trail каждого запроса, anti-hallucination через RAG с цитатами.
+      - generic [ref=e205]: "6 wow-фич, которых нет «из коробки» у конкурентов:"
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - heading "🎯 Карьерный симулятор" [level=4] [ref=e208]
+          - paragraph [ref=e209]: Выбираешь целевую роль → граф навыков перерисовывается, показывает gap, рекомендует курсы и сотрудников, кто уже прошёл этот путь
+        - generic [ref=e210]:
+          - heading "⚡ Микрообучение на задаче" [level=4] [ref=e211]
+          - paragraph [ref=e212]: Открываешь рабочий тикет → AI предлагает 5-мин разбор регламента или совет коллеги по похожей задаче
+        - generic [ref=e213]:
+          - heading "🌱 «Учу-учусь» peer expertise" [level=4] [ref=e214]
+          - paragraph [ref=e215]: AI детектит, что Иван хорош в Kafka → предлагает быть ситуативным экспертом 30 мин/неделю с XP за это
+        - generic [ref=e216]:
+          - heading "📝 Knowledge surfacing" [level=4] [ref=e217]
+          - paragraph [ref=e218]: "После закрытия задачи AI сам спрашивает: «оформить решение в базу знаний?» — пишет черновик, человек подтверждает"
+        - generic [ref=e219]:
+          - heading "📊 Метрики до/после" [level=4] [ref=e220]
+          - paragraph [ref=e221]: Baseline по closure rate, оценкам 360°, скорости PR-ревью. Через 30/90 дней автоматическое сравнение — реальный ROI обучения
+        - generic [ref=e222]:
+          - heading "✅ Self-service + smart approval" [level=4] [ref=e223]
+          - paragraph [ref=e224]: Сотрудник запрашивает курс → AI пишет обоснование апрува со связью «курс → KPI → задача» → руководитель апрувит одной кнопкой
+    - generic [ref=e225]:
+      - generic [ref=e226]: Орбита · Концепция
+      - generic [ref=e227]: 06 / 10
+  - generic [ref=e228]:
+    - generic [ref=e229]:
+      - generic [ref=e230]: 🛰
+      - text: Орбита
+    - generic [ref=e231]: 07 / 10
+    - heading "Архитектура AI-слоя" [level=1] [ref=e232]
+    - paragraph [ref=e233]: Production-grade оркестрация на LangGraph + Hybrid RAG + Skill Graph. Стек из whitelist кейса.
+    - generic [ref=e235]:
+      - generic [ref=e236]:
+        - generic [ref=e237]: Слои системы
+        - generic [ref=e238]:
+          - generic [ref=e239]:
+            - generic [ref=e240]: 1. UX
+            - text: Один чат «Орбита» + дашборды (планер, карьера, команда)
+          - generic [ref=e241]:
+            - generic [ref=e242]:
+              - text: 2. Оркестратор ·
+              - strong [ref=e243]: LangGraph
+            - text: State machine, audit trail, HITL-чекпоинты, маршрутизация интента
+          - generic [ref=e244]:
+            - generic [ref=e245]: 3. 6 агентов
+            - text: Старт-агент · Скилл/Карьерный · Knowledge RAG · Планер · Ментор-матч · Менеджер
+          - generic [ref=e246]:
+            - generic [ref=e247]:
+              - text: 4. Skill Ontology Graph ·
+              - strong [ref=e248]: Neo4j
+            - text: "Узлы: сотрудник, роль, скилл, курс, тикет, документ, ментор"
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - text: 5. Hybrid RAG ·
+              - strong [ref=e251]: Qdrant + bge-m3
+            - text: "keyword + semantic + vector. Источники: Websoft, регламенты, KPI/360, грейды"
+      - generic [ref=e252]:
+        - generic [ref=e253]: Стек on-prem (из whitelist кейса)
+        - table [ref=e254]:
+          - rowgroup [ref=e255]:
+            - row "Компонент Модель" [ref=e256]:
+              - columnheader "Компонент" [ref=e257]
+              - columnheader "Модель" [ref=e258]
+            - row "Reasoning-агент (RU) T-pro-it-2.0:Q8_0 32B" [ref=e259]:
+              - cell "Reasoning-агент (RU)" [ref=e260]
+              - cell "T-pro-it-2.0:Q8_0 32B" [ref=e261]:
+                - strong [ref=e262]: T-pro-it-2.0:Q8_0
+                - text: 32B
+            - row "Лёгкий роутер T-pro-it-2.0:q4_K_M" [ref=e263]:
+              - cell "Лёгкий роутер" [ref=e264]
+              - cell "T-pro-it-2.0:q4_K_M" [ref=e265]
+            - row "Код-задачи (Дип:код) qwen2.5-coder:32b" [ref=e266]:
+              - cell "Код-задачи (Дип:код)" [ref=e267]
+              - cell "qwen2.5-coder:32b" [ref=e268]
+            - row "Схемы / документы qwen2.5vl" [ref=e269]:
+              - cell "Схемы / документы" [ref=e270]
+              - cell "qwen2.5vl" [ref=e271]
+            - row "Эмбеддинги (RU) bge-m3" [ref=e272]:
+              - cell "Эмбеддинги (RU)" [ref=e273]
+              - cell "bge-m3" [ref=e274]:
+                - strong [ref=e275]: bge-m3
+            - row "Векторная БД Qdrant on-prem" [ref=e276]:
+              - cell "Векторная БД" [ref=e277]
+              - cell "Qdrant on-prem" [ref=e278]
+            - row "Граф Neo4j on-prem" [ref=e279]:
+              - cell "Граф" [ref=e280]
+              - cell "Neo4j on-prem" [ref=e281]
+            - row "GPU инфра A100/H100 в контуре РФ" [ref=e282]:
+              - cell "GPU инфра" [ref=e283]
+              - cell "A100/H100 в контуре РФ" [ref=e284]
+        - generic [ref=e285]:
+          - heading "🛡 Безопасность (ответы на вопросы LLM-спеца жюри)" [level=4] [ref=e286]
+          - list [ref=e287]:
+            - listitem [ref=e288]: "• RBAC: агент видит то, что видит пользователь"
+            - listitem [ref=e289]: • Анти-prompt injection через input/output guardrails
+            - listitem [ref=e290]: • Anti-hallucination — обязательные цитаты из RAG
+            - listitem [ref=e291]: • Audit trail каждого вызова (LangGraph + Loki)
+            - listitem [ref=e292]: "• HITL: рекомендации развития только с подтверждением"
+    - generic [ref=e293]:
+      - generic [ref=e294]: Орбита · Архитектура AI
+      - generic [ref=e295]: 07 / 10
+  - generic [ref=e296]:
+    - generic [ref=e297]:
+      - generic [ref=e298]: 🛰
+      - text: Орбита
+    - generic [ref=e299]: 08 / 10
+    - 'heading "Прототип: 7 рабочих экранов" [level=1] [ref=e300]'
+    - paragraph [ref=e301]: Кликабельный прототип на Next.js. AI-чат с typing-эффектом, кликабельный skill-граф, реальный демо-флоу.
+    - generic [ref=e302]:
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - generic [ref=e305]: "[Скриншот: Дашборд]"
+          - heading "Главный дашборд" [level=4] [ref=e306]
+          - paragraph [ref=e307]: Hero с рекомендацией, 4 KPI, план дня, мини-орбита, капсула
+        - generic [ref=e308]:
+          - generic [ref=e309]: "[Скриншот: AI-чат]"
+          - heading "AI-чат с Орбитой" [level=4] [ref=e310]
+          - paragraph [ref=e311]: Typing-эффект, цитаты-источники, кнопки действий, эскалация
+        - generic [ref=e312]:
+          - generic [ref=e313]: "[Скриншот: Карьера]"
+          - heading "Карьерный симулятор" [level=4] [ref=e314]
+          - paragraph [ref=e315]: Skill-граф 8 узлов, 4 роли, gap-анализ, рекомендации
+        - generic [ref=e316]:
+          - generic [ref=e317]: "[Скриншот: Менторы]"
+          - heading "Менторская сеть" [level=4] [ref=e318]
+          - paragraph [ref=e319]: 5 экспертов, матчинг, модалка эскалации с авто-резюме от ИИ
+        - generic [ref=e320]:
+          - generic [ref=e321]: "[Скриншот: Руководитель]"
+          - heading "Дашборд руководителя" [level=4] [ref=e322]
+          - paragraph [ref=e323]: Accordion заявок, heatmap 5×8, метрики «до/после», AI-инсайты
+        - generic [ref=e324]:
+          - generic [ref=e325]: "[Скриншот: Бонусы]"
+          - heading "Геймификация + Бонусы" [level=4] [ref=e326]
+          - paragraph [ref=e327]: XP, бейджи, лидерборд, магазин — кофе, выходной, мерч
+      - generic [ref=e328]:
+        - strong [ref=e329]: "Демо-сценарий 3 минуты:"
+        - text: Логин → Дашборд → Чат «Хочу стать тех-лидом» → Карьерный симулятор → Чат «Конфликт с коллегой» → Эскалация к ментору → Дашборд руководителя (апрув 3 заявок) → Магазин бонусов.
+    - generic [ref=e330]:
+      - generic [ref=e331]: Орбита · Прототип
+      - generic [ref=e332]: 08 / 10
+  - generic [ref=e333]:
+    - generic [ref=e334]:
+      - generic [ref=e335]: 🛰
+      - text: Орбита
+    - generic [ref=e336]: 09 / 10
+    - heading "План внедрения 12 месяцев + риски" [level=1] [ref=e337]
+    - paragraph [ref=e338]: "Четыре фазы: MVP → пилот → раскат → масштаб. Параллельно — минимизация ключевых рисков."
+    - generic [ref=e339]:
+      - generic [ref=e340]:
+        - generic [ref=e342]: М1
+        - generic [ref=e343]: М2
+        - generic [ref=e344]: М3
+        - generic [ref=e345]: М4
+        - generic [ref=e346]: М5
+        - generic [ref=e347]: М6
+        - generic [ref=e348]: М7
+        - generic [ref=e349]: М8
+        - generic [ref=e350]: М9
+        - generic [ref=e351]: М10
+        - generic [ref=e352]: М11
+        - generic [ref=e353]: М12
+        - generic [ref=e354]: Фаза 1 · MVP
+        - generic [ref=e356]: Фаза 2 · Пилот ИТ-кластера (50 чел.)
+        - generic [ref=e358]: Фаза 3 · Раскат ИТ-кластера (5000 чел.)
+        - generic [ref=e360]: Фаза 4 · Масштаб + AI-улучшения
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - heading "🚀 MVP (М1–М3)" [level=4] [ref=e364]
+          - paragraph [ref=e365]: 3 ключевых агента (Knowledge RAG, Скилл-граф, Ментор-матч). Интеграция с Websoft. T-pro в дев-контуре.
+        - generic [ref=e366]:
+          - heading "🧪 Пилот (М4–М6)" [level=4] [ref=e367]
+          - paragraph [ref=e368]: 50 сотрудников Backend. Все 6 агентов. Метрики до/после. Итерации. Прод. контур.
+        - generic [ref=e369]:
+          - heading "📈 Раскат (М7–М10)" [level=4] [ref=e370]
+          - paragraph [ref=e371]: 5000 сотрудников ИТ-кластера. Геймификация, магазин. Курс для HR. SLA, on-call.
+        - generic [ref=e372]:
+          - heading "🌍 Масштаб (М11–М12)" [level=4] [ref=e373]
+          - paragraph [ref=e374]: Другие направления Газпром Нефти. Peer-expertise. Fine-tuning T-pro на корп. данных.
+      - table [ref=e375]:
+        - rowgroup [ref=e376]:
+          - row "Риск Вер. Митигация" [ref=e377]:
+            - columnheader "Риск" [ref=e378]
+            - columnheader "Вер." [ref=e379]
+            - columnheader "Митигация" [ref=e380]
+          - row "Низкая adoption у сотрудников Сред. Геймификация + чемпионы в каждой команде + KPI у руководителей" [ref=e381]:
+            - cell "Низкая adoption у сотрудников" [ref=e382]
+            - cell "Сред." [ref=e383]
+            - cell "Геймификация + чемпионы в каждой команде + KPI у руководителей" [ref=e384]
+          - row "LLM hallucination в ответах Сред. Hybrid RAG + обязательные цитаты + LLM-judge + human review для критичных" [ref=e385]:
+            - cell "LLM hallucination в ответах" [ref=e386]
+            - cell "Сред." [ref=e387]
+            - cell "Hybrid RAG + обязательные цитаты + LLM-judge + human review для критичных" [ref=e388]
+          - row "Конфликт с инфраструктурой Websoft Низк. Read-only интеграция через API. Никаких изменений в Websoft. Откат за 1 час." [ref=e389]:
+            - cell "Конфликт с инфраструктурой Websoft" [ref=e390]
+            - cell "Низк." [ref=e391]
+            - cell "Read-only интеграция через API. Никаких изменений в Websoft. Откат за 1 час." [ref=e392]
+          - row "Сложность on-prem поддержки LLM Сред. SLA-контракт с ИТО + обучение 2 инженеров + резервный API через GigaChat" [ref=e393]:
+            - cell "Сложность on-prem поддержки LLM" [ref=e394]
+            - cell "Сред." [ref=e395]
+            - cell "SLA-контракт с ИТО + обучение 2 инженеров + резервный API через GigaChat" [ref=e396]
+          - row "Утечка корп. данных через LLM Низк. RBAC + аудит + on-prem контур + анти-prompt injection. Внешних API нет." [ref=e397]:
+            - cell "Утечка корп. данных через LLM" [ref=e398]
+            - cell "Низк." [ref=e399]
+            - cell "RBAC + аудит + on-prem контур + анти-prompt injection. Внешних API нет." [ref=e400]
+    - generic [ref=e401]:
+      - generic [ref=e402]: Орбита · План и риски
+      - generic [ref=e403]: 09 / 10
+  - generic [ref=e404]:
+    - generic [ref=e405]:
+      - generic [ref=e406]: 🛰
+      - text: Орбита
+    - generic [ref=e407]: 10 / 10
+    - heading "Финансовая модель и ROI" [level=1] [ref=e408]
+    - paragraph [ref=e409]: Окупается на горизонте 18 месяцев при адаптации в 5000 сотрудников ИТ-кластера
+    - generic [ref=e410]:
+      - generic [ref=e411]:
+        - generic [ref=e412]:
+          - heading "📊 CAPEX · разработка (12 мес) и OPEX/год" [level=4] [ref=e413]
+          - table [ref=e414]:
+            - rowgroup [ref=e415]:
+              - row "Статья Сумма, ₽" [ref=e416]:
+                - columnheader "Статья" [ref=e417]
+                - columnheader "Сумма, ₽" [ref=e418]
+              - row "Команда разработки (8 FTE × 12 мес) 14 400 000" [ref=e419]:
+                - cell "Команда разработки (8 FTE × 12 мес)" [ref=e420]
+                - cell "14 400 000" [ref=e421]
+              - row "GPU-инфра (2× A100, on-prem) 3 200 000" [ref=e422]:
+                - cell "GPU-инфра (2× A100, on-prem)" [ref=e423]
+                - cell "3 200 000" [ref=e424]
+              - row "Интеграции (Websoft / KPI / 360°) 2 100 000" [ref=e425]:
+                - cell "Интеграции (Websoft / KPI / 360°)" [ref=e426]
+                - cell "2 100 000" [ref=e427]
+              - row "Лицензии, аудит безоп., дизайн, обуч. 4 300 000" [ref=e428]:
+                - cell "Лицензии, аудит безоп., дизайн, обуч." [ref=e429]
+                - cell "4 300 000" [ref=e430]
+              - row "ИТОГО CAPEX 24 000 000" [ref=e431]:
+                - cell "ИТОГО CAPEX" [ref=e432]:
+                  - strong [ref=e433]: ИТОГО CAPEX
+                - cell "24 000 000" [ref=e434]:
+                  - strong [ref=e435]: 24 000 000
+              - row "💰 OPEX ежегодно" [ref=e436]:
+                - cell "💰 OPEX ежегодно" [ref=e437]
+              - row "Эксплуатация (DevOps/SRE) + развитие (2 разр.) 7 800 000" [ref=e438]:
+                - cell "Эксплуатация (DevOps/SRE) + развитие (2 разр.)" [ref=e439]
+                - cell "7 800 000" [ref=e440]
+              - row "Инфраструктура + лицензии 1 800 000" [ref=e441]:
+                - cell "Инфраструктура + лицензии" [ref=e442]
+                - cell "1 800 000" [ref=e443]
+              - row "ИТОГО OPEX/год 9 600 000" [ref=e444]:
+                - cell "ИТОГО OPEX/год" [ref=e445]:
+                  - strong [ref=e446]: ИТОГО OPEX/год
+                - cell "9 600 000" [ref=e447]:
+                  - strong [ref=e448]: 9 600 000
+        - generic [ref=e449]:
+          - heading "📈 Эффект и ROI" [level=4] [ref=e450]
+          - table [ref=e451]:
+            - rowgroup [ref=e452]:
+              - row "Метрика Экономия / год" [ref=e453]:
+                - columnheader "Метрика" [ref=e454]
+                - columnheader "Экономия / год" [ref=e455]
+              - row "−40% time-to-competency онбординга ~200 новичков × 60К × 7 дн. 8 400 000" [ref=e456]:
+                - cell "−40% time-to-competency онбординга ~200 новичков × 60К × 7 дн." [ref=e457]:
+                  - text: −40% time-to-competency онбординга
+                  - text: ~200 новичков × 60К × 7 дн.
+                - cell "8 400 000" [ref=e458]
+              - row "+20% продуктивности на рутине 5000 × 30 мин/день × ставка 42 000 000" [ref=e459]:
+                - cell "+20% продуктивности на рутине 5000 × 30 мин/день × ставка" [ref=e460]:
+                  - text: +20% продуктивности на рутине
+                  - text: 5000 × 30 мин/день × ставка
+                - cell "42 000 000" [ref=e461]
+              - row "−2 п.п. текучести 100 чел. × cost of replacement 30 000 000" [ref=e462]:
+                - cell "−2 п.п. текучести 100 чел. × cost of replacement" [ref=e463]:
+                  - text: −2 п.п. текучести
+                  - text: 100 чел. × cost of replacement
+                - cell "30 000 000" [ref=e464]
+              - row "AI-консультации вместо 5 платных внешние эксперты + время 6 000 000" [ref=e465]:
+                - cell "AI-консультации вместо 5 платных внешние эксперты + время" [ref=e466]:
+                  - text: AI-консультации вместо 5 платных
+                  - text: внешние эксперты + время
+                - cell "6 000 000" [ref=e467]
+              - row "Эффект за год 2 86 400 000" [ref=e468]:
+                - cell "Эффект за год 2" [ref=e469]:
+                  - strong [ref=e470]: Эффект за год 2
+                - cell "86 400 000" [ref=e471]:
+                  - strong [ref=e472]: 86 400 000
+          - generic [ref=e473]:
+            - generic [ref=e474]: ROI на горизонте 24 месяцев
+            - generic [ref=e475]: 240%
+            - generic [ref=e476]:
+              - text: "Окупаемость:"
+              - strong [ref=e477]: 18 месяцев
+              - text: "· Срок жизни: 5+ лет · 📎"
+              - link "детальная смета в Excel" [ref=e478] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=e479]:
+        - strong [ref=e480]: Спасибо за внимание!
+        - text: "Прототип:"
+        - code [ref=e481]: localhost:3001
+        - text: · Вопросы — с удовольствием.
+        - generic [ref=e482]: team@orbita.gazprom-neft.ru
+    - generic [ref=e483]:
+      - generic [ref=e484]: Орбита · Финмодель и ROI
+      - generic [ref=e485]: 10 / 10
+  - navigation [ref=e486]:
+    - link "1" [ref=e487] [cursor=pointer]:
+      - /url: "#s1"
+    - link "2" [ref=e488] [cursor=pointer]:
+      - /url: "#s2"
+    - link "3" [ref=e489] [cursor=pointer]:
+      - /url: "#s3"
+    - link "4" [ref=e490] [cursor=pointer]:
+      - /url: "#s4"
+    - link "5" [ref=e491] [cursor=pointer]:
+      - /url: "#s5"
+    - link "6" [ref=e492] [cursor=pointer]:
+      - /url: "#s6"
+    - link "7" [ref=e493] [cursor=pointer]:
+      - /url: "#s7"
+    - link "8" [ref=e494] [cursor=pointer]:
+      - /url: "#s8"
+    - link "9" [ref=e495] [cursor=pointer]:
+      - /url: "#s9"
+    - link "10" [ref=e496] [cursor=pointer]:
+      - /url: "#s10"

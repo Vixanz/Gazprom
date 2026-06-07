@@ -1,0 +1,90 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: 🛰
+        - generic [ref=e6]:
+          - generic [ref=e7]: Орбита
+          - generic [ref=e8]: ИТ-кластер
+      - navigation [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: Рабочее место
+          - link "Главная" [ref=e12] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e13]
+            - generic [ref=e16]: Главная
+          - link "Чат с Орбитой AI" [ref=e17] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e19]
+            - generic [ref=e21]: Чат с Орбитой
+            - generic [ref=e22]: AI
+        - generic [ref=e23]:
+          - generic [ref=e24]: Развитие
+          - link "Карьера" [ref=e25] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e26]
+            - generic [ref=e30]: Карьера
+          - link "Менторы" [ref=e31] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e32]
+            - generic [ref=e36]: Менторы
+          - link "Магазин бонусов" [ref=e37] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e38]
+            - generic [ref=e42]: Магазин бонусов
+        - generic [ref=e43]:
+          - generic [ref=e44]: Управление
+          - link "Команда" [ref=e45] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e46]
+            - generic [ref=e51]: Команда
+      - generic [ref=e52]:
+        - generic [ref=e53]: ИП
+        - generic [ref=e54]:
+          - generic [ref=e55]: Иван Петров
+          - generic [ref=e56]: Senior · грейд 14
+        - link "Выйти" [ref=e57] [cursor=pointer]:
+          - /url: /
+          - img [ref=e58]
+    - main [ref=e61]:
+      - generic [ref=e62]:
+        - heading "Чат с Орбитой" [level=1] [ref=e63]
+        - generic [ref=e64]:
+          - button [ref=e65]:
+            - img [ref=e66]
+          - generic [ref=e70]: ИП
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - heading "Чат с Орбитой" [level=2] [ref=e73]
+          - paragraph [ref=e74]: Один помощник для обучения, карьеры и базы знаний · on-prem T-pro 2.0
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e78]: 🛰
+            - generic [ref=e80]:
+              - generic [ref=e81]: Орбита · AI-агент
+              - generic [ref=e82]: On-prem · T-pro 2.0
+            - generic [ref=e84]:
+              - button "Очистить" [ref=e85]:
+                - img [ref=e86]
+              - button "Настройки" [ref=e89]:
+                - img [ref=e90]
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - button "Какие правила оформления pull request?" [ref=e96]:
+                - img [ref=e97]
+                - text: Какие правила оформления pull request?
+              - button "Я Senior Backend, хочу стать тех-лидом" [ref=e99]:
+                - img [ref=e100]
+                - text: Я Senior Backend, хочу стать тех-лидом
+              - button "Помоги спланировать день" [ref=e102]:
+                - img [ref=e103]
+                - text: Помоги спланировать день
+              - button "Конфликт с коллегой по архитектуре" [ref=e105]:
+                - img [ref=e106]
+                - text: Конфликт с коллегой по архитектуре
+            - generic [ref=e108]:
+              - textbox "Спросите что-нибудь… (Enter — отправить, Shift+Enter — новая строка)" [ref=e109]
+              - button [ref=e110]:
+                - img [ref=e111]
+  - button "Open Next.js Dev Tools" [ref=e119] [cursor=pointer]:
+    - img [ref=e120]

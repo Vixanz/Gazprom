@@ -1,0 +1,110 @@
+/* === Орбита · Дизайн-токены === */
+:root {
+  /* === Цвета === */
+  --gz-blue:    #0055A4;
+  --gz-deep:    #003D7A;
+  --gz-cyan:    #00B8D9;
+  --gz-bg:      #F4F6FA;
+  --gz-card:    #FFFFFF;
+  --gz-ink:     #0F1E33;
+  --gz-muted:   #5B6B85;
+  --gz-line:    #E3E8F1;
+  --gz-good:    #1B9F6A;
+  --gz-warn:    #E07A1A;
+  --gz-bad:     #D14343;
+  --gz-purple:  #7B61FF;
+
+  /* === Производные цвета === */
+  --gz-blue-08:  rgba(0, 85, 164, 0.08);
+  --gz-blue-12:  rgba(0, 85, 164, 0.12);
+  --gz-cyan-12:  rgba(0, 184, 217, 0.12);
+  --gz-cyan-20:  rgba(0, 184, 217, 0.20);
+  --gz-good-12:  rgba(27, 159, 106, 0.12);
+  --gz-warn-12:  rgba(224, 122, 26, 0.12);
+  --gz-bad-12:   rgba(209, 67, 67, 0.12);
+  --gz-purple-12: rgba(123, 97, 255, 0.12);
+  --gz-ink-04:   rgba(15, 30, 51, 0.04);
+  --gz-ink-08:   rgba(15, 30, 51, 0.08);
+  --gz-ink-12:   rgba(15, 30, 51, 0.12);
+  --gz-ink-18:   rgba(15, 30, 51, 0.18);
+  --gz-ink-60:   rgba(15, 30, 51, 0.60);
+  --gz-white-10: rgba(255, 255, 255, 0.10);
+  --gz-white-16: rgba(255, 255, 255, 0.16);
+  --gz-white-24: rgba(255, 255, 255, 0.24);
+  --gz-white-60: rgba(255, 255, 255, 0.60);
+
+  /* === Градиенты === */
+  --gz-grad-1: linear-gradient(135deg, #003D7A 0%, #0055A4 60%, #00B8D9 130%);
+  --gz-grad-card: linear-gradient(135deg, #EAF4FF 0%, #FFFFFF 100%);
+  --gz-grad-cyan: linear-gradient(135deg, #0055A4, #00B8D9);
+  --gz-grad-deep: linear-gradient(180deg, #003D7A 0%, #002A56 100%);
+
+  /* === Типографика === */
+  --gz-font: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --gz-font-mono: 'JetBrains Mono', 'Menlo', 'Consolas', monospace;
+
+  --gz-fs-12: 12px;
+  --gz-fs-13: 13px;
+  --gz-fs-14: 14px;
+  --gz-fs-16: 16px;
+  --gz-fs-20: 20px;
+  --gz-fs-24: 24px;
+  --gz-fs-32: 32px;
+  --gz-fs-48: 48px;
+
+  --gz-fw-400: 400;
+  --gz-fw-500: 500;
+  --gz-fw-600: 600;
+  --gz-fw-700: 700;
+
+  --gz-lh-tight: 1.2;
+  --gz-lh-normal: 1.5;
+  --gz-lh-relaxed: 1.6;
+
+  /* === Spacing === */
+  --gz-s-4:  4px;
+  --gz-s-8:  8px;
+  --gz-s-12: 12px;
+  --gz-s-16: 16px;
+  --gz-s-20: 20px;
+  --gz-s-24: 24px;
+  --gz-s-32: 32px;
+  --gz-s-48: 48px;
+  --gz-s-64: 64px;
+
+  /* === Скругления === */
+  --gz-r-sm:  8px;
+  --gz-r-md:  12px;
+  --gz-r-lg:  16px;
+  --gz-r-pill: 999px;
+
+  /* === Тени === */
+  --gz-shadow-card:      0 1px 2px rgba(15, 30, 51, 0.04);
+  --gz-shadow-elevated:  0 4px 16px rgba(15, 30, 51, 0.08);
+  --gz-shadow-modal:     0 20px 48px rgba(15, 30, 51, 0.18);
+  --gz-shadow-deep:      0 8px 24px rgba(0, 61, 122, 0.20);
+
+  /* === Layout === */
+  --gz-sidebar-w: 240px;
+  --gz-sidebar-w-collapsed: 60px;
+  --gz-topbar-h: 64px;
+  --gz-content-max: 1280px;
+
+  /* === Z-index === */
+  --gz-z-base:      1;
+  --gz-z-sticky:    10;
+  --gz-z-sidebar:   50;
+  --gz-z-topbar:    60;
+  --gz-z-fab:       80;
+  --gz-z-drawer:    90;
+  --gz-z-modal:     100;
+  --gz-z-toast:     200;
+  --gz-z-cmdk:      300;
+
+  /* === Анимации (длительности и кривые) === */
+  --gz-ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --gz-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --gz-dur-fast: 160ms;
+  --gz-dur-mid: 240ms;
+  --gz-dur-slow: 600ms;
+}

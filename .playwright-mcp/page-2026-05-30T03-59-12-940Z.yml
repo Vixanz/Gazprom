@@ -1,0 +1,119 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Орбита
+          - generic [ref=e10]: ИТ-кластер
+      - navigation [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: Рабочее место
+          - link "Главная" [ref=e14] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e15]
+            - generic [ref=e18]: Главная
+          - link "Чат с Орбитой AI" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img [ref=e20]
+            - generic [ref=e22]: Чат с Орбитой
+            - generic [ref=e23]: AI
+        - generic [ref=e24]:
+          - generic [ref=e25]: Развитие
+          - link "Карьера" [ref=e26] [cursor=pointer]:
+            - /url: /career
+            - img [ref=e27]
+            - generic [ref=e31]: Карьера
+          - link "Менторы" [ref=e32] [cursor=pointer]:
+            - /url: /mentors
+            - img [ref=e33]
+            - generic [ref=e37]: Менторы
+          - link "Магазин бонусов" [ref=e38] [cursor=pointer]:
+            - /url: /rewards
+            - img [ref=e39]
+            - generic [ref=e43]: Магазин бонусов
+        - generic [ref=e44]:
+          - generic [ref=e45]: Управление
+          - link "Команда" [ref=e46] [cursor=pointer]:
+            - /url: /manager
+            - img [ref=e47]
+            - generic [ref=e52]: Команда
+      - generic [ref=e53]:
+        - generic [ref=e54]: ИП
+        - generic [ref=e55]:
+          - generic [ref=e56]: Иван Петров
+          - generic [ref=e57]: Senior · грейд 14
+        - link "Выйти" [ref=e58] [cursor=pointer]:
+          - /url: /
+          - img [ref=e59]
+    - main [ref=e62]:
+      - generic [ref=e63]:
+        - heading "Планер дня" [level=1] [ref=e64]
+        - generic [ref=e65]:
+          - img
+          - textbox "Поиск по платформе…" [ref=e66]
+          - generic [ref=e67]: ⌘K
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - button "Сотрудник" [ref=e70]
+            - button "Руководитель" [ref=e71]
+          - button [ref=e72]:
+            - img [ref=e73]
+          - generic [ref=e77]: ИП
+      - generic [ref=e78]:
+        - generic [ref=e80]:
+          - heading "Планер дня" [level=2] [ref=e81]
+          - paragraph [ref=e82]:
+            - img [ref=e83]
+            - text: суббота, 30 мая
+        - generic [ref=e85]:
+          - complementary [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]: Заправка дня
+              - img [ref=e89]
+              - generic [ref=e92]: 0%
+              - generic [ref=e93]: 0 из 6 задач выполнено
+            - button "Перепланировать с Орбитой" [ref=e94]:
+              - img [ref=e95]
+              - text: Перепланировать с Орбитой
+            - button "Сбросить к шаблону" [ref=e97]:
+              - img [ref=e98]
+              - text: Сбросить к шаблону
+            - generic [ref=e101]:
+              - generic [ref=e102]: Статистика
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - generic [ref=e105]: Задач
+                  - generic [ref=e106]: "2"
+                - listitem [ref=e107]:
+                  - generic [ref=e108]: Встреч
+                  - generic [ref=e109]: "2"
+                - listitem [ref=e110]:
+                  - generic [ref=e111]: Окон обучения
+                  - generic [ref=e112]: "2"
+                - listitem [ref=e113]:
+                  - generic [ref=e114]: Всего часов
+                  - generic [ref=e115]: "6"
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: Расписание · 8:00 — 20:00
+              - button "Новая задача" [ref=e119]:
+                - img [ref=e120]
+                - text: Новая задача
+            - generic [ref=e121]:
+              - generic [ref=e123]: 08:00
+              - generic [ref=e126]: 09:00
+              - generic [ref=e129]: 10:00
+              - generic [ref=e132]: 11:00
+              - generic [ref=e135]: 12:00
+              - generic [ref=e138]: 13:00
+              - generic [ref=e141]: 14:00
+              - generic [ref=e144]: 15:00
+              - generic [ref=e147]: 16:00
+              - generic [ref=e150]: 17:00
+              - generic [ref=e153]: 18:00
+              - generic [ref=e156]: 19:00
+              - generic [ref=e159]: 20:00
+              - generic [ref=e162]: Загрузка…
+  - button "Open Next.js Dev Tools" [ref=e168] [cursor=pointer]:
+    - img [ref=e169]
